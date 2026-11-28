@@ -1,0 +1,59 @@
+
+# General website configuration
+site_name: Technical Mastery
+site_description: My journey towards AI Engineering
+
+# Directory configuration
+docs_dir: docs
+site_dir: site
+
+# Theme configuration
+theme:
+  name: material
+  language: en
+
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+# Plugins
+plugins:
+  - search
+  - blog
+
+# Markdown extensions
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+
+# Website navigation
+nav:
+  - Home: index.md
+  - Blog: blog/index.md
+  - Technical Reference:
+      - Python Virtual Environments:
+          - Troubleshooting and Commands: reference/python-virtual-environments-reference.md
+          - Appendix: reference/python-virtual-environments-appendix.md
