@@ -1,6 +1,6 @@
 # Appendix A: Python Interpreter and Prefix Comparison Tables
 
-Companion to [Python Virtual Environments: From Setup to Understanding](python-virtual-environments.md) and the [Troubleshooting and Command Reference](python-virtual-environments-reference.md).
+Companion to [Python Virtual Environments: From Setup to Understanding](../blog/posts/python-virtual-environments.md) and the [Troubleshooting and Command Reference](../reference/python-virtual-environments-reference.md).
 
 The tables cover eight valid execution scenarios for the commands considered. The exact paths may differ on other systems. The command `python3` is used because `python` is not necessarily available outside a virtual environment on Linux. Assume commands are executed from the project root, with normal shell configuration and no Python path overrides. `PROJECT` represents the absolute project directory.
 

@@ -1,6 +1,6 @@
 # Python Virtual Environments: Troubleshooting and Command Reference
 
-This companion guide expands on the practical diagnostics and commands introduced in [Python Virtual Environments: From Setup to Understanding](python-virtual-environments.md).
+This companion guide expands on the practical diagnostics and commands introduced in [Python Virtual Environments: From Setup to Understanding](../blog/posts/python-virtual-environments.md).
 
 ## 1. Troubleshooting and Diagnostics
 
@@ -286,5 +286,5 @@ Repeat before and after activation. The expected prefix values for the installat
 
 ## Related Reading
 
-- [Main article](python-virtual-environments.md)
+- [Main article](../blog/posts/python-virtual-environments.md)
 - [Appendix A: Interpreter and Prefix Comparison Tables](python-virtual-environments-appendix.md)
