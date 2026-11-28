@@ -1,3 +1,9 @@
+---
+date: 2026-11-26
+categories:
+  - Learning Journey
+---
+
 # My journey towards becoming an AI Engineer
 
 ## Introduction

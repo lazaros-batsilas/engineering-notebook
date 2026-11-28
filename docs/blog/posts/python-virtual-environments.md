@@ -1,3 +1,10 @@
+---
+date: 2026-11-27
+categories:
+  - Python
+  - Dependency Management
+---
+
 # Python Virtual Environments: From Setup to Understanding
 
 One of the fundamental aspects of establishing a reliable Python development environment is dependency management. As part of my journey towards technical mastery, I explored how Python virtual environments work, how they integrate with Visual Studio Code and Git, and how they contribute to project reproducibility.
@@ -205,7 +212,7 @@ The `requirements.txt` file should normally be committed to Git.
 
 To use the Python-specific development features in VS Code, install the Microsoft Python extension:
 
-![Microsoft Python extension for VS Code](../../../docs/images/python-extension-for-VSC.png)
+![Microsoft Python extension for VS Code](../../images/python-extension-for-VSC.png)
 
 Following installation, the interpreter can be selected as follows:
 

@@ -1,3 +1,9 @@
+---
+date: 2026-11-26
+categories:
+  - Development Environment
+---
+
 # Setting Up a Professional Python Development Environment on Linux
 
 ## Introduction
