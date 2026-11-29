@@ -1,8 +1,5 @@
 ---
-date: 2026-11-27
-categories:
-  - Python
-  - Dependency Management
+description: A practical guide to Python virtual environments, dependency management and project reproducibility.
 ---
 
 # Python Virtual Environments: From Setup to Understanding
@@ -20,7 +17,7 @@ For example, consider two projects with incompatible dependency requirements:
 - Project A requires NumPy 1.26.
 - Project B requires NumPy 2.2.
 
-![dependency-conflict](../../images/python-environments.png)
+![dependency-conflict](../images/python-environments.png)
 
 Installing both versions into the same Python environment would create a conflict.
 
@@ -62,7 +59,7 @@ Activation also sets the `VIRTUAL_ENV` environment variable and typically modifi
 
 Deactivation restores the previous shell configuration.
 
-![Virtual environments and PATH](../../images/python-environments-PATH.png)
+![Virtual environments and PATH](../images/python-environments-PATH.png)
 
 ### 2.2 Interpreter Selection in VS Code vs Terminal Activation
 
@@ -85,7 +82,7 @@ Python exposes several runtime attributes that help identify the interpreter and
 | `sys.base_prefix` | identifies the underlying Python installation's prefix |
 | `VIRTUAL_ENV` | indicates shell activation, not necessarily which interpreter is running |
 
-These values can be inspected using the [diagnostic script in the reference guide](../../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script). Python recognises a virtual environment during initialization and configures its runtime paths accordingly. 
+These values can be inspected using the [diagnostic script in the reference guide](../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script). Python recognises a virtual environment during initialization and configures its runtime paths accordingly. 
 
 It is important to note that activating a virtual environment is not strictly necessary to use it. Instead, its Python interpreter can be executed directly:
 
@@ -100,7 +97,7 @@ Therefore there are three ways to invoke Python:
 - Execute the system interpreter directly: `/usr/bin/python3`.
 
 
-The tables in [Appendix A](../../reference/python-virtual-environments-appendix.md) illustrate the values of the attributes for different activation scenaria and Python invocation commands.
+The tables in [Appendix A](../reference/python-virtual-environments-appendix.md) illustrate the values of the attributes for different activation scenaria and Python invocation commands.
 
 ### 2.4 The Virtual Environment Configuration File
 
@@ -191,7 +188,7 @@ Review and commit the resulting changes. This command is only necessary if the d
 
 To restore dependencies on another system, first create and activate a new virtual environment, then run the installation command above. The `-r` option tells pip to read requirements from the specified file. Note that `>` in the export command overwrites an existing file.
 
-![Sharing dependencies](../../images/python-environments-requirements.png)
+![Sharing dependencies](../images/python-environments-requirements.png)
 
 ### 3.5 Dependency Version Constraints
 
@@ -212,7 +209,7 @@ The `requirements.txt` file should normally be committed to Git.
 
 To use the Python-specific development features in VS Code, install the Microsoft Python extension:
 
-![Microsoft Python extension for VS Code](../../images/python-extension-for-VSC.png)
+![Microsoft Python extension for VS Code](../images/python-extension-for-VSC.png)
 
 Following installation, the interpreter can be selected as follows:
 
@@ -235,9 +232,9 @@ python3 -c "import sys; print(sys.executable, sys.prefix, sys.base_prefix)"
 echo "$VIRTUAL_ENV"
 ```
 
-For a more readable comparison, run [verify_environment.py](../../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script) from VS Code and the Terminal.
+For a more readable comparison, run [verify_environment.py](../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script) from VS Code and the Terminal.
 
-Different prefixes indicate execution inside a standard `venv` environment. `VIRTUAL_ENV`, by contrast, indicates shell activation. See [Appendix A](../../reference/python-virtual-environments-appendix.md) for all eight execution scenarios.
+Different prefixes indicate execution inside a standard `venv` environment. `VIRTUAL_ENV`, by contrast, indicates shell activation. See [Appendix A](../reference/python-virtual-environments-appendix.md) for all eight execution scenarios.
 
 ### 4.2 Resolving Common Environment Problems
 
@@ -251,7 +248,7 @@ python -m pip --version
 
 If a package is missing, check `python -m pip list` before installing it into the intended environment. Closing a terminal does not delete the environment; use `source .venv/bin/activate` again when needed.
 
-For detailed scenarios, diagnostic steps and solutions, see the [full troubleshooting guide](../../reference/python-virtual-environments-reference.md#1-troubleshooting-and-diagnostics).
+For detailed scenarios, diagnostic steps and solutions, see the [full troubleshooting guide](../reference/python-virtual-environments-reference.md#1-troubleshooting-and-diagnostics).
 
 ## 5. Essential Commands
 
@@ -276,7 +273,7 @@ The following commands cover the most common tasks on Linux. Run package-managem
 | `git ls-files -- .venv/` | Check whether environment files are tracked |
 | `git status --short --ignored` | Inspect tracked, untracked and ignored paths |
 
-See the [comprehensive command reference](../../reference/python-virtual-environments-reference.md#2-comprehensive-command-reference) for additional commands and VS Code actions.
+See the [comprehensive command reference](../reference/python-virtual-environments-reference.md#2-comprehensive-command-reference) for additional commands and VS Code actions.
 
 ## Conclusion
 
@@ -288,5 +285,5 @@ Understanding the underlying mechanisms, particularly the distinction between sh
 
 ## Further Reading
 
-- [Troubleshooting and Command Reference](../../reference/python-virtual-environments-reference.md)
-- [Appendix A: Interpreter and Prefix Comparison Tables](../../reference/python-virtual-environments-appendix.md)
+- [Troubleshooting and Command Reference](../reference/python-virtual-environments-reference.md)
+- [Appendix A: Interpreter and Prefix Comparison Tables](../reference/python-virtual-environments-appendix.md)

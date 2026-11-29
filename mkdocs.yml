@@ -52,8 +52,16 @@ markdown_extensions:
 # Website navigation
 nav:
   - Home: index.md
+
   - Blog: blog/index.md
+
+  - Technical Guides:
+      - Overview: guides/index.md
+      - Development Environment: guides/development-environment.md
+      - Python Virtual Environments: guides/python-virtual-environments.md
+
   - Technical Reference:
+      - Overview: reference/index.md
       - Python Virtual Environments:
           - Troubleshooting and Commands: reference/python-virtual-environments-reference.md
           - Appendix: reference/python-virtual-environments-appendix.md

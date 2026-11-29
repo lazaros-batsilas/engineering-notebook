@@ -1,7 +1,5 @@
 ---
-date: 2026-11-26
-categories:
-  - Development Environment
+description: Setting up a reproducible, secure and cost-effective Python development environment on Linux.
 ---
 
 # Setting Up a Professional Python Development Environment on Linux
@@ -87,7 +85,7 @@ The following command allows a repository-specific email address to be configure
 git config --local user.email "YOUR_GITHUB_NOREPLY_EMAIL"
 ```
 
-The no reply email can be found in [GitHub email settings](https://github.com/settings/emails) as shown in the screenschot below: ![email-settings](../../images/git-private-email.png)
+The no reply email can be found in [GitHub email settings](https://github.com/settings/emails) as shown in the screenschot below: ![email-settings](../images/git-private-email.png)
 
 Using a repository-specific configuration avoids unintentionally changing the settings of other projects.
 

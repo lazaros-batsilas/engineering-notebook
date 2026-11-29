@@ -1,25 +1,25 @@
 # Technical Mastery
 
-Welcome to Technical Mastery, a documentation project dedicated to my journey towards becoming an AI engineer.
+A personal journey through software engineering and artificial intelligence.
 
-## About the Project
+Technical Mastery documents my efforts to deepen my technical knowledge, develop reliable engineering practices and acquire the skills required to become a competent AI engineer.
 
-This project documents my efforts to consolidate and extend my knowledge of software engineering, Python, artificial intelligence and modern development practices.
+My learning approach emphasizes curiosity, practical experimentation, independent thinking and the verification of knowledge before progressing to new topics.
 
-The emphasis is on practical implementation, conceptual understanding, reproducibility and professional engineering standards.
+## Explore Technical Mastery
 
-## Learning Areas
+### [Blog](blog/index.md)
 
-- Python engineering
-- Software engineering practices
-- Database engineering
-- Backend development
-- Linux, Docker and DevOps
-- Machine learning and deep learning
-- AI engineering
+Personal reflections, intuitions, discoveries, challenges and lessons learned throughout my learning journey.
 
-## Explore the Website
+### [Technical Guides](guides/index.md)
 
-- [Blog](blog/index.md) — Articles documenting my learning journey.
-- [Troubleshooting and Command Reference](reference/python-virtual-environments-reference.md) — Practical diagnostics and technical commands.
-- [Python Interpreter and Prefix Comparison Tables](reference/python-virtual-environments-appendix.md) — Supplementary technical reference material.
+Practical walkthroughs, implementation examples and reproducible procedures.
+
+### [Technical Reference](reference/index.md)
+
+Detailed technical explanations, underlying mechanisms, useful commands, troubleshooting scenarios and verification methods.
+
+---
+
+The blog reflects how I learn, the guides document how I work, and the reference consolidates what I know.
