@@ -8,3 +8,4 @@ It contains detailed explanations of technical concepts, underlying mechanisms, 
 
 - [Python Virtual Environments — Reference](python-virtual-environments-reference.md)
 - [Python Virtual Environments — Appendix](python-virtual-environments-appendix.md)
+- [Git Remotes - Reference](git-remotes-reference.md)
