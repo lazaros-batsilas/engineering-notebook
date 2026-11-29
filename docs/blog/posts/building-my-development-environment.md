@@ -12,6 +12,8 @@ Before diving into the technical aspects of my learning journey, I decided to do
 
 My existing Linux Mint installation serves as the reference environment throughout this project. Most of the tools I needed were already installed, so this exercise was primarily about verifying their availability, versions and configuration rather than starting from scratch.
 
+<!-- more -->
+
 ## Establishing a Git workflow
 
 Before creating the project, I reviewed a few fundamental Git settings, including the default branch name, the default editor and my commit identity.

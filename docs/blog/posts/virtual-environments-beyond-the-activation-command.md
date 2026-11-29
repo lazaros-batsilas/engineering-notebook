@@ -13,6 +13,8 @@ I decided to start my Technical Mastery journey with Python virtual environments
 
 Virtual environments are relatively straightforward. They allow each project to maintain its own Python environment and dependencies without interfering with the system-wide installation. Nevertheless, there are a few subtleties worth understanding.
 
+<!-- more -->
+
 ## Developing an intuition
 
 I find it helpful to distinguish between the system-wide Python interpreter and the project-specific interpreter. On my Linux system, these correspond to the following paths:

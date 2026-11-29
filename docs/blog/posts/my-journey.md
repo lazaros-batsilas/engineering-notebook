@@ -14,6 +14,8 @@ I begin this journey with professional experience in Java and Spring Boot, along
 
 After experiencing some frustration and uncertainty in light of recent developments in AI, I decided to turn these concerns into an opportunity for professional growth. I chose to use ChatGPT to help me develop a structured, personalized learning program.
 
+<!-- more -->
+
 ## My Learning Approach
 
 I intend to place particular emphasis on active learning and practical experimentation, using ChatGPT as an interactive learning assistant.
