@@ -5,8 +5,6 @@ categories:
   - Dependency Management
 ---
 
-##### [Technical article](../../guides/python-virtual-environments.md)
-
 # Python Virtual Environments: Beyond the Basics
 
 I decided to start my Technical Mastery journey with Python virtual environments. Before exploring more advanced technologies, I want to establish a solid understanding of the tools I will be using along the way.

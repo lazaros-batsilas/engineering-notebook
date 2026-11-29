@@ -5,9 +5,6 @@ categories:
   - Development Environment
 ---
 
-##### [Technical article](../../guides/mkdocs-basics.md)
-
-
 # Building a Documentation Website with MkDocs
 
 From the outset of the current project, one of my main goals was to document my experiences with practical and relevant tasks. I wanted to share not only what I had developed but also my thoughts, insights and lessons learned throughout the process. I therefore decided that a blog would be the most suitable medium for sharing these experiences.

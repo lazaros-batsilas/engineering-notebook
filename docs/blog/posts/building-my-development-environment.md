@@ -4,8 +4,6 @@ categories:
   - Development Environment
 ---
 
-##### [Technical article](../../guides/development-environment.md)
-
 # Building a Development Environment I Can Trust
 
 Before diving into the technical aspects of my learning journey, I decided to document my development environment. The purpose was twofold: to establish an accurate record of my setup and to make it as reproducible as possible.
