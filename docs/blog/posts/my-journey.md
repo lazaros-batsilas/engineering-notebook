@@ -8,7 +8,7 @@ categories:
 
 ## Introduction
 
-Technical Mastery documents my efforts to consolidate my knowledge of conventional software engineering and artificial intelligence, with the goal of becoming a competent AI engineer.
+The Engineering Notebook documents my efforts to consolidate my knowledge of conventional software engineering and artificial intelligence, with the goal of becoming a competent AI engineer.
 
 I begin this journey with professional experience in Java and Spring Boot, alongside knowledge of Python, traditional artificial intelligence and mathematics.
 
@@ -47,7 +47,7 @@ The learning program will cover:
 
 Although this program provides a general direction, I do not intend to follow it rigidly.
 
-## The Structure of Technical Mastery
+## The Structure of The Engineering Notebook
 
 I have organized the website into three complementary sections, each serving a different purpose.
 

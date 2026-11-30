@@ -1,12 +1,12 @@
-# Technical Mastery
+# The Engineering Notebook
 
 A personal journey through software engineering and artificial intelligence.
 
-Technical Mastery documents my efforts to deepen my technical knowledge, develop reliable engineering practices and acquire the skills required to become a competent AI engineer.
+The Engineering Notebook documents my efforts to deepen my technical knowledge, develop reliable engineering practices and acquire the skills required to become a competent AI engineer.
 
 My learning approach emphasizes curiosity, practical experimentation, independent thinking and the verification of knowledge before progressing to new topics.
 
-## Explore Technical Mastery
+## Explore The Engineering Notebook
 
 ### [Blog](blog/index.md)
 

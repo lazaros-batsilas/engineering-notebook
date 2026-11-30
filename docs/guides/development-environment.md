@@ -110,13 +110,13 @@ I adopted a remote-first approach to repository creation:
 4. Verify the local repository configuration.
 5. Open the repository in Visual Studio Code.
 
-The repository is called `technical-mastery`.
+The repository is called `engineering-notebook`.
 
 ```bash
 mkdir -p ~/Projects
 cd ~/Projects
-git clone git@github.com:YOUR_USERNAME/technical-mastery.git
-cd technical-mastery
+git clone git@github.com:YOUR_USERNAME/engineering-notebook.git
+cd engineering-notebook
 ```
 
 ### Repository Verification

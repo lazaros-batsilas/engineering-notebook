@@ -7,7 +7,7 @@ categories:
 
 # Python Virtual Environments: Beyond the Basics
 
-I decided to start my Technical Mastery journey with Python virtual environments. Before exploring more advanced technologies, I want to establish a solid understanding of the tools I will be using along the way.
+I decided to start my Engineering Network journey with Python virtual environments. Before exploring more advanced technologies, I want to establish a solid understanding of the tools I will be using along the way.
 
 Virtual environments are relatively straightforward. They allow each project to maintain its own Python environment and dependencies without interfering with the system-wide installation. Nevertheless, there are a few subtleties worth understanding.
 
@@ -18,7 +18,7 @@ Virtual environments are relatively straightforward. They allow each project to 
 I find it helpful to distinguish between the system-wide Python interpreter and the project-specific interpreter. On my Linux system, these correspond to the following paths:
 
 - `/usr/bin/python3`
-- `~/Projects/technical-mastery/.venv/bin/python`
+- `~/Projects/engineering-notebook/.venv/bin/python`
 
 We can invoke these executables explicitly or let the shell locate them through the `PATH` environment variable.
 
@@ -30,7 +30,7 @@ Three Python attributes helped me develop a clearer mental model:
 - `sys.prefix`: Which environment is Python currently operating within?
 - `sys.base_prefix`: Which base Python installation underlies this environment?
 
-On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/technical-mastery/.venv`, depending on the interpreter being invoked.
+On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/engineering-notebook/.venv`, depending on the interpreter being invoked.
 
 I find `sys.base_prefix` less informative on its own. Its usefulness becomes apparent when comparing it with `sys.prefix`. If they differ, Python is running inside a virtual environment created with `venv`.
 

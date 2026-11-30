@@ -52,7 +52,7 @@ The central configuration file for MkDocs is `mkdocs.yml`. Its main components a
 This section defines the general website settings.
 
 ```yaml
-site_name: Technical Mastery
+site_name: The Engineering Notebook
 site_description: A practical journey through software engineering and AI
 docs_dir: docs
 site_dir: site

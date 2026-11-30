@@ -20,7 +20,7 @@ One deliberate choice was to use a GitHub-provided `noreply` email address. This
 
 For authentication, I decided to continue using SSH, which was already configured on my system. I find SSH particularly convenient for working with remote repositories regularly.
 
-I then created the Technical Mastery repository on GitHub, initialized it with a `README.md` and a Python-specific `.gitignore` file, and cloned it locally.
+I then created the Engineering Notebook repository on GitHub, initialized it with a `README.md` and a Python-specific `.gitignore` file, and cloned it locally.
 
 Although these steps are relatively straightforward, I believe it is worth establishing a consistent Git configuration before making the first commit.
 
