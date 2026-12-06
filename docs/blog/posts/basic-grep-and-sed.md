@@ -9,7 +9,7 @@ categories:
 
 A problem arose when I moved the image files from their original location in `docs/blog/images/` to a dedicated directory, `docs/images/`. This meant that I needed to update the links pointing to these images so that they would render correctly.
 
-Rather than doing this manually, I opted to use two command-line utilities: `grep` and `sed`. I was already familiar with `grep`, but less so with `sed`. Here, I focus not on their full potential, but on their application to this specific task.
+Rather than doing this manually, I opted to use  `grep` and `sed`. I was already familiar with `grep`, but less so with `sed`. Here, I focus not on their full potential, but on their application to this specific task.
 
 <!-- more -->
 

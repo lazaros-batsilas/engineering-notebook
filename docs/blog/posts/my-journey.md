@@ -10,9 +10,9 @@ categories:
 
 The Engineering Notebook documents my efforts to consolidate my knowledge of conventional software engineering and artificial intelligence, with the goal of becoming a competent AI engineer.
 
-I begin this journey with professional experience in Java and Spring Boot, alongside knowledge of Python, traditional artificial intelligence and mathematics.
+I begin this endavor with professional experience in Java and Spring Boot, alongside knowledge of Python, machine learning, software engineering and mathematics.
 
-After experiencing some frustration and uncertainty in light of recent developments in AI, I decided to turn these concerns into an opportunity for professional growth. I chose to use ChatGPT to help me develop a structured, personalized learning program.
+In light of frustration and uncertainty resulted from the recent developments in AI, I decided to turn these concerns into an opportunity for professional growth. I chose to use ChatGPT to help me develop a structured, personalized learning paradigm.
 
 <!-- more -->
 
@@ -22,17 +22,20 @@ I intend to place particular emphasis on active learning and practical experimen
 
 Rather than simply reading explanations or following tutorials, I want to ask questions, challenge my assumptions, develop mental models and verify my understanding through practical exercises.
 
-An important principle of this journey is that I will only progress to the next topic once I have sufficiently understood the current one and verified my knowledge through practice or assessment.
+An important principle of this journey is that I will only progress to the next topic once I have sufficiently understood the current one and verified my knowledge through practice or assessment. 
+
+Importantly I will be using ChatGPT as a tutor to help me assess my understading of a topic through quizes and practical assignments.
 
 Whenever necessary, I will revisit earlier concepts, investigate gaps in my understanding and spend additional time consolidating my knowledge.
 
-Ultimately, I am more interested in developing a solid understanding of a subject than in completing a syllabus as quickly as possible.
+
+Ultimately, I am more interested in developing and demonstrating a solid understanding of a subject than in completing a syllabus as quickly as possible.
 
 ## My Learning Objectives
 
 My objective is to build upon my existing software engineering experience while developing the skills required to design, implement and maintain reliable AI-powered applications.
 
-The learning program will cover:
+The learning program will tentatively cover:
 
 - Advanced Python engineering
 - Software engineering practices
@@ -69,7 +72,9 @@ Their purpose is to translate theoretical knowledge into practical and reproduci
 
 The technical reference serves as my long-term knowledge base. It contains more comprehensive explanations of technical concepts, underlying mechanisms, useful commands, troubleshooting scenarios and common pitfalls.
 
-While the blog reflects how I learn, the guides document how I work, and the reference consolidates what I know.
+## Note
+
+This blog relies heavily on AI for identifying new features to explore, assisting with implementation, creating quizzes, and organising my thoughts. However, I strive to use AI critically rather than passively. I will provide the initial ideas, direction, and structure, while using AI to refine and expand upon them. Ultimately, AI serves as a learning companion rather than a substitute for independent thinking.
 
 ## Disclaimer
 

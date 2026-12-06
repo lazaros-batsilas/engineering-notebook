@@ -17,12 +17,9 @@ I am using an HP Pavilion laptop running **Linux Mint 22.1 Cinnamon**, based on 
 | Component | Specification |
 |---|---|
 | Processor | AMD Ryzen 5 5600H |
-| Physical CPU cores | 6 |
-| Logical CPU threads | 12 |
+| CPU Cores/Threads | 6/12 |
 | Usable RAM | Approximately 14 GiB |
-| Swap space | 2 GiB |
 | Main storage partition | 468 GiB |
-| Available storage | Approximately 327 GiB |
 
 This configuration should be sufficient for most software engineering, backend development and applied AI exercises in my learning programme. More demanding local AI workloads may require additional computing resources.
 
@@ -142,23 +139,14 @@ My initial security practices include:
 - Reviewing staged changes before committing.
 - Avoiding the publication of sensitive information.
 
-> Never commit credentials or other sensitive information to a public repository.
+!!! Warning "Sensitive Information"
+    Never commit credentials or other sensitive information to a public repository.
 
 ## Lessons Learned
 
 This initial setup demonstrated that my existing hardware and software provide a suitable foundation for the learning programme.
 
 I also discovered that understanding Markdown conceptually is considerably easier than applying its syntax consistently when writing a complete technical document.
-
-My main areas for improvement include:
-
-- Writing structured Markdown documents.
-- Using relative file paths correctly.
-- Creating tables and fenced code blocks.
-- Applying extension-specific syntax, such as admonitions.
-- Maintaining a clear and meaningful Git commit history.
-
-These skills will be reinforced through the continuous development of this blog.
 
 ## Next Steps
 

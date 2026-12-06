@@ -6,7 +6,7 @@ categories:
 
 # Building a Development Environment I Can Trust
 
-Before diving into the technical aspects of my learning journey, I decided to document my development environment. The purpose was twofold: to establish an accurate record of my setup and to make it as reproducible as possible.
+Before diving into the technical aspects of the learning process, I decided to document my development environment. The purpose was twofold: to establish an accurate record of my setup and to make it as reproducible as possible.
 
 My existing Linux Mint installation serves as the reference environment throughout this project. Most of the tools I needed were already installed, so this exercise was primarily about verifying their availability, versions and configuration rather than starting from scratch.
 
@@ -18,7 +18,7 @@ Before creating the project, I reviewed a few fundamental Git settings, includin
 
 One deliberate choice was to use a GitHub-provided `noreply` email address. This allows me to contribute publicly without exposing my personal email address in the commit history.
 
-For authentication, I decided to continue using SSH, which was already configured on my system. I find SSH particularly convenient for working with remote repositories regularly.
+For GitHub authentication, I opted for SSH, which was already configured on my system. I find SSH particularly convenient for working with remote repositories regularly.
 
 I then created the Engineering Notebook repository on GitHub, initialized it with a `README.md` and a Python-specific `.gitignore` file, and cloned it locally.
 

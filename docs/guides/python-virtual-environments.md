@@ -50,7 +50,7 @@ Before activation, the shell may resolve Python to:
 After activation, it resolves Python to:
 
 ```text
-/home/user/project/.venv/bin/python3
+/home/user/project/.venv/bin/python
 ```
 
 The system-wide Python installation remains unchanged.
@@ -170,13 +170,14 @@ The following commands are useful:
 | `git ls-files -- .venv/` | List tracked files inside the directory |
 | `git status --short --ignored` | Display repository status, including ignored files |
 
-An important distinction is that adding a directory to `.gitignore` does not automatically stop Git from tracking files that have already been committed. To stop tracking a previously tracked virtual environment while retaining its local files, remove it from the Git index:
+Running `git check-ignore -v .venv/` identifies the exact rule in `.gitignore` responsible for excluding the `.venv/` directory. As an additional verification step, an empty output from `git ls-files -- .venv/` confirms that no files within the directory are tracked by Git. Finally, running `git status --short --ignored` and observing the output `!! .venv/` confirms that the directory is ignored.
 
-```bash
-git rm -r --cached .venv/
-```
+!!! Note "Ignoring tracked files"
+    An important distinction is that adding a directory to `.gitignore` does not automatically stop Git from tracking files that have already been committed. To stop tracking a previously tracked virtual environment while retaining its local files, remove it from the Git index:
 
-Review and commit the resulting changes. This command is only necessary if the directory was previously tracked. An empty result from `git ls-files -- .venv/` confirms that no files within it are tracked;  Running `git status --short --ignored` and getting `!! .venv/` is a confirmation that the directory is ignored.
+    ```bash
+    git rm -r --cached .venv/
+    ```
 
 ### 3.4 Exporting and Restoring Dependencies
 

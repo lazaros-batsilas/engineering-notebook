@@ -25,7 +25,7 @@ The repository can be renamed directly through its settings on GitHub. It is imp
 
 It is not necessary to clone the project again from GitHub. Instead, it is sufficient to update the local Git configuration so that it points to the renamed repository.
 
-This is done by updating the URL associated with `origin`. As discussed in an earlier article, `origin` is not a branch but a locally configured name for a remote repository.
+This is done by updating the URL associated with `origin`. As discussed [here](understanding-git-remotes.md), `origin` is not a branch but a locally configured name for a remote repository.
 
 ```bash
 git remote set-url origin git@github.com:lazaros-batsilas/engineering-notebook.git

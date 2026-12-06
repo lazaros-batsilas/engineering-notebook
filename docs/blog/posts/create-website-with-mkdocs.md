@@ -9,7 +9,7 @@ categories:
 
 From the outset of the current project, one of my main goals was to document my experiences with practical and relevant tasks. I wanted to share not only what I had developed but also my thoughts, insights and lessons learned throughout the process. I therefore decided that a blog would be the most suitable medium for sharing these experiences.
 
-MkDocs is a static site generator that transforms Markdown files into a website. Its approach aligns well with my objectives for the project. Material for MkDocs extends its functionality by providing enhanced visual presentation, flexible navigation and additional features.
+`MkDocs` is a static site generator that transforms Markdown files into a website. Its approach aligns well with my objectives for the project. `Material for MkDocs` extends its functionality by providing enhanced visual presentation, flexible navigation and additional features.
 
 In this article, I document my experience of creating and configuring a static website with MkDocs. Deployment will be covered in a future post.
 
@@ -44,7 +44,7 @@ Each section has its own `index.md` file and a corresponding entry in the `nav` 
 
 1. **Standalone landing page (Home):** The navigation entry points directly to `index.md`. This file provides introductory content but contains no references to Markdown files. Therefore no Markdown files are explicitly registered under this navigation entry in `mkdocs.yml`.
 
-2. **Hierarchical navigation (Technical Guides and Technical Reference):** In this arrangement, the `index.md` files contain links to individual Markdown files. The same files are also explicitly registered in the `nav` section of `mkdocs.yml`. Although this introduces some redundancy, it is intentional, as the two mechanisms serve different purposes. Markdown links allow readers to navigate directly between documents, whereas entries in `mkdocs.yml` define the higher-level navigation structure, including the hierarchy, ordering and links displayed in the sidebar.
+2. **Hierarchical navigation (Technical Guides and Technical Reference):** In this arrangement, the index.md files contain links to individual Markdown documents. These documents can, in turn, contain links to other documents, creating multiple levels of navigation. The navigation hierarchy is also explicitly defined in the `nav` section of `mkdocs.yml`.  Although this introduces some redundancy, it is intentional, as the two mechanisms serve distinct purposes. Markdown links allow readers to navigate directly between related documents, whereas the nav configuration defines the overall navigation structure, including the hierarchy, ordering and links displayed in the sidebar.
 
 3. **Automatically generated navigation (Blog):** The navigation entry points to `blog/index.md`. Unlike the previous arrangement, individual blog posts do not need to be explicitly registered. The Material blog plugin automatically discovers the Markdown files in `blog/posts/` and generates a chronological listing based on their publication dates.
 

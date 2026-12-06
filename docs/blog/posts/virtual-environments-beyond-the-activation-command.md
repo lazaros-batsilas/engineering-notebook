@@ -22,15 +22,19 @@ I find it helpful to distinguish between the system-wide Python interpreter and 
 
 We can invoke these executables explicitly or let the shell locate them through the `PATH` environment variable.
 
-Activating a virtual environment prepends its `bin` directory to `PATH`, giving priority to the project-specific executables. The key takeaway is that activation is a convenience rather than a requirement. We can explicitly invoke the project-specific interpreter even when the virtual environment is not activated, or the system-wide interpreter even when it is.
+Activating a virtual environment prepends its `bin` directory to `PATH`, giving priority to the project-specific executables. The key takeaway is that activation is a convenience rather than a requirement. We can always explicitly invoke the project-specific interpreter even when the virtual environment is not activated.
 
-Three Python attributes helped me develop a clearer mental model:
+```bash
+~/Projects/engineering-notebook/.venv/bin/python -m <python module>
+```
+
+Three Python attributes help develop a clearer mental model:
 
 - `sys.executable`: Which Python executable am I running?
 - `sys.prefix`: Which environment is Python currently operating within?
 - `sys.base_prefix`: Which base Python installation underlies this environment?
 
-On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/engineering-notebook/.venv`, depending on the interpreter being invoked.
+On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/engineering-notebook/.venv`, depending on the interpreter being invoked. Note that both these values implicitly imply the existende of the `bin` folder.
 
 I find `sys.base_prefix` less informative on its own. Its usefulness becomes apparent when comparing it with `sys.prefix`. If they differ, Python is running inside a virtual environment created with `venv`.
 
@@ -56,7 +60,7 @@ Since I had already generated a Python-specific `.gitignore` file when creating 
 - `git ls-files`
 - `git status --ignored`
 
-## A small troubleshooting experience
+## Python environments and VS Code. A small troubleshooting experience
 
 Selecting an interpreter in VS Code is straightforward, provided the Python extension is installed.
 

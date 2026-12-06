@@ -19,7 +19,3 @@ Practical walkthroughs, implementation examples and reproducible procedures.
 ### [Technical Reference](reference/index.md)
 
 Detailed technical explanations, underlying mechanisms, useful commands, troubleshooting scenarios and verification methods.
-
----
-
-The blog reflects how I learn, the guides document how I work, and the reference consolidates what I know.
