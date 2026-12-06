@@ -7,7 +7,7 @@ categories:
 
 # Connecting GitHub to ChatGPT
 
-Until now, whenever I wanted AI to review a blog post, a technical guide or a configuration file, I had to manually provide the relevant content. Although this approach worked, it prevented AI from having a comprehensive view of the project.
+Until now, whenever I wanted ChatGPT to review a blog post, a technical guide or a configuration file, I had to manually provide the relevant content. Although this approach worked, it limited ChatGPT's understanding of the project as a whole.
 
 To improve this workflow, I decided to connect my GitHub repository to ChatGPT using the GitHub plugin.
 
@@ -19,7 +19,7 @@ The integration was relatively straightforward and involved the following steps:
 
 1. Opening the ChatGPT settings and navigating to the Apps section.
 2. Locating and connecting the GitHub plugin.
-3. Authorizing the integration through GitHub.
+3. Authorising the integration through GitHub.
 4. Restricting repository access to the Engineering Notebook project.
 5. Configuring tool permissions in ChatGPT.
 6. Verifying that the repository was accessible.
@@ -28,7 +28,8 @@ The connection was successfully verified by asking ChatGPT to list the repositor
 
 ## Security Considerations
 
-An important aspect of connecting external applications is understanding the permissions granted to them. In this case, security is managed at three distinct levels.
+An important consideration when connecting external applications is understanding the permissions granted to them. In this case, security is managed across three distinct levels.
+
 
 | Level | Configuration |
 | --- | --- |
@@ -44,6 +45,6 @@ However, this setting does not alter the underlying permissions granted to the a
 
 Therefore, the connection is not strictly read-only. Instead, write operations are subject to an additional approval mechanism within ChatGPT.
 
-I also decided to adopt a read-only working policy. AI will be responsible for reviewing repository content and suggesting improvements, while I will remain responsible for editing files, staging changes, creating commits and pushing them to GitHub.
+I also decided to adopt a read-only working policy. I will use AI to review repository content and to suggest improvements, while retaining responsibilty for editing files, staging changes, creating commits and pushing them to GitHub.
 
 Finally, the integration provides access to the remote repository, not to my local filesystem or uncommitted changes.

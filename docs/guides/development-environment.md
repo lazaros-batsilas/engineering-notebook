@@ -82,13 +82,13 @@ The following command allows a repository-specific email address to be configure
 git config --local user.email "YOUR_GITHUB_NOREPLY_EMAIL"
 ```
 
-The no reply email can be found in [GitHub email settings](https://github.com/settings/emails) as shown in the screenschot below: ![email-settings](../images/git-private-email.png)
+The no reply email address can be found in [GitHub email settings](https://github.com/settings/emails) as shown in the screenshot below: ![email-settings](../images/git-private-email.png)
 
 Using a repository-specific configuration avoids unintentionally changing the settings of other projects.
 
 ## SSH Authentication
 
-SSH provides a secure mechanism for authenticating with GitHub without repeatedly entering account credentials. After [configuring SSH for Github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh), the connection can be tested by:
+SSH provides a secure mechanism for authenticating with GitHub without repeatedly entering account credentials. After [configuring SSH for GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh), the connection can be tested using the following command:
 
 ```bash
 ssh -T git@github.com

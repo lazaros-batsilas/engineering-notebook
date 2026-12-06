@@ -34,7 +34,7 @@ Common symptoms include:
 
 These problems often arise because interpreter selection and terminal activation are separate mechanisms.
 
-**Diagnosis:** Check `Python: Select Interpreter` in the Command Palette and compare the runtime diagnostic script in [Section 2.7](#27-comprehensive-python-diagnostic-script) when executed through VS Code and the terminal. Inspect the terminal's package installation location and compare package inventories:
+**Diagnosis:** Check `Python: Select Interpreter` in the Command Palette and compare the runtime diagnostic script in [Section 2.7](#27-comprehensive-python-diagnostic-script) when executed through VS Code and the terminal. Inspect the terminal's package installation location and compare lists of installed packages. 
 
 ```bash
 which python3
@@ -45,7 +45,7 @@ python3 -m pip show numpy
 
 NumPy is used here as an illustrative package.
 
-**Resolution:** Select `.venv/bin/python` in VS Code. Check the extension's automatic terminal activation settings, which may vary by extension version. Close the existing terminal and open a new one. If activation still fails, activate manually from the project root. Below `verify_environment.py` is defined in [Section 2.7](#27-comprehensive-python-diagnostic-script)
+**Resolution:** Select `.venv/bin/python` in VS Code. Check the extension's automatic terminal activation settings, which may vary by extension version. Close the existing terminal and open a new one. If activation still fails, activate manually from the project root. The `verify_environment.py` is provided in [Section 2.7](#27-comprehensive-python-diagnostic-script)
 
 ```bash
 source .venv/bin/activate
@@ -58,7 +58,7 @@ Alternatively, invoke the intended interpreter directly:
 .venv/bin/python verify_environment.py
 ```
 
-Only if the required package is missing from the intended environment, install it there:
+Install the required package only if it is missing from the intended environment:
 
 ```bash
 .venv/bin/python -m pip install numpy
@@ -76,7 +76,7 @@ If the import still fails, inspect the traceback, the import name and any local 
 
 Two common sources of confusion are a prompt displaying `(.venv)` while Python runs outside the environment, and the apparent disappearance of the environment after closing a terminal.
 
-In the first case, an explicitly invoked system interpreter or overridden command resolution may bypass the activated environment. Compare these commands in an activated terminal (alternatively you can use `verify_environment.py` in [Section 2.7](#27-comprehensive-python-diagnostic-script)):
+In the first case, an explicitly invoked system interpreter or overridden command resolution may bypass the activated environment. Compare these commands in an activated terminal (alternatively, you can use `verify_environment.py` in [Section 2.7](#27-comprehensive-python-diagnostic-script)):
 
 [Appendix A](python-virtual-environments-appendix.md) contains the expected values for different scenaria.
 

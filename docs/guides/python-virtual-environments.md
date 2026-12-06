@@ -90,14 +90,14 @@ It is important to note that activating a virtual environment is not strictly ne
 .venv/bin/python
 ```
 
-Therefore there are three ways to invoke Python: 
+Therefore, there are three ways to invoke Python: 
 
 - Execute `python3` and let the shell resolve the executable through `PATH`.
-- Execute the virtual environment interpreter directly: `.venv/bin/python`.
+- Execute the virtual environment's interpreter directly: `.venv/bin/python`.
 - Execute the system interpreter directly: `/usr/bin/python3`.
 
 
-The tables in [Appendix A](../reference/python-virtual-environments-appendix.md) illustrate the values of the attributes for different activation scenaria and Python invocation commands.
+The tables in [Appendix A](../reference/python-virtual-environments-appendix.md) illustrate the values of the attributes for different activation scenaria and commands used to invoke Python.
 
 ### 2.4 The Virtual Environment Configuration File
 
@@ -111,7 +111,7 @@ include-system-site-packages = false
 
 By default, the flag is false and system-wide packages are not available within the project.
 
-They do not, however, provide complete operating system isolation. Unlike containers or virtual machines, Python virtual environments primarily address Python interpreter and dependency management.
+Python virtual environments do not, however, provide complete operating system isolation. Unlike containers or virtual machines, Python virtual environments primarily address Python interpreter and dependency management.
 
 ## 3. Practical How-to Guides
 
@@ -162,6 +162,10 @@ They contain installed dependencies, executable files and potentially platform-s
 
 Instead, the virtual environment directory should be excluded by adding the following rule to the project's `.gitignore` file.
 
+```gitignore
+.venv/
+```
+
 The following commands are useful:
 
 | Command | Outcome |
@@ -170,7 +174,7 @@ The following commands are useful:
 | `git ls-files -- .venv/` | List tracked files inside the directory |
 | `git status --short --ignored` | Display repository status, including ignored files |
 
-Running `git check-ignore -v .venv/` identifies the exact rule in `.gitignore` responsible for excluding the `.venv/` directory. As an additional verification step, an empty output from `git ls-files -- .venv/` confirms that no files within the directory are tracked by Git. Finally, running `git status --short --ignored` and observing the output `!! .venv/` confirms that the directory is ignored.
+Running `git check-ignore -v .venv/` identifies the exact rule in `.gitignore` responsible for excluding the `.venv/` directory. As an additional verification step, no output from `git ls-files -- .venv/` confirms that no files within the directory are tracked by Git. Finally, running `git status --short --ignored` and observing the output `!! .venv/` confirms that the directory is ignored.
 
 !!! Note "Ignoring tracked files"
     An important distinction is that adding a directory to `.gitignore` does not automatically stop Git from tracking files that have already been committed. To stop tracking a previously tracked virtual environment while retaining its local files, remove it from the Git index:
@@ -233,7 +237,7 @@ python3 -c "import sys; print(sys.executable, sys.prefix, sys.base_prefix)"
 echo "$VIRTUAL_ENV"
 ```
 
-For a more readable comparison, run [verify_environment.py](../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script) from VS Code and the Terminal.
+For a more readable comparison, run [verify_environment.py](../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script) from VS Code and the terminal.
 
 Different prefixes indicate execution inside a standard `venv` environment. `VIRTUAL_ENV`, by contrast, indicates shell activation. See [Appendix A](../reference/python-virtual-environments-appendix.md) for all eight execution scenarios.
 

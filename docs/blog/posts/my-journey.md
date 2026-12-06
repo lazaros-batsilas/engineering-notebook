@@ -10,9 +10,9 @@ categories:
 
 The Engineering Notebook documents my efforts to consolidate my knowledge of conventional software engineering and artificial intelligence, with the goal of becoming a competent AI engineer.
 
-I begin this endavor with professional experience in Java and Spring Boot, alongside knowledge of Python, machine learning, software engineering and mathematics.
+I begin this endavour with professional experience in Java and Spring Boot, alongside knowledge of Python, machine learning, software engineering and mathematics.
 
-In light of frustration and uncertainty resulted from the recent developments in AI, I decided to turn these concerns into an opportunity for professional growth. I chose to use ChatGPT to help me develop a structured, personalized learning paradigm.
+In response to the frustration and uncertainty arising from the recent developments in AI, I decided to turn these concerns into an opportunity for professional growth. I chose to use ChatGPT to help me develop a structured, personalized learning paradigm.
 
 <!-- more -->
 
@@ -22,9 +22,9 @@ I intend to place particular emphasis on active learning and practical experimen
 
 Rather than simply reading explanations or following tutorials, I want to ask questions, challenge my assumptions, develop mental models and verify my understanding through practical exercises.
 
-An important principle of this journey is that I will only progress to the next topic once I have sufficiently understood the current one and verified my knowledge through practice or assessment. 
+An important principle of this journey is that I will only progress to the next topic once I have developed a solid understanding of the current topic and verified my knowledge through practice or assessment. 
 
-Importantly I will be using ChatGPT as a tutor to help me assess my understading of a topic through quizes and practical assignments.
+Importantly, I will be using ChatGPT as a tutor to help me assess my understanding of a topic through quizzes and practical assignments.
 
 Whenever necessary, I will revisit earlier concepts, investigate gaps in my understanding and spend additional time consolidating my knowledge.
 
@@ -56,7 +56,7 @@ I have organized the website into three complementary sections, each serving a d
 
 ### [Blog](../index.md)
 
-The blog is a personal account of my learning journey. It reflects my thoughts, intuitions, discoveries, challenges and lessons learned, alongside practical advice that others may find useful.
+The blog is a personal account of my learning journey. It reflects my thoughts, insights, discoveries, challenges and lessons learned, alongside practical advice that others may find useful.
 
 My journey will not necessarily follow a linear sequence. Occasionally, I may deviate from the original learning path to explore a particular tool, investigate an unexpected behavior or become more familiar with a verification method.
 
@@ -66,13 +66,13 @@ I consider these deviations a valuable part of the learning process rather than 
 
 The technical guides provide structured, practical explanations of how to accomplish specific tasks. They include implementation steps, configuration examples and relevant commands.
 
-Their purpose is to translate theoretical knowledge into practical and reproducible solutions and to serve as a reference for other users to follow.
+Their purpose is to translate theoretical knowledge into practical and reproducible solutions and to serve as a practical reference for others.
 
 ### [Technical Reference](../../reference/index.md)
 
 The technical reference serves as my long-term knowledge base. It contains more comprehensive explanations of technical concepts, underlying mechanisms, useful commands, troubleshooting scenarios and common pitfalls.
 
-## Note
+## How I use AI
 
 This blog relies heavily on AI for identifying new features to explore, assisting with implementation, creating quizzes, and organising my thoughts. However, I strive to use AI critically rather than passively. I will provide the initial ideas, direction, and structure, while using AI to refine and expand upon them. Ultimately, AI serves as a learning companion rather than a substitute for independent thinking.
 

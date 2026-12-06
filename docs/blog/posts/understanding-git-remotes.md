@@ -24,7 +24,7 @@ The distinction between them is fundamental:
 
 Unlike a branch, `origin` does not point to a commit or track version history. It contains configuration that enables Git to communicate with a remote repository. Both `origin/main` and `main`, on the other hand, are references that point to commits.
 
-Since `origin/main` is a local construct, there must be a mechanism for updating it with information from the remote repository. This is accomplished by the `fetch` command:
+Since `origin/main` is a local construct, there must be a mechanism for updating it with information from the remote repository. This is accomplished using git fetch:
 
 ```bash
 git fetch origin
@@ -46,7 +46,7 @@ Although `origin/HEAD` is not fixed, its target rarely changes during the lifeti
 
 ## Comparing Local and Remote Branch Histories
 
-The following commands allow me to examine incoming, outgoing and diverging commits:
+The following commands allow me to examine incoming and outgoing commits, as well as branch divergence:
 
 ```bash
 git log main..origin/main --oneline
@@ -94,9 +94,9 @@ This exercise has provided several useful insights:
 - The three-dot notation in commit selection represents the symmetric difference between those sets of commits.
 - The `git rev-list --left-right --count A...B` command outputs two numbers. The left count corresponds to `B..A`, whereas the right count corresponds to `A..B`.
 
-Interpreting revision ranges as set mathematical operations can invoke a clearer mental model of how Git compares branch histories.
+Interpreting revision ranges as Mmathematical set operations can help develop a clearer mental model of how Git compares branch histories.
 
 ## Further Reading
 
 For a practical overview of the relevant Git commands and their usage,
-see [Git Remotes](../../reference/git-remotes-reference.md) reference.
+see the [Git Remotes](../../reference/git-remotes-reference.md) reference.

@@ -75,7 +75,7 @@ I initially performed a case-insensitive search for references to the previous p
 git grep -in -e 'technical-mastery' -e 'technical mastery'
 ```
 
-I then used `sed` to replace references in selected files. I had to done this multiple times because of the different versions of the string (uppercase, hyphenated and so on) and different file folders in the code base. An example is below.
+I then used sed to replace references in selected files. Several substitutions were necessary to account for different capitalisation and hyphenation patterns, as well as the distribution of files across different directories. The following is an example:
 
 ```bash
 sed -i 's|Technical Mastery|The Engineering Notebook|g' docs/blog/posts/*.md
@@ -93,9 +93,9 @@ python -m mkdocs build --strict
 ```
 
 ## What I learned
-
-- Changing the name of the project seemed at first daunting but it turned out to be not so difficult.
-- Perhaps the trickiest part is updating the occurances of the inital name in all files of the project.
-- A good approach is to count all matches with possible variations of the target string using grep, and then divide up more specific matches for making chnages using sed
+- Renaming the project initially seemed daunting, but the process turned out to be fairly straightforward.
+- Perhaps the most challenging part was identifying and updating all references to the original project name throughout the repository.
+- A useful approach is to identify all variations of the target string using grep and then perform more targeted substitutions using sed.
+- Automated substitutions should always be followed by a manual review, as the surrounding context may require additional adjustments.
 
 The project now continues under its new identity: **The Engineering Notebook**.

@@ -7,7 +7,7 @@ categories:
 
 # Python Virtual Environments: Beyond the Basics
 
-I decided to start my Engineering Network journey with Python virtual environments. Before exploring more advanced technologies, I want to establish a solid understanding of the tools I will be using along the way.
+I decided to start my Engineering Notebook journey with Python virtual environments. Before exploring more advanced technologies, I want to establish a solid understanding of the tools I will be using along the way.
 
 Virtual environments are relatively straightforward. They allow each project to maintain its own Python environment and dependencies without interfering with the system-wide installation. Nevertheless, there are a few subtleties worth understanding.
 
@@ -31,16 +31,16 @@ Activating a virtual environment prepends its `bin` directory to `PATH`, giving 
 Three Python attributes help develop a clearer mental model:
 
 - `sys.executable`: Which Python executable am I running?
-- `sys.prefix`: Which environment is Python currently operating within?
-- `sys.base_prefix`: Which base Python installation underlies this environment?
+- `sys.prefix`: Which environment is Python currently running in?
+- `sys.base_prefix`: Which base Python installation is this environment based on??
 
-On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/engineering-notebook/.venv`, depending on the interpreter being invoked. Note that both these values implicitly imply the existende of the `bin` folder.
+On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/engineering-notebook/.venv`, depending on the interpreter being invoked. Note that both these values imply the existense of the `bin` folder.
 
 I find `sys.base_prefix` less informative on its own. Its usefulness becomes apparent when comparing it with `sys.prefix`. If they differ, Python is running inside a virtual environment created with `venv`.
 
 Another interesting detail is the `pyvenv.cfg` configuration file. In particular, the setting `include-system-site-packages = false` prevents the virtual environment from accessing the base installation's site-packages.
 
-Although this means that project dependencies must be installed separately even when they are already available system-wide, the setting provides better isolation and is disabled by default.
+Although this means that project dependencies must be installed separately, even when they are already available system-wide, it provides better dependency isolation. Access to system-wide site-packages is disabled by default.
 
 ## Dependency management and version control
 
@@ -60,11 +60,11 @@ Since I had already generated a Python-specific `.gitignore` file when creating 
 - `git ls-files`
 - `git status --ignored`
 
-## Python environments and VS Code. A small troubleshooting experience
+## Python Environments and VS Code: A Troubleshooting Experience
 
 Selecting an interpreter in VS Code is straightforward, provided the Python extension is installed.
 
-Initially, I had not installed this extension, which explained why the interpreter selection functionality was unavailable.
+Initially, I had not installed the Python extension, which explained why the interpreter selection feature was unavailable.
 
 More importantly, selecting an interpreter in VS Code and invoking Python from a terminal are conceptually different operations. I prefer to verify which interpreter is actually running rather than rely entirely on the editor's configuration.
 
