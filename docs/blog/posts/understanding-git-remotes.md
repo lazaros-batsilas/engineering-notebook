@@ -94,7 +94,7 @@ This exercise has provided several useful insights:
 - The three-dot notation in commit selection represents the symmetric difference between those sets of commits.
 - The `git rev-list --left-right --count A...B` command outputs two numbers. The left count corresponds to `B..A`, whereas the right count corresponds to `A..B`.
 
-Interpreting revision ranges as Mmathematical set operations can help develop a clearer mental model of how Git compares branch histories.
+Interpreting revision ranges as mathematical set operations can help develop a clearer mental model of how Git compares branch histories.
 
 ## Further Reading
 

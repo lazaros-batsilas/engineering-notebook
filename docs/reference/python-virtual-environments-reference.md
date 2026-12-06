@@ -45,7 +45,7 @@ python3 -m pip show numpy
 
 NumPy is used here as an illustrative package.
 
-**Resolution:** Select `.venv/bin/python` in VS Code. Check the extension's automatic terminal activation settings, which may vary by extension version. Close the existing terminal and open a new one. If activation still fails, activate manually from the project root. The `verify_environment.py` is provided in [Section 2.7](#27-comprehensive-python-diagnostic-script)
+**Resolution:** Select `.venv/bin/python` in VS Code. Check the extension's automatic terminal activation settings, which may vary by extension version. Close the existing terminal and open a new one. If activation still fails, activate manually from the project root. The `verify_environment.py` script is provided in [Section 2.7](#27-comprehensive-python-diagnostic-script)
 
 ```bash
 source .venv/bin/activate

@@ -199,7 +199,7 @@ nav:
       - Overview: guides/index.md
       - Development Environment: guides/development-environment.md
       - Python Virtual Environments: guides/python-virtual-environments.md
-      - MkDocs: guides/mkdocs.md
+      - MkDocs: guides/mkdocs-basics.md
   - Technical Reference:
       - Overview: reference/index.md
       - Git Remotes: reference/git-remotes-reference.md

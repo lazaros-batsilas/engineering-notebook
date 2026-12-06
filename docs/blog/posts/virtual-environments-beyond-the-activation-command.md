@@ -32,9 +32,9 @@ Three Python attributes help develop a clearer mental model:
 
 - `sys.executable`: Which Python executable am I running?
 - `sys.prefix`: Which environment is Python currently running in?
-- `sys.base_prefix`: Which base Python installation is this environment based on??
+- `sys.base_prefix`: Which base Python installation is this environment based on?
 
-On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/engineering-notebook/.venv`, depending on the interpreter being invoked. Note that both these values imply the existense of the `bin` folder.
+On my system, `sys.base_prefix` is `/usr`, whereas `sys.prefix` is either `/usr` or `~/Projects/engineering-notebook/.venv`, depending on the interpreter being invoked. Note that both these values imply the existence of the `bin` folder.
 
 I find `sys.base_prefix` less informative on its own. Its usefulness becomes apparent when comparing it with `sys.prefix`. If they differ, Python is running inside a virtual environment created with `venv`.
 

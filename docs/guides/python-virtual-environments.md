@@ -97,7 +97,7 @@ Therefore, there are three ways to invoke Python:
 - Execute the system interpreter directly: `/usr/bin/python3`.
 
 
-The tables in [Appendix A](../reference/python-virtual-environments-appendix.md) illustrate the values of the attributes for different activation scenaria and commands used to invoke Python.
+The tables in [Appendix A](../reference/python-virtual-environments-appendix.md) illustrate the values of the attributes for different activation scenarios and commands used to invoke Python.
 
 ### 2.4 The Virtual Environment Configuration File
 

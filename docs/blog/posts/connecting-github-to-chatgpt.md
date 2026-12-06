@@ -45,6 +45,6 @@ However, this setting does not alter the underlying permissions granted to the a
 
 Therefore, the connection is not strictly read-only. Instead, write operations are subject to an additional approval mechanism within ChatGPT.
 
-I also decided to adopt a read-only working policy. I will use AI to review repository content and to suggest improvements, while retaining responsibilty for editing files, staging changes, creating commits and pushing them to GitHub.
+I also decided to adopt a read-only working policy. I will use AI to review repository content and to suggest improvements, while retaining responsibility for editing files, staging changes, creating commits and pushing them to GitHub.
 
 Finally, the integration provides access to the remote repository, not to my local filesystem or uncommitted changes.
