@@ -1,6 +1,3 @@
-hide:
-  - toc
-
 # Technical Documentation
 # General website configuration
 site_name: The Engineering Notebook
@@ -9,6 +6,9 @@ site_description: My journey towards AI Engineering
 # Directory configuration
 docs_dir: docs
 site_dir: site
+
+extra_css:
+  - stylesheets/extra.css
 
 # Theme configuration
 theme:
@@ -63,35 +63,35 @@ nav:
       - Overview: guides/index.md
 
       - Connecting GitHub to ChatGPT:
-          - Troubleshooting: troubleshooting/connecting-github-to-chatgpt-troubleshooting.md
-          - Command and Prompt Reference: command-reference/connecting-github-to-chatgpt-commands.md
+          - Troubleshooting: guides/troubleshooting/connecting-github-to-chatgpt-troubleshooting.md
+          - Command and Prompt Reference: guides/command-reference/connecting-github-to-chatgpt-commands.md
 
       - Renaming the Project:
-          - Troubleshooting: troubleshooting/renaming-the-project-troubleshooting.md
-          - Command Reference: command-reference/renaming-the-project-commands.md
+          - Troubleshooting: guides/troubleshooting/renaming-the-project-troubleshooting.md
+          - Command Reference: guides/command-reference/renaming-the-project-commands.md
 
       - Working with grep and sed:
-          - Troubleshooting: troubleshooting/grep-and-sed-troubleshooting.md
-          - Command Reference: command-reference/grep-and-sed-commands.md
+          - Troubleshooting: guides/troubleshooting/grep-and-sed-troubleshooting.md
+          - Command Reference: guides/command-reference/grep-and-sed-commands.md
 
       - Creating a Static Website with MkDocs:
           - Technical Guide: guides/mkdocs-basics.md
-          - Troubleshooting: troubleshooting/mkdocs-basics-troubleshooting.md
-          - Command Reference: command-reference/mkdocs-basics-commands.md
+          - Troubleshooting: guides/troubleshooting/mkdocs-basics-troubleshooting.md
+          - Command Reference: guides/command-reference/mkdocs-basics-commands.md
 
       - Understanding Git Remotes:
           - Technical Guide: guides/git-remotes.md
-          - Troubleshooting: troubleshooting/git-remotes-troubleshooting.md
-          - Command Reference: command-reference/git-remotes-commands.md
+          - Troubleshooting: guides/troubleshooting/git-remotes-troubleshooting.md
+          - Command Reference: guides/command-reference/git-remotes-commands.md
 
       - Python Virtual Environments:
           - Technical Guide: guides/python-virtual-environments.md
-          - Troubleshooting: troubleshooting/python-virtual-environments-troubleshooting.md
-          - Command Reference: command-reference/python-virtual-environments-commands.md
+          - Troubleshooting: guides/troubleshooting/python-virtual-environments-troubleshooting.md
+          - Command Reference: guides/command-reference/python-virtual-environments-commands.md
 
       - Development Environment:
           - Technical Guide: guides/development-environment.md
-          - Troubleshooting: troubleshooting/development-environment-troubleshooting.md
-          - Command Reference: command-reference/development-environment-commands.md
+          - Troubleshooting: guides/troubleshooting/development-environment-troubleshooting.md
+          - Command Reference: guides/command-reference/development-environment-commands.md
 
   - Knowledge Checks: knowledge-checks/index.md

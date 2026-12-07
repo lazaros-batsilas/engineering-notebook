@@ -11,7 +11,7 @@ Resources are organized by topic.
 
 ### Connecting GitHub to ChatGPT
 
-[Troubleshooting](troubleshooting/github-plugin-troubleshoooting.md) · [Command Reference](command-reference/github-plugin-commands.md)
+[Troubleshooting](troubleshooting/github-plugin-troubleshooting.md) · [Command Reference](command-reference/github-plugin-commands.md)
 { .resource-links }
 
 ---

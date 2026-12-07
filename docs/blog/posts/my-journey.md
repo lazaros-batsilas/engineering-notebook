@@ -52,33 +52,23 @@ Although this program provides a general direction, I do not intend to follow it
 
 ## The Structure of The Engineering Notebook
 
-I have organized the website into four complementary sections, each serving a different purpose.
+I have organized the website into three complementary sections, each serving a different purpose.
 
 ### [Blog](../index.md)
 
 The blog is a personal account of my learning journey. It reflects my thoughts, insights, discoveries, challenges and lessons learned, alongside practical advice that others may find useful.
 
-My journey will not necessarily follow a linear sequence. Occasionally, I may deviate from the original learning path to explore a particular tool, investigate an unexpected behavior or become more familiar with a verification method.
+### [Technical Documentation](../../guides/index.md)
 
-I consider these deviations a valuable part of the learning process rather than distractions from it.
+The technical documentation complements the blog by providing structured explanations, implementation examples, reproducible procedures, troubleshooting scenarios and command references.
 
-### [Technical Guides](../../guides/index.md)
-
-The technical guides provide structured, practical explanations of how to accomplish specific tasks. They include implementation steps, configuration examples and relevant commands.
-
-Their purpose is to translate theoretical knowledge into practical and reproducible solutions and to serve as a practical reference for others.
-
-### [Technical Reference](../../reference/index.md)
-
-The technical reference serves as my long-term knowledge base. It contains more comprehensive explanations of technical concepts, underlying mechanisms, useful commands, troubleshooting scenarios and common pitfalls.
+Resources are organized by topic, with dedicated technical guides where additional explanations are necessary.
 
 ### [Knowledge Checks](../../knowledge-checks/index.md)
 
 The knowledge checks contain comprehension questions, quizzes and practical exercises designed to assess and consolidate technical knowledge.
 
-Their purpose is to verify understanding of the underlying mechanisms, challenge assumptions and identify gaps in knowledge.
-
-I also intend to revisit these questions periodically to assess long-term retention rather than merely my understanding immediately after studying a topic.
+Their purpose is to verify understanding of the underlying mechanisms, challenge assumptions, identify gaps in knowledge and assess long-term retention.
 
 ## How I use AI
 

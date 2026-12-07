@@ -1,17 +1,13 @@
-# The Engineering Notebook
-
-A personal journey through software engineering and artificial intelligence.
-
-The Engineering Notebook documents my efforts to deepen my technical knowledge, develop reliable engineering practices and acquire the skills required to become a competent AI engineer.
-
-My approach to learning emphasizes curiosity, practical experimentation, independent thinking and the verification of my understading before progressing to new topics.
-
 ## Explore The Engineering Notebook
 
 ### [Blog](blog/index.md)
 
 Personal reflections, insights, discoveries, challenges and lessons learned along the way.
 
-### [Technical Guides](guides/index.md)
+### [Technical Documentation](guides/index.md)
 
-Practical walkthroughs, implementation examples, reproducible procedures and troubleshooting
+Structured technical explanations, reproducible procedures, troubleshooting scenarios and command references.
+
+### [Knowledge Checks](knowledge-checks/index.md)
+
+Comprehension questions, quizzes and practical exercises designed to assess and consolidate technical knowledge.

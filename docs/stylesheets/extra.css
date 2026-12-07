@@ -1,0 +1,8 @@
+.md-typeset .resource-links {
+    font-size: 0.75rem;
+    margin-top: -0.5rem;
+}
+
+.md-typeset .resource-links a:hover {
+    text-decoration: underline;
+}
