@@ -1,11 +1,57 @@
-# Technical Guides
+---
+hide:
+  - toc
+---
 
-This section contains practical guides developed throughout my Engineering Notebook journey.
+# Technical Documentation
 
-The guides focus on implementing technical concepts through structured explanations, configuration examples and reproducible procedures.
+This section contains technical resources developed throughout my Engineering Notebook journey, including structured explanations, reproducible procedures, troubleshooting scenarios and command references.
 
-## Available Guides
+Resources are organized by topic.
 
-- [Development Environment](development-environment.md)
-- [Python Virtual Environments](python-virtual-environments.md)
-- [Creating a Static Website with MkDocs](mkdocs-basics.md)
+### Connecting GitHub to ChatGPT
+
+[Troubleshooting](troubleshooting/github-plugin-troubleshoooting.md) · [Command Reference](command-reference/github-plugin-commands.md)
+{ .resource-links }
+
+---
+
+### Renaming the Project
+
+[Troubleshooting](troubleshooting/renaming-the-project-troubleshooting.md) · [Command Reference](command-reference/renaming-the-project-commands.md)
+{ .resource-links }
+
+---
+
+### Working with grep and sed
+
+[Troubleshooting](troubleshooting/grep-and-sed-troubleshooting.md) · [Command Reference](command-reference/grep-and-sed-commands.md)
+{ .resource-links }
+
+---
+
+### Creating a Static Website with MkDocs
+
+[Technical Guide](mkdocs-basics.md) · [Troubleshooting](troubleshooting/mkdocs-basics-troubleshooting.md) · [Command Reference](command-reference/mkdocs-basics-commands.md)
+{ .resource-links }
+
+---
+
+### Understanding Git Remotes
+
+[Technical Guide](git-remotes.md) · [Troubleshooting](troubleshooting/git-remotes-troubleshooting.md) · [Command Reference](command-reference/git-remotes-commands.md)
+{ .resource-links }
+
+---
+
+### Python Virtual Environments
+
+[Technical Guide](python-virtual-environments.md) · [Troubleshooting](troubleshooting/python-virtual-environments-troubleshooting.md) · [Command Reference](command-reference/python-virtual-environments-commands.md)
+{ .resource-links }
+
+---
+
+### Development Environment
+
+[Technical Guide](development-environment.md) · [Troubleshooting](troubleshooting/development-environment-troubleshooting.md) · [Command Reference](command-reference/development-environment-commands.md)
+{ .resource-links }

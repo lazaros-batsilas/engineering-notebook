@@ -14,8 +14,4 @@ Personal reflections, insights, discoveries, challenges and lessons learned alon
 
 ### [Technical Guides](guides/index.md)
 
-Practical walkthroughs, implementation examples and reproducible procedures.
-
-### [Technical Reference](reference/index.md)
-
-Detailed technical explanations, underlying mechanisms, essential commands, troubleshooting scenarios and verification methods.
+Practical walkthroughs, implementation examples, reproducible procedures and troubleshooting

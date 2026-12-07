@@ -158,8 +158,17 @@ The next stage of the programme will focus on:
 4. Running the website locally.
 5. Deploying the website through GitHub Pages.
 
-## References
 
+## Supplementary Documentation
+
+This article accompanies the blog post [Building my Development Environment.](../blog/posts/building-my-development-environment.md)
+
+- [Troubleshooting and Diagnostics](troubleshooting/development-environment-troubleshooting.md)
+- [Command Reference](command-reference/development-environment-commands.md)
+
+## Further Reading
+
+For more information see the following:
 - [Linux Mint Documentation](https://linuxmint.com/documentation.php)
 - [Python Documentation](https://docs.python.org/3/)
 - [Git Documentation](https://git-scm.com/doc)

@@ -88,6 +88,8 @@ A future migration may therefore become necessary.
 - Individual Markdown files can also be explicitly registered in the `nav` section of `mkdocs.yml`. This determines the navigation hierarchy, ordering and links displayed in the sidebar.
 - The Material blog plugin automatically discovers blog posts in the blog/posts/ directory and generates a chronological listing based on their publication dates. Individual posts require neither explicit links in the blog index page nor separate entries in the nav section of mkdocs.yml.
 
-## Further Reading
+## Supplementary Documentation
 
-For a more detailed approach to MkDocs see [related Technical Guide](../../guides/mkdocs-basics.md)
+- [MkDocs - Technical Guide](../../guides/mkdocs-basics.md)
+- [MkDocs - Troubleshooting](../../guides/troubleshooting/mkdocs-basics-troubleshooting.md)
+- [MkDocs - Command Reference](../../guides/command-reference/mkdocs-basics-commands.md)

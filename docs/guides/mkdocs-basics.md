@@ -391,8 +391,14 @@ A successful build does not automatically deploy the website.
 | `mkdocs build --help` | Display build options |
 | `mkdocs serve --help` | Display server options |
 
-## Further Reading
+## Supplementary Documentation
 
-- [Related post](../blog/posts/create-website-with-mkdocs.md)
+This article accompanies the blog post [Create Website with MkDocs.](../blog/posts/create-website-with-mkdocs.md)
+
+- [Troubleshooting and Diagnostics](troubleshooting/mkdocs-basics-troubleshooting.md)
+- [Command Reference](command-reference/mkdocs-basics-commands.md)
+
+## Further Reading
+For more information see the following:
 - [MkDocs Configuration Reference](https://www.mkdocs.org/user-guide/configuration/)
 - [MkDocs Command-Line Interface](https://www.mkdocs.org/user-guide/cli/)

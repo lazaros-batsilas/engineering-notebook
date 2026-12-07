@@ -1,4 +1,7 @@
+hide:
+  - toc
 
+# Technical Documentation
 # General website configuration
 site_name: The Engineering Notebook
 site_description: My journey towards AI Engineering
@@ -54,18 +57,41 @@ markdown_extensions:
 # Website navigation
 nav:
   - Home: index.md
-
   - Blog: blog/index.md
 
-  - Technical Guides:
+  - Technical Documentation:
       - Overview: guides/index.md
-      - Development Environment: guides/development-environment.md
-      - Python Virtual Environments: guides/python-virtual-environments.md
-      - Create a Static Webpage with MkDocs: guides/mkdocs-basics.md
 
-  - Technical Reference:
-      - Overview: reference/index.md
+      - Connecting GitHub to ChatGPT:
+          - Troubleshooting: troubleshooting/connecting-github-to-chatgpt-troubleshooting.md
+          - Command and Prompt Reference: command-reference/connecting-github-to-chatgpt-commands.md
+
+      - Renaming the Project:
+          - Troubleshooting: troubleshooting/renaming-the-project-troubleshooting.md
+          - Command Reference: command-reference/renaming-the-project-commands.md
+
+      - Working with grep and sed:
+          - Troubleshooting: troubleshooting/grep-and-sed-troubleshooting.md
+          - Command Reference: command-reference/grep-and-sed-commands.md
+
+      - Creating a Static Website with MkDocs:
+          - Technical Guide: guides/mkdocs-basics.md
+          - Troubleshooting: troubleshooting/mkdocs-basics-troubleshooting.md
+          - Command Reference: command-reference/mkdocs-basics-commands.md
+
+      - Understanding Git Remotes:
+          - Technical Guide: guides/git-remotes.md
+          - Troubleshooting: troubleshooting/git-remotes-troubleshooting.md
+          - Command Reference: command-reference/git-remotes-commands.md
+
       - Python Virtual Environments:
-          - Troubleshooting and Commands: reference/python-virtual-environments-reference.md
-          - Appendix: reference/python-virtual-environments-appendix.md
-      - Git Remotes and Branch Diagnostics: reference/git-remotes-reference.md
+          - Technical Guide: guides/python-virtual-environments.md
+          - Troubleshooting: troubleshooting/python-virtual-environments-troubleshooting.md
+          - Command Reference: command-reference/python-virtual-environments-commands.md
+
+      - Development Environment:
+          - Technical Guide: guides/development-environment.md
+          - Troubleshooting: troubleshooting/development-environment-troubleshooting.md
+          - Command Reference: command-reference/development-environment-commands.md
+
+  - Knowledge Checks: knowledge-checks/index.md

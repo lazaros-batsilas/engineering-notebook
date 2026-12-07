@@ -38,9 +38,8 @@ My advice is to verify existing configurations rather than take them for granted
 
 I want my development environment to be something I understand and can reproduce, rather than something that simply happens to work.
 
-## Further Reading
+## Supplementary Documentation
 
-For a detailed walkthrough of my development environment, including
-tool configuration and Git setup, see:
-
-- [Setting Up a Professional Python Development Environment on Linux](../../guides/development-environment.md)
+- [Development Environment - Technical Guide](../../guides/development-environment.md)
+- [Development Environment - Troublesooting](../../guides/troubleshooting/development-environment-troubleshooting.md)
+- [Development Enviornment - Command Reference](../../guides/command-reference/development-environment-commands.md)

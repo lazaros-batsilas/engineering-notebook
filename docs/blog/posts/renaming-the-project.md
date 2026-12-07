@@ -99,3 +99,8 @@ python -m mkdocs build --strict
 - Automated substitutions should always be followed by a manual review, as the surrounding context may require additional adjustments.
 
 The project now continues under its new identity: **The Engineering Notebook**.
+
+This post is also accompanied by troubleshooting and command reference sections:
+
+- [Renaming the project - Troubleshooting](../../guides/troubleshooting/renaming-of-the-project-troubleshooting.md)
+- [Renaming the project - Command Reference](../../guides/command-reference/renaming-of-the-project-commands.md)

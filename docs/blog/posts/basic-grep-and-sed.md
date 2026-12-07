@@ -58,3 +58,8 @@ As a result, the images in the guide files were rendered correctly.
 - After performing a substitution, I can use `grep` to check for remaining occurrences of the original pattern and `git diff` to review the modifications.
 - My most important takeaway is the value of automating repetitive text modifications. Although manual editing may initially seem easier, it can become cumbersome and error-prone when multiple files require identical changes.
 - The scope of a search does not necessarily have to be the same as the scope of a substitution. For example, it may be easier to search recursively throughout the documentation directory for potentially outdated relative paths and then perform substitutions separately for each directory. This is particularly useful when the required changes depend on the location of each file.
+
+## Supplementary Documentation
+
+- [Basic grep and sed - Troubleshooting](../../guides/troubleshooting/grep-and-sed-troubleshooting.md)
+- [Basic grep and sed - Command Reference](../../guides/command-reference/grep-and-sed-commands.md)

@@ -81,11 +81,8 @@ My main takeaway is that virtual environments do not require a particularly comp
 
 More generally, I believe that understanding the mechanisms behind our development tools, rather than simply memorizing commands, makes troubleshooting considerably easier.
 
-## Further Reading
+## Supplementary Documentation
 
-For practical implementation details, technical explanations
-and troubleshooting methods, see:
-
-- [Technical Guide: Python Virtual Environments](../../guides/python-virtual-environments.md)
-- [Technical Reference: Troubleshooting and Commands](../../reference/python-virtual-environments-reference.md)
-- [Appendix: Interpreter and Prefix Comparison Tables](../../reference/python-virtual-environments-appendix.md)
+- [Python Virtual Environments - Technical Guide](../../guides/python-virtual-environments.md)
+- [Python Virtual Environments - Troubleshooting](../../guides/troubleshooting/python-virtual-environments-troubleshooting.md)
+- [Python Virtual Environments - Command Reference](../../guides/command-reference/python-virtual-environments-commands.md)

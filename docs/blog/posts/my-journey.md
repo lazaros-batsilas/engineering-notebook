@@ -52,7 +52,7 @@ Although this program provides a general direction, I do not intend to follow it
 
 ## The Structure of The Engineering Notebook
 
-I have organized the website into three complementary sections, each serving a different purpose.
+I have organized the website into four complementary sections, each serving a different purpose.
 
 ### [Blog](../index.md)
 
@@ -71,6 +71,14 @@ Their purpose is to translate theoretical knowledge into practical and reproduci
 ### [Technical Reference](../../reference/index.md)
 
 The technical reference serves as my long-term knowledge base. It contains more comprehensive explanations of technical concepts, underlying mechanisms, useful commands, troubleshooting scenarios and common pitfalls.
+
+### [Knowledge Checks](../../knowledge-checks/index.md)
+
+The knowledge checks contain comprehension questions, quizzes and practical exercises designed to assess and consolidate technical knowledge.
+
+Their purpose is to verify understanding of the underlying mechanisms, challenge assumptions and identify gaps in knowledge.
+
+I also intend to revisit these questions periodically to assess long-term retention rather than merely my understanding immediately after studying a topic.
 
 ## How I use AI
 

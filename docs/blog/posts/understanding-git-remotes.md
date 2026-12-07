@@ -60,6 +60,8 @@ The three-dot notation represents the symmetric difference between the sets of c
 
 Reversing the references to `B...A` selects the same set of commits.
 
+Note that the two-dot and three-dot notations have different semantics when used with git diff. Specifically, the two-dot notation compares the file snapshots at the tips of the two branches, whereas the three-dot notation compares the file snapshot at their common ancestor (merge base) with that at the tip of the second branch.
+
 Since `origin/main`, unlike the remote configuration `origin`, points to a commit, I can inspect that commit directly using:
 
 ```bash
@@ -94,9 +96,13 @@ This exercise has provided several useful insights:
 - The three-dot notation in commit selection represents the symmetric difference between those sets of commits.
 - The `git rev-list --left-right --count A...B` command outputs two numbers. The left count corresponds to `B..A`, whereas the right count corresponds to `A..B`.
 
+
 Interpreting revision ranges as mathematical set operations can help develop a clearer mental model of how Git compares branch histories.
 
 ## Further Reading
 
-For a practical overview of the relevant Git commands and their usage,
-see the [Git Remotes](../../reference/git-remotes-reference.md) reference.
+For a more detailed discussion of this topic, refer to the technical guide. This post is also accompanied by troubleshooting and command reference sections:
+
+- [Git Remotes - Technical Guide](../../guides/git-remotes.md)
+- [Git Remotes - Troubleshooting](../../guides/troubleshooting/git-remotes-troubleshooting.md)
+- [Git Remotes - Command Reference](../../guides/command-reference/git-remotes-commands.md)

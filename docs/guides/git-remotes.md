@@ -248,6 +248,12 @@ Expected result:
 
 This confirms that the local branch and its freshly updated remote-tracking reference point to the same commit. It reflects the state of the remote branch at the time of the fetch.
 
-This article accompanies the blog post
-[Understanding Git Remotes Beyond Push and Pull](../blog/posts/understanding-git-remotes.md)
-and provides a practical reference for the concepts discussed there.
+## Supplementary Documentation
+
+This article accompanies the blog post [Understanding git Remotes.](../blog/posts/understanding-git-remotes.md)
+
+- [Troubleshooting and Diagnostics](troubleshooting/git-remotes-troubleshooting.md)
+- [Command Reference](command-reference/git-remotes-commands.md)
+
+
+

@@ -82,7 +82,46 @@ Python exposes several runtime attributes that help identify the interpreter and
 | `sys.base_prefix` | identifies the underlying Python installation's prefix |
 | `VIRTUAL_ENV` | indicates shell activation, not necessarily which interpreter is running |
 
-These values can be inspected using the [diagnostic script in the reference guide](../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script). Python recognises a virtual environment during initialization and configures its runtime paths accordingly. 
+To inspect these values we can save the following as `verify_environment.py` and run it in Python.
+
+```python
+import os
+import site
+import sys
+
+print("Python version:", sys.version)
+print("Python executable:", sys.executable)
+print("Current prefix:", sys.prefix)
+print("Base prefix:", sys.base_prefix)
+print("Running inside venv:", sys.prefix != sys.base_prefix)
+print("VIRTUAL_ENV:", os.environ.get("VIRTUAL_ENV"))
+print("Package directories:", site.getsitepackages())
+```
+
+```bash
+python3 verify_environment.py
+.venv/bin/python verify_environment.py
+/usr/bin/python3 verify_environment.py
+```
+
+
+This script outputs the following:
+
+1. Python version and executable
+2. Values for `prefix` and `base_prefix`
+3. A check whether code is runnning inside a virtual environment
+4. The value of the environmental `VIRTUAL_ENV`
+5. Candidate package locations 
+
+For convenience the values for executable, prefix and base_prefix can alternatively be obtained directly from the command line.
+
+```bash
+which python3
+python3 -c "import sys; print(sys.executable, sys.prefix, sys.base_prefix)"
+echo "$VIRTUAL_ENV"
+```
+
+Running these commands before and after activating the virtual environment helps clarify the meaning of these parameters and how activation affects them.
 
 It is important to note that activating a virtual environment is not strictly necessary to use it. Instead, its Python interpreter can be executed directly:
 
@@ -96,8 +135,7 @@ Therefore, there are three ways to invoke Python:
 - Execute the virtual environment's interpreter directly: `.venv/bin/python`.
 - Execute the system interpreter directly: `/usr/bin/python3`.
 
-
-The tables in [Appendix A](../reference/python-virtual-environments-appendix.md) illustrate the values of the attributes for different activation scenarios and commands used to invoke Python.
+The tables in [Appendix A](#appendix-a-python-interpreter-and-prefix-comparison-tables) illustrate the values of the attributes for different activation scenarios and commands used to invoke Python.
 
 ### 2.4 The Virtual Environment Configuration File
 
@@ -225,61 +263,6 @@ Following installation, the interpreter can be selected as follows:
 
 The resulting path should correspond to the intended Python environment.
 
-## 4. Troubleshooting and Diagnostics
-
-### 4.1 Identifying the Active Interpreter
-
-When a script fails or a package cannot be imported, first identify which Python interpreter is actually running. The terminal prompt alone is not sufficient.
-
-```bash
-which python3
-python3 -c "import sys; print(sys.executable, sys.prefix, sys.base_prefix)"
-echo "$VIRTUAL_ENV"
-```
-
-For a more readable comparison, run [verify_environment.py](../reference/python-virtual-environments-reference.md#27-comprehensive-python-diagnostic-script) from VS Code and the terminal.
-
-Different prefixes indicate execution inside a standard `venv` environment. `VIRTUAL_ENV`, by contrast, indicates shell activation. See [Appendix A](../reference/python-virtual-environments-appendix.md) for all eight execution scenarios.
-
-### 4.2 Resolving Common Environment Problems
-
-If the VS Code terminal uses the wrong interpreter, check `Python: Select Interpreter`, open a new integrated terminal and verify the interpreter again. If necessary, activate the existing environment manually from the project root:
-
-```bash
-source .venv/bin/activate
-which python
-python -m pip --version
-```
-
-If a package is missing, check `python -m pip list` before installing it into the intended environment. Closing a terminal does not delete the environment; use `source .venv/bin/activate` again when needed.
-
-For detailed scenarios, diagnostic steps and solutions, see the [full troubleshooting guide](../reference/python-virtual-environments-reference.md#1-troubleshooting-and-diagnostics).
-
-## 5. Essential Commands
-
-The following commands cover the most common tasks on Linux. Run package-management commands using the intended interpreter, normally after activation.
-
-| Command | Purpose |
-|---|---|
-| `python3 -m venv .venv` | Create a virtual environment |
-| `source .venv/bin/activate` | Activate the existing environment |
-| `deactivate` | Deactivate the current shell environment |
-| `which python3` | Locate Python on PATH |
-| `python --version` | Check the Python version |
-| `echo "$VIRTUAL_ENV"` | Inspect shell activation |
-| `python -m pip --version` | Check pip and its installation location |
-| `python -m pip list` | List installed packages |
-| `python -m pip install package-name` | Install a package |
-| `python -m pip check` | Check declared dependency consistency |
-| `python -m pip show numpy` | Show information for package `numpy` |
-| `python -m pip freeze > requirements.txt` | Export dependencies, overwriting the file |
-| `python -m pip install -r requirements.txt` | Restore dependencies |
-| `git check-ignore -v .venv/` | Identify the applicable ignore rule |
-| `git ls-files -- .venv/` | Check whether environment files are tracked |
-| `git status --short --ignored` | Inspect tracked, untracked and ignored paths |
-
-See the [comprehensive command reference](../reference/python-virtual-environments-reference.md#2-comprehensive-command-reference) for additional commands and VS Code actions.
-
 ## Conclusion
 
 Python virtual environments are a fundamental component of reliable Python development.
@@ -288,7 +271,59 @@ By combining virtual environments with interpreter selection in Visual Studio Co
 
 Understanding the underlying mechanisms, particularly the distinction between shell activation and interpreter initialization, is equally important for diagnosing problems and managing multiple Python projects effectively.
 
-## Further Reading
+See also the following
 
-- [Troubleshooting and Command Reference](../reference/python-virtual-environments-reference.md)
-- [Appendix A: Interpreter and Prefix Comparison Tables](../reference/python-virtual-environments-appendix.md)
+- [Appendix B: Troubleshooting and Diagnostics](#appendix-b-troubleshooting-and-diagnostics)
+- [Appendix C: ](#appendix-c-comprehensive-command-reference)
+
+## Appendix A: Python Interpreter and Prefix Comparison Tables
+
+The tables cover eight valid execution scenarios for the commands considered. The exact paths may differ on other systems. The command `python3` is used because `python` is not necessarily available outside a virtual environment on Linux. Assume commands are executed from the project root, with normal shell configuration and no Python path overrides. `PROJECT` represents the absolute project directory.
+
+## Case I. No virtual environment has been created
+
+| Attribute | `python3` | `/usr/bin/python3` |
+|---|---|---|
+| `sys.executable` | `/usr/bin/python3` | `/usr/bin/python3` |
+| `sys.prefix` | `/usr` | `/usr` |
+| `sys.base_prefix` | `/usr` | `/usr` |
+| `VIRTUAL_ENV` | Not set | Not set |
+| Running inside a virtual environment? | No | No |
+
+Executing `.venv/bin/python` is not possible because the virtual environment does not exist.
+
+## Case II. Virtual environment exists and is activated
+
+Activation prepends `PROJECT/.venv/bin` to the shell's `PATH`.
+
+| Attribute | `python3` | `.venv/bin/python` | `/usr/bin/python3` |
+|---|---|---|---|
+| `sys.executable` | `PROJECT/.venv/bin/python3` | `PROJECT/.venv/bin/python` | `/usr/bin/python3` |
+| `sys.prefix` | `PROJECT/.venv` | `PROJECT/.venv` | `/usr` |
+| `sys.base_prefix` | `/usr` | `/usr` | `/usr` |
+| `VIRTUAL_ENV` | `PROJECT/.venv` | `PROJECT/.venv` | `PROJECT/.venv` |
+| Running inside a virtual environment? | Yes | Yes | No |
+
+**Important:** Explicitly executing `/usr/bin/python3` bypasses the virtual environment's interpreter even when the shell is activated.
+
+## Case III. Virtual environment exists but is deactivated
+
+Deactivation restores the previous `PATH` without deleting the virtual environment.
+
+| Attribute | `python3` | `.venv/bin/python` | `/usr/bin/python3` |
+|---|---|---|---|
+| `sys.executable` | `/usr/bin/python3` | `PROJECT/.venv/bin/python` | `/usr/bin/python3` |
+| `sys.prefix` | `/usr` | `PROJECT/.venv` | `/usr` |
+| `sys.base_prefix` | `/usr` | `/usr` | `/usr` |
+| `VIRTUAL_ENV` | Not set | Not set | Not set |
+| Running inside a virtual environment? | No | Yes | No |
+
+**The decisive factor is which Python interpreter is executed, not whether the virtual environment is activated.**
+
+
+## Supplementary Documentation
+
+This article accompanies the blog post [Virtual  Environments Beyond the Activation Command.](../blog/posts/virtual-environments-beyond-the-activation-command.md)
+
+- [Troubleshooting and Diagnostics](troubleshooting/python-virtual-environments-troubleshooting.md)
+- [Command Reference](command-reference/python-virtual-environments-commands.md)

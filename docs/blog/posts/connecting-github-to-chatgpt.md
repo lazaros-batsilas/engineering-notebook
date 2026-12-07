@@ -48,3 +48,8 @@ Therefore, the connection is not strictly read-only. Instead, write operations a
 I also decided to adopt a read-only working policy. I will use AI to review repository content and to suggest improvements, while retaining responsibility for editing files, staging changes, creating commits and pushing them to GitHub.
 
 Finally, the integration provides access to the remote repository, not to my local filesystem or uncommitted changes.
+
+## Supplementary Documentation
+
+- [Connecting to GitHub - Troubleshooting](../../guides/troubleshooting/github-plugin-troubleshoooting.md)
+- [Connecting to GitHub - Command Reference](../../guides/command-reference/github-plugin-commands.md)
