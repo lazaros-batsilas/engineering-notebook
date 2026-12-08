@@ -271,11 +271,6 @@ By combining virtual environments with interpreter selection in Visual Studio Co
 
 Understanding the underlying mechanisms, particularly the distinction between shell activation and interpreter initialization, is equally important for diagnosing problems and managing multiple Python projects effectively.
 
-See also the following
-
-- [Appendix B: Troubleshooting and Diagnostics](#appendix-b-troubleshooting-and-diagnostics)
-- [Appendix C: ](#appendix-c-comprehensive-command-reference)
-
 ## Appendix A: Python Interpreter and Prefix Comparison Tables
 
 The tables cover eight valid execution scenarios for the commands considered. The exact paths may differ on other systems. The command `python3` is used because `python` is not necessarily available outside a virtual environment on Linux. Assume commands are executed from the project root, with normal shell configuration and no Python path overrides. `PROJECT` represents the absolute project directory.

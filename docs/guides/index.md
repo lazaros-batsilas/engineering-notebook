@@ -18,7 +18,7 @@ Resources are organized by topic.
 
 ### Renaming the Project
 
-[Troubleshooting](troubleshooting/renaming-the-project-troubleshooting.md) · [Command Reference](command-reference/renaming-the-project-commands.md)
+[Troubleshooting](troubleshooting/renaming-of-the-project-troubleshooting.md) · [Command Reference](command-reference/renaming-of-the-project-commands.md)
 { .resource-links }
 
 ---

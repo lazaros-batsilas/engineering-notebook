@@ -63,12 +63,12 @@ nav:
       - Overview: guides/index.md
 
       - Connecting GitHub to ChatGPT:
-          - Troubleshooting: guides/troubleshooting/connecting-github-to-chatgpt-troubleshooting.md
-          - Command and Prompt Reference: guides/command-reference/connecting-github-to-chatgpt-commands.md
+          - Troubleshooting: guides/troubleshooting/github-plugin-troubleshooting.md
+          - Command and Prompt Reference: guides/command-reference/github-plugin-commands.md
 
       - Renaming the Project:
-          - Troubleshooting: guides/troubleshooting/renaming-the-project-troubleshooting.md
-          - Command Reference: guides/command-reference/renaming-the-project-commands.md
+          - Troubleshooting: guides/troubleshooting/renaming-of-the-project-troubleshooting.md
+          - Command Reference: guides/command-reference/renaming-of-the-project-commands.md
 
       - Working with grep and sed:
           - Troubleshooting: guides/troubleshooting/grep-and-sed-troubleshooting.md
