@@ -64,6 +64,10 @@ nav:
   - Technical Documentation:
       - Overview: guides/index.md
 
+      - Retrieving Deleted Files from Git History:
+          - Troubleshooting: guides/troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md
+          - Command Reference: guides/command-reference/retrieving-deleted-files-from-git-history-commands.md
+
       - Refactoring Technical Documentation:
           - Troubleshooting: guides/troubleshooting/refactoring-the-technical-documentation-troubleshooting.md
           - Command Reference: guides/command-reference/refactoring-the-technical-documentation-commands.md

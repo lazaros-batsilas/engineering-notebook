@@ -4,6 +4,10 @@ This section contains technical resources developed throughout my Engineering No
 
 Resources are organized by topic.
 
+Retrieving Deleted Files from Git History
+{: .overview-heading }
+[Troubleshooting](troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md) . [Command Reference](command-reference/retrieving-deleted-files-from-git-history-commands.md)
+
 Refactoring the Technical Documentation
 {: .overview-heading }
 
