@@ -6,7 +6,9 @@ Resources are organized by topic.
 
 Retrieving Deleted Files from Git History
 {: .overview-heading }
-[Troubleshooting](troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md) . [Command Reference](command-reference/retrieving-deleted-files-from-git-history-commands.md)
+
+[Troubleshooting](troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md) · [Command Reference](command-reference/retrieving-deleted-files-from-git-history-commands.md)
+{ .resource-links }
 
 Refactoring the Technical Documentation
 {: .overview-heading }
