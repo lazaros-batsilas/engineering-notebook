@@ -4,6 +4,12 @@ This section contains technical resources developed throughout my Engineering No
 
 Resources are organized by topic.
 
+Refactoring the Technical Documentation
+{: .overview-heading }
+
+[Troubleshooting](troubleshooting/refactoring-the-technical-documentation-troubleshooting.md) · [Command Reference](command-reference/refactoring-the-technical-documentation-commands.md)
+{ .resource-links }
+
 Connecting GitHub to ChatGPT
 {: .overview-heading }
 
