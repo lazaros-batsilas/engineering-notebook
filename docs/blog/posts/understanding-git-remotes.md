@@ -99,9 +99,7 @@ This exercise has provided several useful insights:
 
 Interpreting revision ranges as mathematical set operations can help develop a clearer mental model of how Git compares branch histories.
 
-## Further Reading
-
-For a more detailed discussion of this topic, refer to the technical guide. This post is also accompanied by troubleshooting and command reference sections:
+## Supplementary Documentation
 
 - [Git Remotes - Technical Guide](../../guides/git-remotes.md)
 - [Git Remotes - Troubleshooting](../../guides/troubleshooting/git-remotes-troubleshooting.md)

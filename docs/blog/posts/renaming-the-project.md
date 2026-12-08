@@ -100,7 +100,7 @@ python -m mkdocs build --strict
 
 The project now continues under its new identity: **The Engineering Notebook**.
 
-This post is also accompanied by troubleshooting and command reference sections:
+## Supplementary Documentation
 
 - [Renaming the project - Troubleshooting](../../guides/troubleshooting/renaming-of-the-project-troubleshooting.md)
 - [Renaming the project - Command Reference](../../guides/command-reference/renaming-of-the-project-commands.md)
