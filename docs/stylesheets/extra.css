@@ -6,12 +6,3 @@
 .md-typeset .resource-links a:hover {
     text-decoration: underline;
 }
-
-.md-typeset .overview-heading {
-    color: var(--md-default-fg-color);
-    margin: 1.6em 0 0.8em;
-    font-size: 1.25em;
-    font-weight: 400;
-    line-height: 1.5;
-    letter-spacing: -0.01em;
-}

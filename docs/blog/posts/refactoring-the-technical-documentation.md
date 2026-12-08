@@ -20,6 +20,11 @@ The Knowledge Checks section will be addressed in a future post.
 
 <!-- more -->
 
+
+
+!!! note "Alternative Solution"
+    See also [this future post](simplifying-the-previous-solution.md) for a simplified solution to the problem of omitting the table of contents.
+
 ## Documentation Restructuring
 
 Originally, this website consisted of three main sections: the blog, the technical guides and the technical references. While separating the blog from the technical documentation was reasonable, the distinction between the latter two sections was not particularly clear. I therefore decided to consolidate them into a single Technical Documentation section.
