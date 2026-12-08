@@ -64,6 +64,10 @@ nav:
   - Technical Documentation:
       - Overview: guides/index.md
 
+      - Refactoring Technical Documentation:
+          - Troubleshooting: guides/troubleshooting/refactoring-the-technical-documentation-troubleshooting.md
+          - Command Reference: guides/command-reference/refactoring-the-technical-documentation-commands.md
+
       - Connecting GitHub to ChatGPT:
           - Troubleshooting: guides/troubleshooting/github-plugin-troubleshooting.md
           - Command and Prompt Reference: guides/command-reference/github-plugin-commands.md
