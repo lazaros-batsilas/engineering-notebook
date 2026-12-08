@@ -1,7 +1,7 @@
 ## Troubleshooting and Diagnostics
 ### Simple grep and sed
 
-### 1. grep Does Not Return Any Results
+### A.1. grep Does Not Return Any Results
 
 A search may produce no output even though the command has executed successfully.
 
@@ -31,7 +31,7 @@ If no matches are found, verify:
 
 The exit status must be inspected immediately after executing the command.
 
-### 2. grep Returns Unexpected Matches
+### A.2. grep Returns Unexpected Matches
 
 Consider the following search:
 
@@ -57,7 +57,7 @@ Both corrected commands search for the intended literal path.
 
 Fixed-string matching is generally preferable when searching for known paths, URLs or configuration values that do not require regular expressions.
 
-### 3. The Search Is Case-Sensitive
+### A.3. The Search Is Case-Sensitive
 
 A search for a technology name may fail to identify variations in capitalization.
 
@@ -79,7 +79,7 @@ Case-insensitive searches are useful when investigating inconsistent terminology
 
 However, matching different capitalization variants does not necessarily mean that all occurrences should receive the same replacement.
 
-### 4. The Search Includes Unrelated Files
+### A.4. The Search Includes Unrelated Files
 
 A recursive search from the project root may include generated website files, virtual environment dependencies or other unrelated content.
 
@@ -117,7 +117,7 @@ By default, `git grep` searches tracked files in the working tree, whereas recur
 
 Choose the search scope according to the intended operation.
 
-### 5. The Search Produces Too Much Output
+### A.5. The Search Produces Too Much Output
 
 A recursive search may return a large number of matching lines, making it difficult to identify the affected files.
 
@@ -143,7 +143,7 @@ Note that the `-c` option counts matching lines, not individual occurrences of t
 
 These commands provide different levels of detail when investigating the scope of a potential modification.
 
-### 6. sed Does Not Modify the Original File
+### A.6. sed Does Not Modify the Original File
 
 The following command displays the transformed content:
 
@@ -172,7 +172,7 @@ The default behaviour is particularly useful for previewing transformations befo
 
     The shell may truncate the file before sed reads it, resulting in data loss.
 
-### 7. sed Replaces Only the First Occurrence on Each Line
+### A.7. sed Replaces Only the First Occurrence on Each Line
 
 Consider a line containing multiple occurrences of the same term:
 
@@ -194,7 +194,7 @@ sed 's/PostgreSQL/MySQL/g' example.md
 
 The `g` flag applies to occurrences within each individual line. It is not responsible for processing multiple files or multiple lines.
 
-### 8. Special Characters Cause Incorrect Substitutions
+### A.8. Special Characters Cause Incorrect Substitutions
 
 When replacing a version number, the following command may match unintended strings:
 
@@ -218,7 +218,7 @@ Other characters, such as `&` and backslashes, may have special meanings in the 
 
 Always preview substitutions involving special characters before modifying files.
 
-### 9. File Paths Make Substitution Expressions Difficult to Read
+### A.9. File Paths Make Substitution Expressions Difficult to Read
 
 The conventional substitution delimiter is a forward slash.
 
@@ -238,7 +238,7 @@ The two expressions perform the same substitution.
 
 Alternative delimiters are particularly useful when modifying file paths and URLs.
 
-### 10. A Substitution Modifies the Wrong Files
+### A.10. A Substitution Modifies the Wrong Files
 
 Relative paths may require different replacements depending on the location of each Markdown file.
 
@@ -271,7 +271,7 @@ This pattern does not recursively select Markdown files in nested directories.
 
 The scope of a search does not necessarily have to be identical to the scope of a substitution.
 
-### 11. sed Modifies More Content Than Intended
+### A.11. sed Modifies More Content Than Intended
 
 A broad substitution may modify occurrences that should remain unchanged.
 
@@ -310,7 +310,7 @@ cp example.md.bk example.md
 
     Backup files should also be reviewed before staging repository changes.
 
-### 12. Old References Remain After a Substitution
+### A.12. Old References Remain After a Substitution
 
 A substitution may complete without errors while leaving some intended occurrences unchanged.
 
@@ -338,7 +338,7 @@ Do not assume that a successful sed execution means that a substitution actually
 
 Review the remaining matches and determine whether further modifications are necessary.
 
-### 13. Unintended Changes Appear in the Git Working Tree
+### A.13. Unintended Changes Appear in the Git Working Tree
 
 After performing a bulk substitution, inspect the repository:
 
@@ -371,7 +371,7 @@ Note that ordinary `git diff` displays unstaged changes to tracked files. It doe
 
 Review the working tree before staging and committing bulk modifications.
 
-### 14. The Text Substitution Is Correct but the Website Is Broken
+### A.14. The Text Substitution Is Correct but the Website Is Broken
 
 A substitution may produce the expected textual changes while introducing invalid links, incorrect image paths or malformed configuration.
 

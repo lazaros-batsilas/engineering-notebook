@@ -2,7 +2,7 @@
 
 Commands are intended to be executed from the repository root, with the project's Python environment activated where required. Example paths and search patterns should be adapted to the files being refactored.
 
-## 1. Filesystem operations
+### B.1. Filesystem operations
 
 | Command | Description |
 | --- | --- |
@@ -13,7 +13,7 @@ Commands are intended to be executed from the repository root, with the project'
 | `git mv OLD_PATH NEW_PATH` | Move or rename a tracked file and stage the change. |
 | `git rm PATH` | Remove a tracked file and stage its deletion. Use only after confirming that it is redundant. |
 
-## 2. Searching and updating references
+### B.2. Searching and updating references
 
 | Command | Description |
 | --- | --- |
@@ -26,7 +26,7 @@ Commands are intended to be executed from the repository root, with the project'
 
 Review search results before applying automated substitutions. The `sed` examples use simple placeholder strings; real paths or patterns may require escaping or a different delimiter. Inspect the resulting diff and remove backup files only after verifying the changes.
 
-## 3. Git diagnostics and verification
+### B.3. Git diagnostics and verification
 
 | Command | Description |
 | --- | --- |
@@ -38,7 +38,7 @@ Review search results before applying automated substitutions. The `sed` example
 | `git diff --cached` | Inspect staged changes. |
 | `git diff --cached --check` | Check staged changes for whitespace errors and conflict markers. |
 
-## 4. MkDocs validation and preview
+### B.4. MkDocs validation and preview
 
 | Command | Description |
 | --- | --- |
@@ -50,7 +50,7 @@ Review search results before applying automated substitutions. The `sed` example
 
 A successful build does not guarantee that every external link, heading anchor or visual element behaves as intended. Verify these in the browser.
 
-## 5. Metadata and stylesheet diagnostics
+### B.5. Metadata and stylesheet diagnostics
 
 | Command | Description |
 | --- | --- |
@@ -58,7 +58,7 @@ A successful build does not guarantee that every external link, heading anchor o
 | `head -n 15 FILE \| cat -A` | Reveal line endings and otherwise less visible characters. |
 | `ls -l docs/stylesheets/extra.css` | Verify that the custom stylesheet exists. |
 
-## 6. Configuration reference
+### B.6. Configuration reference
 
 The following are configuration declarations rather than shell commands.
 
@@ -75,7 +75,7 @@ The following are configuration declarations rather than shell commands.
 
 The `theme.features` and `markdown_extensions` entries above refer to YAML list items, not literal scalar declarations. Add them to the existing lists rather than creating duplicate configuration keys.
 
-## 7. CSS properties
+### B.7. CSS properties
 
 | Property | Purpose |
 | --- | --- |

@@ -1,7 +1,7 @@
 ## Troubleshooting and Diagnostics
 ### Setting up my Development Environment
 
-### 1. Development Tool Is Not Recognized
+### A.1. Development Tool Is Not Recognized
 
 When executing a version verification command, the shell may return an error such as:
 
@@ -29,7 +29,7 @@ The `command -v` command identifies how the shell resolves a command, while `PAT
 
 If the software is missing, install it using the appropriate installation procedure. If it is already installed, verify its executable name and location.
 
-### 2. Incorrect Git Configuration
+### A.2. Incorrect Git Configuration
 
 Git may use an unexpected email address, editor or default initial branch name.
 
@@ -69,7 +69,7 @@ Run the verification commands again to confirm the effective configuration.
 !!! note
     Changing the configured email address does not modify existing commits. Similarly, changing `init.defaultBranch` does not rename existing branches.
 
-### 3. SSH Authentication with GitHub Fails
+### A.3. SSH Authentication with GitHub Fails
 
 When testing SSH authentication or cloning a repository, GitHub may return:
 
@@ -106,7 +106,7 @@ After resolving the problem, repeat the authentication test.
     Never upload or share a private SSH key. Only the corresponding public key should be registered with GitHub.
 
 
-### 4. The Repository Points to an Incorrect Remote
+### A.4. The Repository Points to an Incorrect Remote
 
 A repository may have been cloned from an unintended remote, or its configured remote URL may no longer be valid. For example the repository might have been renamed.
 
@@ -137,7 +137,7 @@ git ls-remote origin
 
 Note that `git remote -v` displays locally stored configuration, whereas `git ls-remote origin` communicates with the remote repository.
 
-### 5. Git Does Not Wait for Visual Studio Code
+### A.5. Git Does Not Wait for Visual Studio Code
 
 Certain Git operations require the user to provide or edit text, such as entering a commit message or modifying the sequence of commits during an interactive rebase. For these operations, Git invokes a configured text editor.
 

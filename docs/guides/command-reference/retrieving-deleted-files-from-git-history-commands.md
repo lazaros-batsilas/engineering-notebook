@@ -2,7 +2,7 @@
 
 The examples below assume that commands are executed from the repository root. Replace `abc1234` with the relevant commit hash and `path/to/file.md` with the historical file path.
 
-## B.1. Locating Historical Files
+### B.1. Locating Historical Files
 
 | Command | Purpose |
 | --- | --- |
@@ -16,7 +16,7 @@ The examples below assume that commands are executed from the repository root. R
 
 `--all` searches history reachable from local refs and HEAD; it does not fetch remote history or guarantee access to unreachable commits. The filename search lists paths reported by commit diffs, rather than enumerating every historical snapshot.
 
-## B.2. Inspecting Historical Content
+### B.2. Inspecting Historical Content
 
 | Command | Purpose |
 | --- | --- |
@@ -28,7 +28,7 @@ The examples below assume that commands are executed from the repository root. R
 
 The `git show` commands do not modify HEAD, the index or the working tree. Shell redirection writes to the specified destination and may overwrite it.
 
-## B.3. Restoring Historical Files
+### B.3. Restoring Historical Files
 
 | Command | Purpose |
 | --- | --- |
@@ -40,7 +40,7 @@ The `git show` commands do not modify HEAD, the index or the working tree. Shell
 
 `git restore --source` does not stage changes by default. It may overwrite current working-tree content or remove a tracked path that is absent from the source snapshot.
 
-## B.4. HEAD and Checkout Operations
+### B.4. HEAD and Checkout Operations
 
 | Command | Purpose |
 | --- | --- |
@@ -54,7 +54,7 @@ The `git show` commands do not modify HEAD, the index or the working tree. Shell
 | `git switch -` | Return to the previous checkout position. |
 | `git switch -c recovery-branch` | Create and switch to a branch at the current commit. |
 
-## B.5. Stash Operations and Conflict Diagnostics
+### B.5. Stash Operations and Conflict Diagnostics
 
 | Command | Purpose |
 | --- | --- |
@@ -71,7 +71,7 @@ The `git show` commands do not modify HEAD, the index or the working tree. Shell
 !!! warning
     Verify the selected stash and preserve any independent work before using `git stash drop` or `git reset --hard HEAD`. A hard reset can also remove untracked files that obstruct tracked paths. See the accompanying troubleshooting article for the recovery procedure.
 
-## B.6. Final Verification
+### B.6. Final Verification
 
 | Command | Purpose |
 | --- | --- |

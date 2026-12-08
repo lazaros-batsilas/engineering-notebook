@@ -1,7 +1,7 @@
 ## Troubleshooting and Diagnostics
 ### Mkdocs and Material for Mkdocs
 
-### 1. MkDocs Command Is Not Recognized
+### A.1. MkDocs Command Is Not Recognized
 
 When attempting to build or serve the website, the shell may return:
 
@@ -41,7 +41,7 @@ Verify the installation:
 mkdocs --version
 ```
 
-### 2. MkDocs Cannot Locate Its Configuration File
+### A.2. MkDocs Cannot Locate Its Configuration File
 
 Executing a MkDocs command may produce the following error:
 
@@ -76,7 +76,7 @@ Verify that MkDocs can locate and process the configuration:
 mkdocs build --strict
 ```
 
-### 3. Invalid YAML Configuration
+### A.3. Invalid YAML Configuration
 
 MkDocs may fail to build the website after modifications to `mkdocs.yml`.
 
@@ -110,7 +110,7 @@ After correcting the configuration, rebuild the website:
 mkdocs build --strict
 ```
 
-### 4. Material Theme or Plugin Is Unavailable
+### A.4. Material Theme or Plugin Is Unavailable
 
 MkDocs may report that a configured theme or plugin is not installed.
 
@@ -146,7 +146,7 @@ Rebuild the website to verify that the theme and plugins are loaded correctly:
 mkdocs build --strict
 ```
 
-### 5. A Page Is Missing from the Navigation
+### A.5. A Page Is Missing from the Navigation
 
 A Markdown file exists within `docs/`, but it does not appear in the navigation sidebar.
 
@@ -177,7 +177,7 @@ mkdocs build --strict
 mkdocs serve
 ```
 
-### 6. Broken Internal Links or Missing Images
+### A.6. Broken Internal Links or Missing Images
 
 A Markdown link points to a nonexistent page, or an image is not displayed.
 
@@ -223,7 +223,7 @@ A heading within the same document can be referenced using an internal anchor:
 
 Verify the corrected links and images through the development server.
 
-### 7. A Blog Post Does Not Appear
+### A.7. A Blog Post Does Not Appear
 
 A newly created blog post is missing from the generated blog listing.
 
@@ -256,7 +256,7 @@ Individual blog posts do not normally need to be registered in the `nav` section
 
 The blog plugin discovers and organizes them automatically.
 
-### 8. Blog Categories, Pagination or Search Are Missing
+### A.8. Blog Categories, Pagination or Search Are Missing
 
 The blog is generated successfully, but some expected functionality is unavailable.
 
@@ -282,7 +282,7 @@ mkdocs build --strict
 mkdocs serve
 ```
 
-### 9. Markdown Extensions Do Not Render Correctly
+### A.9. Markdown Extensions Do Not Render Correctly
 
 Admonitions, collapsible sections, tabbed content or enhanced code blocks may appear as ordinary text.
 
@@ -316,7 +316,7 @@ Visual inspection through the development server is therefore necessary:
 mkdocs serve
 ```
 
-### 10. The Development Server Cannot Start
+### A.10. The Development Server Cannot Start
 
 The development server may fail to start because its default port is already occupied.
 
@@ -342,7 +342,7 @@ Access the website at:
 http://127.0.0.1:8080/
 ```
 
-### 11. Website Changes Are Not Reflected in the Browser
+### A.11. Website Changes Are Not Reflected in the Browser
 
 Changes to Markdown files or website configuration may not appear as expected.
 
@@ -367,7 +367,7 @@ Refresh the browser after the rebuild.
 !!! warning
     Do not modify generated files directly in `site/`. These files may be overwritten during subsequent builds. Modify the source Markdown files or configuration instead.
 
-### 12. A Successful Build Still Produces Warnings
+### A.12. A Successful Build Still Produces Warnings
 
 A standard build may complete successfully despite configuration or content warnings:
 
@@ -393,7 +393,7 @@ Resolve the reported issues and repeat the strict build.
 
 A successful strict build is an important verification step, although it does not guarantee that the website is visually or functionally correct in every respect.
 
-### 13. The Generated Website Does Not Work Independently
+### A.13. The Generated Website Does Not Work Independently
 
 The website works through `mkdocs serve`, but problems appear when serving the generated static files.
 
@@ -425,7 +425,7 @@ Verify the following:
 
 This procedure helps distinguish problems related to generated static files from those associated with the MkDocs development server.
 
-### 14. A Successful Local Build Is Not Reflected Online
+### A.14. A Successful Local Build Is Not Reflected Online
 
 The website builds and works locally, but the publicly accessible website remains unchanged.
 

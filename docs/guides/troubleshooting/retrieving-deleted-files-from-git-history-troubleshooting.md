@@ -1,6 +1,6 @@
 # Troubleshooting and Diagnostics
 
-## A.1. A Deleted File Cannot Be Located
+### A.1. A Deleted File Cannot Be Located
 
 If the original path is known, inspect its history and identify deletion commits:
 
@@ -23,7 +23,7 @@ git log --follow --name-status -- path/to/file.md
 
 `--follow` works with a single path and uses rename detection, which is not guaranteed to identify every rename. Git can only retrieve content that was recorded in its object database. A file that was never committed, staged or otherwise saved by Git may not be recoverable through Git.
 
-## A.2. The File Does Not Exist in the Selected Commit
+### A.2. The File Does Not Exist in the Selected Commit
 
 A deletion commit normally does not contain the deleted file. Inspect the changes introduced by the commit:
 
@@ -47,7 +47,7 @@ git ls-tree -r --name-only abc1234^
 
 Paths in `git show commit:path` are normally relative to the repository root. Check the spelling, capitalization and historical location of the file.
 
-## A.3. Git Is in a Detached HEAD State
+### A.3. Git Is in a Detached HEAD State
 
 After checking out an earlier commit, Git may report a detached HEAD state.
 
@@ -76,7 +76,7 @@ git switch -c recovery-branch
 
 Do not use `git checkout HEAD` to return to the original branch: HEAD already refers to the current commit.
 
-## A.4. Applying a Stash Produces Merge Conflicts
+### A.4. Applying a Stash Produces Merge Conflicts
 
 A stash may conflict when applied to a different snapshot from the one in which it was created.
 
@@ -120,7 +120,7 @@ git stash drop 'stash@{0}'
 
 Using `git stash apply` instead of `git stash pop` retains the stash until it is explicitly removed.
 
-## A.5. Restoring a Historical File Would Overwrite Current Changes
+### A.5. Restoring a Historical File Would Overwrite Current Changes
 
 Before restoring a file, inspect its current state:
 
@@ -152,7 +152,7 @@ git restore --source=abc1234 -- path/to/file.md
 
 This modifies the working tree but does not stage the restored file by default.
 
-## A.6. Verifying the Restored File
+### A.6. Verifying the Restored File
 
 Inspect the repository state after restoring the file:
 

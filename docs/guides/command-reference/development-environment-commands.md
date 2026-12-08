@@ -1,7 +1,7 @@
 ## Comprehensive Command Reference
 ### Development Environment
 
-### 1. System Information
+### B.1. System Information
 
 | Command | Description |
 | --- | --- |
@@ -10,7 +10,7 @@
 | `free -h` | Display memory and swap usage in human-readable units. |
 | `df -h` | Display disk space usage and available capacity for mounted filesystems in human-readable units. |
 
-### 2. Software Verification and Executable Diagnostics
+### B.2. Software Verification and Executable Diagnostics
 
 | Command | Description |
 | --- | --- |
@@ -24,7 +24,7 @@
 | `command -v python3` | Identify how the shell resolves the `python3` command. |
 | `echo "$PATH"` | Display the directories searched by the shell when locating executable files. |
 
-### 3. Git Configuration
+### B.3. Git Configuration
 
 | Command | Description |
 | --- | --- |
@@ -36,14 +36,14 @@
 | `git config --get core.editor` | Display the effective Git editor configuration. |
 | `git config --get init.defaultBranch` | Display the configured default initial branch name. |
 
-### 4. SSH Authentication and Diagnostics
+### B.4. SSH Authentication and Diagnostics
 
 | Command | Description |
 | --- | --- |
 | `ssh -T git@github.com` | Test SSH authentication with GitHub without requesting a pseudo-terminal. |
 | `ssh -vT git@github.com` | Test SSH authentication with verbose diagnostic output. |
 
-### 5. Directory Management and Repository Creation
+### B.5. Directory Management and Repository Creation
 
 | Command | Description |
 | --- | --- |
@@ -55,7 +55,7 @@
 | `cd engineering-notebook` | Change the current working directory to the cloned repository. |
 | `cd ~/Projects/engineering-notebook` | Navigate directly to the repository using a path relative to the user's home directory. |
 
-### 6. Repository Verification
+### B.6. Repository Verification
 
 | Command | Description |
 | --- | --- |
@@ -64,7 +64,7 @@
 | `git log --oneline` | Display commit history in a compact, single-line-per-commit format. |
 | `git rev-parse --show-toplevel` | Display the absolute path to the root of the current Git working tree. |
 
-### 7. Remote Configuration and Verification
+### B.7. Remote Configuration and Verification
 
 | Command | Description |
 | --- | --- |

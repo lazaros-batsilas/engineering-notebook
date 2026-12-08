@@ -1,7 +1,7 @@
 ## Troubleshooting and Diagnostics
 ### Github plugin
 
-### 1. The GitHub Plugin Is Unavailable
+### A.1. The GitHub Plugin Is Unavailable
 
 The GitHub plugin may not appear among the available integrations in ChatGPT.
 
@@ -22,7 +22,7 @@ Availability may depend on:
 
 The availability of an integration in one ChatGPT experience does not necessarily establish its availability in another.
 
-### 2. GitHub Is Connected but No Repositories Are Accessible
+### A.2. GitHub Is Connected but No Repositories Are Accessible
 
 ChatGPT may indicate that GitHub is connected without being able to retrieve any repositories.
 
@@ -49,7 +49,7 @@ Locate the relevant application and inspect its repository access configuration.
 
 A successful account connection does not necessarily establish access to individual repositories.
 
-### 3. A Specific Repository Cannot Be Accessed
+### A.3. A Specific Repository Cannot Be Accessed
 
 ChatGPT may successfully retrieve some repositories but fail to access the intended project.
 
@@ -69,7 +69,7 @@ Newly authorized repositories may take several minutes to become available.
 
 Avoid granting access to all repositories merely to resolve an accessibility problem affecting a single repository.
 
-### 4. The Repository Is Accessible but Individual Files Cannot Be Retrieved
+### A.4. The Repository Is Accessible but Individual Files Cannot Be Retrieved
 
 Successfully identifying a repository does not necessarily establish that its contents can be retrieved.
 
@@ -97,7 +97,7 @@ Possible causes of retrieval failures include:
 
 Distinguish between repository discovery, file discovery and successful content retrieval.
 
-### 5. Repository Search Does Not Find an Existing File
+### A.5. Repository Search Does Not Find an Existing File
 
 A repository search may fail to identify a file even though the file exists.
 
@@ -120,7 +120,7 @@ GitHub's search index may not immediately reflect recently created or modified c
 
 A failed search does not necessarily indicate that the repository or file is inaccessible.
 
-### 6. GitHub Requests Read and Write Permissions
+### A.6. GitHub Requests Read and Write Permissions
 
 During application authorization, GitHub may indicate that the application requests both read and write permissions.
 
@@ -142,7 +142,7 @@ Selecting a read-only tool approval policy within ChatGPT does not modify the pe
 
 Similarly, GitHub write permissions do not establish that the current ChatGPT integration supports write operations.
 
-### 7. Read-Only Tool Permissions Do Not Prevent All Write Requests
+### A.7. Read-Only Tool Permissions Do Not Prevent All Write Requests
 
 Depending on the available configuration, ChatGPT may offer the following permission settings:
 
@@ -171,7 +171,7 @@ Provide recommendations only.
     It complements, but does not replace, application permissions and
     approval controls.
 
-### 8. The Plugin Has Access to More Repositories Than Intended
+### A.8. The Plugin Has Access to More Repositories Than Intended
 
 During authorization, the application may have been granted access to all repositories rather than a selected subset.
 
@@ -202,7 +202,7 @@ A list returned by ChatGPT may be incomplete and should not be treated as a defi
 
 Restricting repository access follows the principle of least privilege.
 
-### 9. Recent Local Changes Are Not Visible to ChatGPT
+### A.9. Recent Local Changes Are Not Visible to ChatGPT
 
 After modifying a local Markdown file, ChatGPT may continue to retrieve its previous contents.
 
@@ -240,7 +240,7 @@ Local changes become accessible through the GitHub integration only after they h
 
 Alternatively, provide the local file directly to ChatGPT when reviewing unpublished changes.
 
-### 10. ChatGPT Retrieves an Unexpected Version of a File
+### A.10. ChatGPT Retrieves an Unexpected Version of a File
 
 A file may exist in multiple branches or may have changed since a previous review.
 
@@ -289,7 +289,7 @@ Distinguish between:
 
 These states do not necessarily contain identical content.
 
-### 11. ChatGPT Reviews Only Part of the Repository
+### A.11. ChatGPT Reviews Only Part of the Repository
 
 A request to review an entire repository may result in only a subset of its files being inspected.
 
@@ -324,7 +324,7 @@ A final review should distinguish between:
 
 Discovering a filename is not equivalent to reviewing its contents.
 
-### 12. ChatGPT Produces Recommendations Without Sufficient Context
+### A.12. ChatGPT Produces Recommendations Without Sufficient Context
 
 A recommendation may be technically correct in isolation but inconsistent with the project's architecture, terminology or documentation conventions.
 
@@ -354,7 +354,7 @@ AI-generated recommendations should be treated as proposals rather than authorit
 
 The project maintainer remains responsible for evaluating and implementing them.
 
-### 13. Repository Access Raises Privacy or Security Concerns
+### A.13. Repository Access Raises Privacy or Security Concerns
 
 Before granting repository access, inspect the repository for information that should not be shared with external applications.
 
@@ -392,7 +392,7 @@ If credentials have been exposed, they should be revoked or rotated.
 
 Repository access permissions and ChatGPT data usage settings are separate considerations and should both be reviewed.
 
-### 14. Disconnecting or Revoking GitHub Access
+### A.14. Disconnecting or Revoking GitHub Access
 
 If the integration is no longer required, disconnect it through the ChatGPT settings:
 

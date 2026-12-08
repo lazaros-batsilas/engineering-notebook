@@ -1,7 +1,7 @@
 ## Comprehensive Command Reference
 ### GitHub plugin
 
-### 1. ChatGPT Integration Management
+### B.1. ChatGPT Integration Management
 
 | Operation | Description |
 | --- | --- |
@@ -14,7 +14,7 @@
 
 Interface labels and available options may vary depending on the product version, account and workspace.
 
-### 2. GitHub Application Management
+### B.2. GitHub Application Management
 
 | Operation | Description |
 | --- | --- |
@@ -25,7 +25,7 @@ Interface labels and available options may vary depending on the product version
 | `All repositories` | Grant application access across the applicable repository scope. |
 | `Uninstall` | Remove the relevant application installation. |
 
-### 3. Repository Discovery and Accessibility Prompts
+### B.3. Repository Discovery and Accessibility Prompts
 
 | Prompt | Purpose |
 | --- | --- |
@@ -37,7 +37,7 @@ Interface labels and available options may vary depending on the product version
 
 Repository authorization should also be verified directly through GitHub application settings.
 
-### 4. File Retrieval Prompts
+### B.4. File Retrieval Prompts
 
 | Prompt | Purpose |
 | --- | --- |
@@ -47,7 +47,7 @@ Repository authorization should also be verified directly through GitHub applica
 | Retrieve the specified file at commit `<commit-hash>`. | Request an exact repository version, where supported. |
 | List the files that could not be retrieved. | Identify incomplete retrieval operations. |
 
-### 5. Repository Review Prompts
+### B.5. Repository Review Prompts
 
 | Prompt | Purpose |
 | --- | --- |
@@ -61,7 +61,7 @@ Repository authorization should also be verified directly through GitHub applica
 
 Natural-language instructions do not replace technical authorization or permission controls.
 
-### 6. Local Working Tree and Staging Area Diagnostics
+### B.6. Local Working Tree and Staging Area Diagnostics
 
 | Command | Description |
 | --- | --- |
@@ -71,7 +71,7 @@ Natural-language instructions do not replace technical authorization or permissi
 
 These commands help determine whether modifications exist only in the local repository.
 
-### 7. Branch and Remote Synchronization Diagnostics
+### B.7. Branch and Remote Synchronization Diagnostics
 
 | Command | Description |
 | --- | --- |
@@ -84,7 +84,7 @@ These commands help determine whether modifications exist only in the local repo
 
 Remote-tracking references should be refreshed before using them to draw conclusions about the remote repository.
 
-### 8. Repository Security Diagnostics
+### B.8. Repository Security Diagnostics
 
 | Command | Description |
 | --- | --- |
@@ -96,7 +96,7 @@ These commands provide preliminary repository security checks.
 
 They do not constitute a comprehensive secret-scanning or repository history audit.
 
-### 9. Permission and Access Terminology
+### B.9. Permission and Access Terminology
 
 | Term | Description |
 | --- | --- |
@@ -111,7 +111,7 @@ They do not constitute a comprehensive secret-scanning or repository history aud
 | Principle of least privilege | Restricting access and permissions to those necessary for the intended purpose. |
 | Revocation | Withdrawal of previously granted authorization. |
 
-### 10. Repository State Terminology
+### B.10. Repository State Terminology
 
 | Term | Description |
 | --- | --- |

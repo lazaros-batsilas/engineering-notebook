@@ -1,7 +1,7 @@
 ## Comprehensive Command Reference
 ### Git Remotes
 
-### 1. Remote and Branch Inspection
+### B.1. Remote and Branch Inspection
 
 | Command | Description |
 | --- | --- |
@@ -14,13 +14,13 @@
 | `git branch -a` | List both local branches and remote-tracking references. |
 | `git status` | Display the working tree, staging area and upstream tracking status. |
 
-### 2. Remote Configuration
+### B.2. Remote Configuration
 
 | Command | Description |
 | --- | --- |
 | `git config --local --get-regexp '^remote\.origin\.'` | Display repository-specific configuration entries associated with the remote named `origin`. |
 
-### 3. Updating Remote-Tracking References
+### B.3. Updating Remote-Tracking References
 
 | Command | Description |
 | --- | --- |
@@ -28,7 +28,7 @@
 | `git fetch --all` | Fetch from all configured remotes, unless explicitly excluded. |
 | `git fetch --prune origin` | Fetch from `origin` and remove obsolete remote-tracking references according to the configured refspecs. |
 
-### 4. Querying the Remote Repository
+### B.4. Querying the Remote Repository
 
 | Command | Description |
 | --- | --- |
@@ -36,7 +36,7 @@
 | `git ls-remote --heads origin` | Query branch references directly from the remote repository. |
 | `git ls-remote --symref origin HEAD` | Identify the symbolic target of HEAD on the remote repository. |
 
-### 5. Inspecting and Managing origin/HEAD
+### B.5. Inspecting and Managing origin/HEAD
 
 | Command | Description |
 | --- | --- |
@@ -45,7 +45,7 @@
 | `git remote set-head origin main` | Manually set `origin/HEAD` to point to `origin/main`. |
 | `git remote set-head origin --delete` | Remove the local symbolic reference `origin/HEAD`. |
 
-### 6. Comparing Branch Histories
+### B.6. Comparing Branch Histories
 
 | Command | Description |
 | --- | --- |
@@ -56,7 +56,7 @@
 | `git log --oneline --graph --decorate --all` | Visualize commit histories, branch relationships and reference names. |
 | `git rev-list --left-right --count origin/main...main` | Count commits exclusive to `origin/main` and `main`, respectively. |
 
-### 7. Inspecting Commits
+### B.7. Inspecting Commits
 
 | Command | Description |
 | --- | --- |
@@ -65,7 +65,7 @@
 | `git show --no-patch origin/main` | Display commit information without its patch. |
 | `git log -p main..origin/main` | Display incoming commits together with their patches. |
 
-### 8. Comparing File Changes
+### B.8. Comparing File Changes
 
 | Command | Description |
 | --- | --- |

@@ -1,7 +1,7 @@
 ## Troubleshooting and Diagnostics
 ### Python Virtual Environments
 
-### 1. Identifying the Active Interpreter
+### A.1. Identifying the Active Interpreter
 
 When a script fails or a package cannot be imported, first identify which Python interpreter is actually running. The terminal prompt alone is not sufficient.
 
@@ -18,7 +18,7 @@ A difference between sys.prefix and sys.base_prefix indicates that Python is run
 
 See [Appendix A](../python-virtual-environments.md#appendix-a-python-interpreter-and-prefix-comparison-tables) for all eight execution scenarios.
 
-### 2. Resolving Common Environment Problems
+### A.2. Resolving Common Environment Problems
 
 If the VS Code terminal uses the wrong interpreter, check `Python: Select Interpreter`, open a new integrated terminal and verify the interpreter again. For this the Python extension from Microsoft is required. If necessary, activate the existing environment manually from the project root:
 
@@ -30,7 +30,7 @@ python -m pip --version
 
 If a package is missing, check `python -m pip list` before installing it into the intended environment. Closing a terminal does not delete the environment; use `source .venv/bin/activate` again when needed.
 
-### 3. Shell Activation and Environment Persistence
+### A.3. Shell Activation and Environment Persistence
 
 Two common sources of confusion are a prompt displaying `(.venv)` while Python runs outside the environment, and the apparent disappearance of the environment after closing a terminal.
 
@@ -53,7 +53,7 @@ python -m pip list
 
 There is no need to recreate an existing environment unless it is missing, damaged or incompatible with the current system.
 
-### 4. Dependency Installation and Version Conflicts
+### A.4. Dependency Installation and Version Conflicts
 
 | Symptom | Possible cause | Corrective action |
 |---|---|---|
@@ -83,7 +83,7 @@ If installation fails, inspect the error for incompatible constraints, unsupport
 
 A successful `pip check` confirms declared dependency consistency, not application correctness. Run the project's tests as well.
 
-### 5. Git Tracking and Virtual Environment Exclusion
+### A.5. Git Tracking and Virtual Environment Exclusion
 
 **Symptom:** Files inside `.venv` appear in Git even though the directory is listed in `.gitignore`.
 

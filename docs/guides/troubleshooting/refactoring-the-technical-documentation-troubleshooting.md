@@ -1,6 +1,6 @@
 # Refactoring the Technical Documentation — Troubleshooting
 
-## 1. Broken links after moving documentation files
+### A.1. Broken links after moving documentation files
 
 **Scenario:** After reorganizing the documentation, links still point to the original file locations.
 
@@ -22,7 +22,7 @@ The two dashes `--`	separates command options and revision arguments from file p
 
 Update relative links according to the location of the Markdown file containing each link. Also update entries in `mkdocs.yml` if the referenced files have moved.
 
-## 2. Links to specific headings no longer work
+### A.2. Links to specific headings no longer work
 
 **Scenario:** A link opens the correct page but does not navigate to the intended section.
 
@@ -40,7 +40,7 @@ grep -RnF --include='*.md' '#appendix-a-python-interpreter-and-prefix-comparison
 
 Run `mkdocs build --strict` and inspect the rendered heading's `id` attribute using the browser's developer tools. Anchor validation depends on the MkDocs version and validation configuration. Manually verify the link in the browser as well.
 
-## 3. A document is missing from the navigation sidebar
+### A.3. A document is missing from the navigation sidebar
 
 **Scenario:** A troubleshooting or command reference article exists but does not appear in the expected navigation group.
 
@@ -57,7 +57,7 @@ Check the corresponding `nav` entry in `mkdocs.yml`. Navigation paths are relati
 mkdocs build --strict
 ```
 
-## 4. Duplicate navigation entries on the overview page
+### A.4. Duplicate navigation entries on the overview page
 
 **Scenario:** The Technical Documentation landing page displays both its heading-based table of contents and the configured navigation hierarchy.
 
@@ -72,7 +72,7 @@ Connecting GitHub to ChatGPT
 
 Ensure that `attr_list` is enabled and the custom stylesheet is registered. This prevents the paragraphs from generating heading-based table-of-contents entries. The trade-off is that the paragraphs no longer provide semantic heading structure for assistive technologies.
 
-## 5. Custom CSS is not applied
+### A.5. Custom CSS is not applied
 
 **Scenario:** The overview titles appear as ordinary paragraphs instead of styled headings.
 
@@ -89,7 +89,7 @@ Check that `extra_css` contains `stylesheets/extra.css` and that `attr_list` is 
 
 Use the browser's developer tools to inspect the rendered paragraph. Verify that it has the `overview-heading` class and that the stylesheet is loaded. If necessary, reload the page without using the browser cache.
 
-## 6. Custom styling differs from the original heading
+### A.6. Custom styling differs from the original heading
 
 **Scenario:** The font, colour or spacing of a styled paragraph differs from a regular Markdown heading.
 
@@ -99,7 +99,7 @@ Check whether Material's default rules override the custom declaration. A scoped
 
 Use theme colour variables rather than hardcoded colours where possible, and verify the result in both light and dark modes. If spacing remains excessive, inspect the margins of adjacent lists and paragraphs as well.
 
-## 7. Blog post metadata cannot be read
+### A.7. Blog post metadata cannot be read
 
 **Scenario:** MkDocs reports `Expected metadata to be defined but found nothing` when reading a blog post.
 
@@ -129,7 +129,7 @@ Rebuild the site after correcting the metadata:
 mkdocs build --strict
 ```
 
-## 8. Verifying the refactoring before committing
+### A.8. Verifying the refactoring before committing
 
 **Scenario:** Numerous files have been moved, edited or deleted, making unintended changes difficult to identify.
 

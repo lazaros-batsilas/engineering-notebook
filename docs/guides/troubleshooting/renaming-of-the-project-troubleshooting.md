@@ -1,7 +1,7 @@
 ## Troubleshooting and Diagnostics
 ### Renaming the repository
 
-### 1. The Local Repository Still Points to the Previous Remote URL
+### A.1. The Local Repository Still Points to the Previous Remote URL
 
 After renaming the repository on GitHub, the local Git configuration may still contain the original repository URL.
 
@@ -29,7 +29,7 @@ Updating the remote URL does not modify the local commit history, branches or wo
 
 There is no need to clone the repository again.
 
-### 2. The Renamed Remote Repository Is Inaccessible
+### A.2. The Renamed Remote Repository Is Inaccessible
 
 Even after updating the remote URL, Git may fail to communicate with the renamed repository.
 
@@ -63,7 +63,7 @@ Successful SSH authentication establishes that GitHub recognizes the SSH credent
 The `git ls-remote origin` command provides a more specific verification of repository accessibility.
 
 
-### 3. Recreating the Virtual Environment Fails
+### A.3. Recreating the Virtual Environment Fails
 
 Before recreating the environment, verify that Python and the requirements file are available:
 
@@ -102,7 +102,7 @@ Retain the backup until the new environment has been successfully verified.
 !!! note
     Restoring the previous virtual environment under the renamed project directory does not necessarily resolve its outdated absolute paths.
 
-### 4. VS Code Uses the Previous Python Interpreter
+### A.4. VS Code Uses the Previous Python Interpreter
 
 After renaming the project and recreating the virtual environment, VS Code may continue to reference an outdated Python interpreter.
 
@@ -141,7 +141,7 @@ Developer: Reload Window
 
 Selecting a Python interpreter and activating a virtual environment in a terminal are related but distinct operations. Existing terminals may need to be closed and recreated.
 
-### 5. Python Commands Are Missing from the VS Code Command Palette
+### A.5. Python Commands Are Missing from the VS Code Command Palette
 
 After reopening the renamed project, commands such as `Python: Select Interpreter` may no longer be available.
 
@@ -170,7 +170,7 @@ Reload the VS Code window and repeat the interpreter selection procedure.
 An installed extension is not necessarily enabled or active in every workspace.
 
 
-### 6. The Website Fails to Build After the Migration
+### A.6. The Website Fails to Build After the Migration
 
 The migration may introduce invalid links, incorrect configuration values or missing dependencies.
 
@@ -210,7 +210,7 @@ python -m mkdocs build --strict
 
 Invoking MkDocs through `python -m mkdocs` ensures that it runs using the Python interpreter resolved by the current shell.
 
-### 7. Local and Remote Repository States Are Inconsistent
+### A.7. Local and Remote Repository States Are Inconsistent
 
 After renaming the project and publishing the migration changes, verify that the local branch and remote repository remain synchronized.
 
@@ -249,7 +249,7 @@ Verify the working tree separately:
 git status
 ```
 
-### 8. Final Migration Verification
+### A.8. Final Migration Verification
 
 A successful project rename involves more than updating the repository name.
 

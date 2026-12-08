@@ -1,7 +1,7 @@
 ## Comprehensive Command Reference
 ### Basic grep and sed
 
-### 1. Basic Text Searching
+### B.1. Basic Text Searching
 
 | Command | Description |
 | --- | --- |
@@ -13,7 +13,7 @@
 | `grep -nF 'PostgreSQL' example.md` | Search an individual file for a literal string and display matching line numbers. |
 | `echo $?` | Display the exit status of the most recently executed command. |
 
-### 2. Controlling the Search Scope
+### B.2. Controlling the Search Scope
 
 | Command | Description |
 | --- | --- |
@@ -23,14 +23,14 @@
 | `grep -rnF --exclude-dir=.venv --exclude-dir=site --exclude-dir=.git 'PostgreSQL' .` | Recursively search while excluding specified directories. |
 | `git grep -nF 'PostgreSQL' -- '*.md'` | Search tracked Markdown files for a literal string and display matching line numbers. |
 
-### 3. Controlling Search Output
+### B.3. Controlling Search Output
 
 | Command | Description |
 | --- | --- |
 | `grep -rlF '../../images/' docs/` | List filenames containing the specified literal string. |
 | `grep -rcF '../../images/' docs/` | Count matching lines in each searched file. |
 
-### 4. Basic Text Substitution
+### B.4. Basic Text Substitution
 
 | Command | Description |
 | --- | --- |
@@ -38,7 +38,7 @@
 | `sed 's/PostgreSQL/MySQL/g' example.md` | Preview a substitution affecting all matching occurrences on each line. |
 | `sed -i 's/PostgreSQL/MySQL/g' example.md` | Replace all matching occurrences on each line and modify the file in place. |
 
-### 5. Regular Expression Escaping and Alternative Delimiters
+### B.5. Regular Expression Escaping and Alternative Delimiters
 
 | Command | Description |
 | --- | --- |
@@ -47,14 +47,14 @@
 | `sed 's/\.\.\/\.\.\/images\//..\/images\//g' example.md` | Preview a path substitution using escaped forward-slash delimiters. |
 | `sed 's\|\.\./\.\./images/\|../images/\|g' example.md` | Preview the same path substitution using an alternative delimiter. |
 
-### 6. Bulk File Modification
+### B.6. Bulk File Modification
 
 | Command | Description |
 | --- | --- |
 | `sed 's\|\.\./\.\./images/\|../images/\|g' docs/guides/*.md` | Preview a path substitution across Markdown files directly within the guides directory. |
 | `sed -i 's\|\.\./\.\./images/\|../images/\|g' docs/guides/*.md` | Apply the path substitution to the selected Markdown files in place. |
 
-### 7. Backup, Comparison and Restoration
+### B.7. Backup, Comparison and Restoration
 
 | Command | Description |
 | --- | --- |
@@ -62,14 +62,14 @@
 | `diff -u example.md.bk example.md` | Compare the original backup and modified file using unified diff format. |
 | `cp example.md.bk example.md` | Restore the original file content from its backup. |
 
-### 8. Textual Verification
+### B.8. Textual Verification
 
 | Command | Description |
 | --- | --- |
 | `grep -rnF 'PostgreSQL' docs/` | Check for remaining occurrences of the original term. |
 | `grep -rnF 'MySQL' docs/` | Inspect occurrences of the replacement term. |
 
-### 9. Repository Verification
+### B.9. Repository Verification
 
 | Command | Description |
 | --- | --- |
@@ -79,14 +79,14 @@
 | `git diff -- docs/` | Restrict the inspection of unstaged changes to the documentation directory. |
 | `git diff --staged` | Inspect staged changes relative to HEAD. |
 
-### 10. Functional Verification
+### B.10. Functional Verification
 
 | Command | Description |
 | --- | --- |
 | `mkdocs build --strict` | Validate the documentation website and treat build warnings as failures. |
 | `mkdocs serve` | Start the development server to inspect the rendered website. |
 
-### 11. grep Options
+### B.11. grep Options
 
 | Option | Description |
 | --- | --- |
@@ -100,7 +100,7 @@
 | `--include` | Restrict searched files to names matching a specified glob. |
 | `--exclude-dir` | Exclude directories whose names match a specified glob. |
 
-### 12. sed Substitution Components
+### B.12. sed Substitution Components
 
 | Component | Description |
 | --- | --- |
@@ -114,7 +114,7 @@
 | `\.` | Match a literal dot in a regular expression. |
 | `&` | Represent the entire matched text when used in the replacement string. |
 
-### 13. Shell Components
+### B.13. Shell Components
 
 | Component | Description |
 | --- | --- |

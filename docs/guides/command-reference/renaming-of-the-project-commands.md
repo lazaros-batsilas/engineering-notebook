@@ -1,7 +1,7 @@
 ## Comprehensive Command Reference
 ### Renaming the project
 
-### 1. Remote Repository Configuration and Accessibility
+### B.1. Remote Repository Configuration and Accessibility
 
 | Command | Description |
 | --- | --- |
@@ -10,7 +10,7 @@
 | `ssh -T git@github.com` | Test SSH authentication with GitHub. |
 | `git ls-remote origin` | Query references directly from the remote repository and verify repository accessibility. |
 
-### 2. Local Directory Management
+### B.2. Local Directory Management
 
 | Command | Description |
 | --- | --- |
@@ -21,7 +21,7 @@
 | `cd engineering-notebook` | Navigate to the renamed project directory. |
 | `git rev-parse --show-toplevel` | Display the absolute path to the root of the current Git working tree. |
 
-### 3. Virtual Environment Diagnostics
+### B.3. Virtual Environment Diagnostics
 
 | Command | Description |
 | --- | --- |
@@ -34,7 +34,7 @@
 | `python -m pip --version` | Display the pip version, installation path and associated Python version. |
 | `python -m pip check` | Verify whether installed packages have missing or incompatible dependencies. |
 
-### 4. Virtual Environment Recreation
+### B.4. Virtual Environment Recreation
 
 | Command | Description |
 | --- | --- |
@@ -44,7 +44,7 @@
 | `source .venv/bin/activate` | Activate the newly created virtual environment. |
 | `python -m pip install -r requirements.txt` | Install the project's declared Python dependencies. |
 
-### 5. Visual Studio Code Configuration
+### B.5. Visual Studio Code Configuration
 
 | Command | Description |
 | --- | --- |
@@ -60,7 +60,7 @@ The following commands are available through the VS Code Command Palette (`Ctrl 
 | `Python: Select Interpreter` | Select the Python interpreter associated with the current workspace. |
 | `Developer: Reload Window` | Reload the current VS Code window and its workspace configuration. |
 
-### 6. Searching for Outdated Project References
+### B.6. Searching for Outdated Project References
 
 | Command | Description |
 | --- | --- |
@@ -70,21 +70,21 @@ The following commands are available through the VS Code Command Palette (`Ctrl 
 | `git grep -inF 'the The Engineering Notebook'` | Identify potentially incorrect duplications of the definite article introduced during substitution. |
 | `git grep -in -e 'technical-mastery' -e 'technical mastery' -- mkdocs.yml` | Search the MkDocs configuration for references to the previous project name. |
 
-### 7. Automated Text Modification
+### B.7. Automated Text Modification
 
 | Command | Description |
 | --- | --- |
 | `sed 's\|Technical Mastery\|The Engineering Notebook\|g' docs/blog/posts/*.md` | Preview the project name substitution across the selected blog posts. |
 | `sed -i 's\|Technical Mastery\|The Engineering Notebook\|g' docs/blog/posts/*.md` | Apply the project name substitution to the selected blog posts in place. |
 
-### 8. Backup and Git Ignore Verification
+### B.8. Backup and Git Ignore Verification
 
 | Command | Description |
 | --- | --- |
 | `git check-ignore -v .venv-bk/` | Identify the Git ignore rule, if any, that applies to the virtual environment backup directory. |
 | `git ls-files -- .venv-bk/` | List any tracked files within the virtual environment backup directory. |
 
-### 9. Repository Change Verification
+### B.9. Repository Change Verification
 
 | Command | Description |
 | --- | --- |
@@ -95,7 +95,7 @@ The following commands are available through the VS Code Command Palette (`Ctrl 
 | `git diff -- docs/` | Restrict the inspection of unstaged changes to the documentation directory. |
 | `git diff -- mkdocs.yml` | Inspect unstaged changes to the MkDocs configuration file. |
 
-### 10. Website Verification
+### B.10. Website Verification
 
 | Command | Description |
 | --- | --- |
@@ -104,7 +104,7 @@ The following commands are available through the VS Code Command Palette (`Ctrl 
 | `python -m mkdocs build --strict --verbose` | Build the website with strict validation and detailed diagnostic output. |
 | `python -m mkdocs serve` | Start the MkDocs development server using the currently invoked Python interpreter. |
 
-### 11. Remote Synchronization Verification
+### B.11. Remote Synchronization Verification
 
 | Command | Description |
 | --- | --- |
@@ -112,7 +112,7 @@ The following commands are available through the VS Code Command Palette (`Ctrl 
 | `git fetch origin` | Refresh remote-tracking references without integrating changes into the local branch. |
 | `git rev-list --left-right --count origin/main...main` | Count commits exclusive to the remote-tracking and local branches, respectively. |
 
-### 12. Relevant Command Options
+### B.12. Relevant Command Options
 
 | Command | Option | Description |
 | --- | --- | --- |

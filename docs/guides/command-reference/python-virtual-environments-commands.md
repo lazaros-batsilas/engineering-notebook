@@ -3,7 +3,7 @@
 
 The following reference assumes Linux with a Bash-compatible shell and commands executed from the project root. Use `python3` before activation if `python` is unavailable. Package and script names are illustrative placeholders. Commands that install, remove or upgrade packages should be run only in the intended environment.
 
-### 1. Environment Lifecycle
+### B.1. Environment Lifecycle
 
 | Command | Purpose |
 |---|---|
@@ -18,7 +18,7 @@ The following reference assumes Linux with a Bash-compatible shell and commands 
 | `.venv/bin/python script.py` | Execute a script without activation |
 | `/usr/bin/python3 script.py` | Explicitly execute a script using system Python on this installation |
 
-### 2. Interpreter and Shell Diagnostics
+### B.2. Interpreter and Shell Diagnostics
 
 | Command | Purpose |
 |---|---|
@@ -36,7 +36,7 @@ The following reference assumes Linux with a Bash-compatible shell and commands 
 | `python -c "import sys; print(sys.prefix != sys.base_prefix)"` | Detect execution inside a standard venv |
 | `python -m site` | Inspect Python's module search paths and site configuration |
 
-### 3. Package Management
+### B.3. Package Management
 
 | Command | Purpose |
 |---|---|
@@ -58,7 +58,7 @@ The following reference assumes Linux with a Bash-compatible shell and commands 
 
     Running `python -m pip` invokes pip through the specified Python interpreter. This reduces the risk of installing packages into the wrong environment. It does not itself guarantee that the chosen interpreter is the intended one.
 
-### 4. Dependency Export and Restoration
+### B.4. Dependency Export and Restoration
 
 | Command | Purpose |
 |---|---|
@@ -72,7 +72,7 @@ The following reference assumes Linux with a Bash-compatible shell and commands 
 
 `pip freeze` records installed packages rather than identifying only direct dependencies. Review its output before committing it, especially if the environment contains unrelated packages or local paths.
 
-### 5. Git Integration and Verification
+### B.5. Git Integration and Verification
 
 | Command | Purpose |
 |---|---|
@@ -91,7 +91,7 @@ The following reference assumes Linux with a Bash-compatible shell and commands 
 
 The `--` separator distinguishes options from path arguments. An empty result from `git ls-files -- .venv/` means no environment files are tracked. In short status output, `??` means untracked and `!!` means ignored.
 
-### 6. VS Code Commands
+### B.6. VS Code Commands
 
 | Command or action | Purpose |
 |---|---|

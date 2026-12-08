@@ -1,7 +1,7 @@
 ## Troubleshooting and Diagnostics
 ### Git Remotes
 
-### 1. Remote-Tracking References Are Outdated
+### A.1. Remote-Tracking References Are Outdated
 
 A colleague has pushed new commits to the remote repository, but `origin/main` does not appear to reflect these changes.
 
@@ -50,7 +50,7 @@ This should now display the hash of the colleague's latest pushed commit, assumi
 
 The key takeaway is that `origin/main` represents the last locally recorded state of the remote `main` branch, not necessarily its current state. By contrast, `git ls-remote` retrieves reference information directly from the remote repository without updating the local remote-tracking references. The `git fetch` command updates these references without integrating the retrieved changes into the local `main` branch.
 
-### 2. The Local Branch Is Behind the Remote Branch
+### A.2. The Local Branch Is Behind the Remote Branch
 
 After fetching, Git reports that the local branch is behind its upstream reference.
 
@@ -102,7 +102,7 @@ If synchronization is desired, the incoming changes must be integrated into the 
 Note that fetching alone updates the remote-tracking references but does not integrate the retrieved changes into the local branch.
 
 
-### 3. Local and Remote Branch Histories Have Diverged
+### A.3. Local and Remote Branch Histories Have Diverged
 
 Both the local and remote branches contain commits that are not present in the other branch's history.
 
@@ -165,7 +165,7 @@ The appropriate integration strategy depends on the project's workflow and wheth
 !!! warning
     Do not force-push simply to eliminate divergence. Doing so may overwrite remote history and discard commits from other contributors.
 
-### 4. `origin/HEAD` Points to an Outdated Default Branch
+### A.4. `origin/HEAD` Points to an Outdated Default Branch
 
 The default branch of the remote repository has changed, but `origin/HEAD` still points to the previous default branch.
 
@@ -198,7 +198,7 @@ git symbolic-ref refs/remotes/origin/HEAD
 
 Updating `origin/HEAD` modifies only the locally stored symbolic reference. It neither changes the default branch on the remote repository nor modifies the commit history of any branch.
 
-### 5. Deleted Remote Branches Still Appear Locally
+### A.5. Deleted Remote Branches Still Appear Locally
 
 A branch has been deleted from the remote repository but continues to appear when listing remote-tracking references.
 
