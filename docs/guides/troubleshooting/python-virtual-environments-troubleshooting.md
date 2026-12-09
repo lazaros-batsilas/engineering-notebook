@@ -103,7 +103,7 @@ git status --short --ignored
 git rm -r --cached .venv/
 git diff --cached --stat
 ```
-The first command unstages files, while keeping them unalteres locally. The second command shows statistics for all staged changes. If the output is null, this suggests that .venv files are no longer staged.
+The first command removes the virtual environment files from the Git index while retaining their local copies. Previously committed files will appear as staged deletions. The second command summarizes the staged changes, allowing the proposed removals to be reviewed before committing.
 
 Review the staged changes and commit them together with the ignore rule if it was changed. This does not remove the files from earlier commits.
 

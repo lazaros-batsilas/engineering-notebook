@@ -32,3 +32,9 @@ One possible reason for the original oversight is that YAML front matter must ap
 This approach suppresses the table of contents on the landing page while retaining the primary navigation sidebar and preserving the semantic structure of the document.
 
 The lesson here is that a better understanding of the available configuration options can eliminate unnecessary customization and reduce maintenance overhead.
+
+## Supplementary Documentation
+
+This is the knowledge check for the previous post.
+
+- [Refactoring the Technical Documentation - Knowledge Check](../../knowledge-checks/refactoring-the-technical-documentation-knowledge-check.md)

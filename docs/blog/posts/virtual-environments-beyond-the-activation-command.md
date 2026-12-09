@@ -86,3 +86,4 @@ More generally, I believe that understanding the mechanisms behind our developme
 - [Python Virtual Environments - Technical Guide](../../guides/python-virtual-environments.md)
 - [Python Virtual Environments - Troubleshooting](../../guides/troubleshooting/python-virtual-environments-troubleshooting.md)
 - [Python Virtual Environments - Command Reference](../../guides/command-reference/python-virtual-environments-commands.md)
+- [Python Virtual Environments - Knowledge Check](../../knowledge-checks/python-virtual-environments-knowledge-check.md)

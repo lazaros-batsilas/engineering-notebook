@@ -161,3 +161,4 @@ This approach preserves the visual appearance of a heading without generating a 
 ## Supplamentary Documentation
 - [Refactoring the technical documentation - Troubleshooting](../../guides/troubleshooting/refactoring-the-technical-documentation-troubleshooting.md)
 - [Refactoring the technical documentation - Command Reference](../../guides/command-reference/refactoring-the-technical-documentation-commands.md)
+- [Refactoring the Technical Documentation - Knowledge Check](../../knowledge-checks/refactoring-the-technical-documentation-knowledge-check.md)

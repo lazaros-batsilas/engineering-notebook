@@ -322,3 +322,4 @@ This article accompanies the blog post [Virtual  Environments Beyond the Activat
 
 - [Troubleshooting and Diagnostics](troubleshooting/python-virtual-environments-troubleshooting.md)
 - [Command Reference](command-reference/python-virtual-environments-commands.md)
+- [Knowledge Check](../knowledge-checks/python-virtual-environments-knowledge-check.md)

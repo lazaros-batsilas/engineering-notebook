@@ -121,7 +121,12 @@ Care should be taken if the file already exists in the working tree, as its curr
 
 The most important lesson was the distinction between inspecting the history of a repository and actually checking out a historical snapshot. Understanding this distinction allows for simpler, more targeted and safer Git operations.
 
+The diagram below illustrates how different Git commands can be used depending on the intended operation.
+
+![Choosing the appropriate Git operation for historical file retrieval](../../images/git-historical-file-recovery.svg)
+
 ## Supplementary Documentation
 
 - [Retrieving Deleted Files from Git History – Troubleshooting](../../guides/troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md)
 - [Retrieving Deleted Files from Git History – Command Reference](../../guides/command-reference/retrieving-deleted-files-from-git-history-commands.md)
+- [Retrieving Deleted Files from Git History – Knowledge Check](../../knowledge-checks/retrieving-deleted-files-from-git-history-knowledge-check.md)

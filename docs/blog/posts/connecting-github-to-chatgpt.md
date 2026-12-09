@@ -53,3 +53,4 @@ Finally, the integration provides access to the remote repository, not to my loc
 
 - [Connecting ChatGPT to GitHub - Troubleshooting](../../guides/troubleshooting/github-plugin-troubleshooting.md)
 - [Connecting CHatGPT to GitHub - Command Reference](../../guides/command-reference/github-plugin-commands.md)
+- [Connecting ChatGPT to GitHub - Knowledge Check](../../knowledge-checks/github-plugin-knowledge-check.md)

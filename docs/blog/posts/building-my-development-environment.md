@@ -43,3 +43,4 @@ I want my development environment to be something I understand and can reproduce
 - [Development Environment - Technical Guide](../../guides/development-environment.md)
 - [Development Environment - Troublesooting](../../guides/troubleshooting/development-environment-troubleshooting.md)
 - [Development Enviornment - Command Reference](../../guides/command-reference/development-environment-commands.md)
+- [Development Environment - Knowledge Check](../../knowledge-checks/development-environment-knowledge-check.md)

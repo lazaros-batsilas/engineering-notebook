@@ -254,6 +254,7 @@ This article accompanies the blog post [Understanding git Remotes.](../blog/post
 
 - [Troubleshooting and Diagnostics](troubleshooting/git-remotes-troubleshooting.md)
 - [Command Reference](command-reference/git-remotes-commands.md)
+- [Knowledge Check](../knowledge-checks/git-remotes-knowledge-check.md)
 
 
 

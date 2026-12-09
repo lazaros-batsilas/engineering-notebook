@@ -165,10 +165,12 @@ This article accompanies the blog post [Building my Development Environment.](..
 
 - [Troubleshooting and Diagnostics](troubleshooting/development-environment-troubleshooting.md)
 - [Command Reference](command-reference/development-environment-commands.md)
+- [Knowledge Check](../knowledge-checks/development-environment-knowledge-check.md)
 
 ## Further Reading
 
 For more information see the following:
+
 - [Linux Mint Documentation](https://linuxmint.com/documentation.php)
 - [Python Documentation](https://docs.python.org/3/)
 - [Git Documentation](https://git-scm.com/doc)

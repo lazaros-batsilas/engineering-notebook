@@ -104,3 +104,4 @@ Interpreting revision ranges as mathematical set operations can help develop a c
 - [Git Remotes - Technical Guide](../../guides/git-remotes.md)
 - [Git Remotes - Troubleshooting](../../guides/troubleshooting/git-remotes-troubleshooting.md)
 - [Git Remotes - Command Reference](../../guides/command-reference/git-remotes-commands.md)
+- [Git Remotes - Knowledge Check](../../knowledge-checks/git-remotes-knowledge-check.md)

@@ -397,6 +397,7 @@ This article accompanies the blog post [Create Website with MkDocs.](../blog/pos
 
 - [Troubleshooting and Diagnostics](troubleshooting/mkdocs-basics-troubleshooting.md)
 - [Command Reference](command-reference/mkdocs-basics-commands.md)
+- [Knowledge Check](../knowledge-checks/mkdocs-basics-knowledge-check.md)
 
 ## Further Reading
 For more information see the following:

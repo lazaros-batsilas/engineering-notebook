@@ -93,3 +93,4 @@ A future migration may therefore become necessary.
 - [MkDocs - Technical Guide](../../guides/mkdocs-basics.md)
 - [MkDocs - Troubleshooting](../../guides/troubleshooting/mkdocs-basics-troubleshooting.md)
 - [MkDocs - Command Reference](../../guides/command-reference/mkdocs-basics-commands.md)
+- [MkDocs - Knowledge Check](../../knowledge-checks/mkdocs-basics-knowledge-check.md)

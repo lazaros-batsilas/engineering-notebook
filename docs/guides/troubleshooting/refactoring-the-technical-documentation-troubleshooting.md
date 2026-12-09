@@ -61,6 +61,12 @@ mkdocs build --strict
 
 **Scenario:** The Technical Documentation landing page displays both its heading-based table of contents and the configured navigation hierarchy.
 
+!!! note "Simplified Solution"
+    The workaround described in this section is no longer necessary.
+    A simpler solution using native Material for MkDocs configuration
+    is presented in [Simplifying the Previous Solution](../../blog/posts/simplifying-the-previous-solution.md).
+    The original approach is retained for educational purposes.
+
 Material for MkDocs generates these elements independently. The `toc.integrate` feature merges the table of contents into the primary sidebar, but in the configuration used in this project, combining it with the page-level `hide: [toc]` setting did not remove the redundant entries.
 
 One workaround is to replace the overview headings with styled paragraphs:

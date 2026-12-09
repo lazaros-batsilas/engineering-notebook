@@ -57,13 +57,11 @@ The technical documentation complements the blog by providing structured explana
 
 Resources are organized by topic, with dedicated technical guides where additional explanations are necessary.
 
-### Knowledge Checks
+### [Knowledge Checks](knowledge-checks/index.md)
 
 The knowledge checks will contain comprehension questions, quizzes and practical exercises designed to assess and consolidate technical knowledge.
 
 Their purpose is to verify understanding of the underlying mechanisms, challenge assumptions, identify gaps in knowledge and assess long-term retention.
-
-*Currently under development.*
 
 ## How I Use AI
 

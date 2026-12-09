@@ -104,3 +104,4 @@ The project now continues under its new identity: **The Engineering Notebook**.
 
 - [Renaming the project - Troubleshooting](../../guides/troubleshooting/renaming-of-the-project-troubleshooting.md)
 - [Renaming the project - Command Reference](../../guides/command-reference/renaming-of-the-project-commands.md)
+- [Renaming the project - Knowledge Check ](../../knowledge-checks/renaming-of-the-project-knowledge-check.md)

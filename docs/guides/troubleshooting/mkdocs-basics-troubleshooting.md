@@ -97,7 +97,7 @@ mkdocs build --strict --verbose
 Inspect recent configuration changes, This shows the staged differences:
 
 ```bash
-git diff -- mkdocs.yml
+git diff --cached -- mkdocs.yml
 ```
 
 Pay particular attention to nested sections such as `theme`, `plugins`, `markdown_extensions` and `nav`.
