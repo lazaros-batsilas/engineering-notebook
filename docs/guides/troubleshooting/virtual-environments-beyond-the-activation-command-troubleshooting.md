@@ -12,11 +12,11 @@ echo "$VIRTUAL_ENV"
 echo "$PATH"
 ```
 
-For a more readable comparison, run [verify_environment.py](../python-virtual-environments.md#23-python-prefixes-and-interpreter-initialization) from VS Code and the terminal.
+For a more readable comparison, run [verify_environment.py](../virtual-environments-beyond-the-activation-command-guide.md#23-python-prefixes-and-interpreter-initialization) from VS Code and the terminal.
 
 A difference between sys.prefix and sys.base_prefix indicates that Python is running within a standard venv environment. The VIRTUAL_ENV environment variable, by contrast, indicates whether a virtual environment has been activated in the shell. An unset value does not necessarily mean that Python is running outside a virtual environment, since a virtual environment's interpreter can be invoked directly without prior activation.
 
-See [Appendix A](../python-virtual-environments.md#appendix-a-python-interpreter-and-prefix-comparison-tables) for all eight execution scenarios.
+See [Appendix A](../virtual-environments-beyond-the-activation-command-guide.md#appendix-a-python-interpreter-and-prefix-comparison-tables) for all eight execution scenarios.
 
 ### A.2. Resolving Common Environment Problems
 
@@ -34,9 +34,9 @@ If a package is missing, check `python -m pip list` before installing it into th
 
 Two common sources of confusion are a prompt displaying `(.venv)` while Python runs outside the environment, and the apparent disappearance of the environment after closing a terminal.
 
-In the first case, an explicitly invoked system interpreter or overridden command resolution may bypass the activated environment. Compare these commands in an activated terminal (alternatively, you can use `verify_environment.py` in [Section 2.3](../python-virtual-environments.md#23-python-prefixes-and-interpreter-initialization)):
+In the first case, an explicitly invoked system interpreter or overridden command resolution may bypass the activated environment. Compare these commands in an activated terminal (alternatively, you can use `verify_environment.py` in [Section 2.3](../virtual-environments-beyond-the-activation-command-guide.md#23-python-prefixes-and-interpreter-initialization)):
 
-[Appendix A](../python-virtual-environments.md#appendix-a-python-interpreter-and-prefix-comparison-tables) contains the expected values for different scenaria.
+[Appendix A](../virtual-environments-beyond-the-activation-command-guide.md#appendix-a-python-interpreter-and-prefix-comparison-tables) contains the expected values for different scenaria.
 
 ```bash
 python3 -c "import sys; print(sys.executable, sys.prefix, sys.base_prefix)"

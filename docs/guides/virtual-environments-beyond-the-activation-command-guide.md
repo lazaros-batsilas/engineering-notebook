@@ -320,6 +320,6 @@ Deactivation restores the previous `PATH` without deleting the virtual environme
 
 This article accompanies the blog post [Virtual  Environments Beyond the Activation Command.](../blog/posts/virtual-environments-beyond-the-activation-command.md)
 
-- [Troubleshooting and Diagnostics](troubleshooting/python-virtual-environments-troubleshooting.md)
-- [Command Reference](command-reference/python-virtual-environments-commands.md)
-- [Knowledge Check](../knowledge-checks/python-virtual-environments-knowledge-check.md)
+- [Troubleshooting and Diagnostics](troubleshooting/virtual-environments-beyond-the-activation-command-troubleshooting.md)
+- [Command Reference](command-reference/virtual-environments-beyond-the-activation-command-commands.md)
+- [Knowledge Check](../knowledge-checks/virtual-environments-beyond-the-activation-command-knowledge-check.md)

@@ -38,7 +38,7 @@ MkDocs is installed in .venv but the shell resolves a global executable. Build u
 
 ### C.1. Relative references
 
-A post under blog/posts contains `[Technical Guide](../../guides/mkdocs-basics.md)`, `[Knowledge Check](../../knowledge-checks/mkdocs-basics-knowledge-check.md)` and `[Example image](../../images/example.png)`. Explain how moving the source post one level upward affects these paths.
+A post under blog/posts contains `[Technical Guide](../../guides/create-website-with-mkdocs-guide.md)`, `[Knowledge Check](../../knowledge-checks/create-website-with-mkdocs-knowledge-check.md)` and `[Example image](../../images/example.png)`. Explain how moving the source post one level upward affects these paths.
 
 ??? success "Answer"
 

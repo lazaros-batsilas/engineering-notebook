@@ -40,7 +40,7 @@ I want my development environment to be something I understand and can reproduce
 
 ## Supplementary Documentation
 
-- [Development Environment - Technical Guide](../../guides/development-environment.md)
-- [Development Environment - Troublesooting](../../guides/troubleshooting/development-environment-troubleshooting.md)
-- [Development Enviornment - Command Reference](../../guides/command-reference/development-environment-commands.md)
-- [Development Environment - Knowledge Check](../../knowledge-checks/development-environment-knowledge-check.md)
+- [Development Environment - Technical Guide](../../guides/building-my-development-environment-guide.md)
+- [Development Environment - Troublesooting](../../guides/troubleshooting/building-my-development-environment-troubleshooting.md)
+- [Development Enviornment - Command Reference](../../guides/command-reference/building-my-development-environment-commands.md)
+- [Development Environment - Knowledge Check](../../knowledge-checks/building-my-development-environment-knowledge-check.md)

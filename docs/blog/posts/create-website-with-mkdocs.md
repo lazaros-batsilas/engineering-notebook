@@ -29,7 +29,7 @@ Some of its main configuration sections are:
 | `nav` | Define the structure and hierarchy of the website's navigation. |
 | `theme` | Select and configure the theme, including the appearance and navigation features provided by Material for MkDocs. |
 
-The configuration used in this project can be found in the relevant [technical guide](../../guides/mkdocs-basics.md)
+The configuration used in this project can be found in the relevant [technical guide](../../guides/create-website-with-mkdocs-guide.md)
 
 ## Organizing the Website
 
@@ -90,7 +90,7 @@ A future migration may therefore become necessary.
 
 ## Supplementary Documentation
 
-- [MkDocs - Technical Guide](../../guides/mkdocs-basics.md)
-- [MkDocs - Troubleshooting](../../guides/troubleshooting/mkdocs-basics-troubleshooting.md)
-- [MkDocs - Command Reference](../../guides/command-reference/mkdocs-basics-commands.md)
-- [MkDocs - Knowledge Check](../../knowledge-checks/mkdocs-basics-knowledge-check.md)
+- [MkDocs - Technical Guide](../../guides/create-website-with-mkdocs-guide.md)
+- [MkDocs - Troubleshooting](../../guides/troubleshooting/create-website-with-mkdocs-troubleshooting.md)
+- [MkDocs - Command Reference](../../guides/command-reference/create-website-with-mkdocs-commands.md)
+- [MkDocs - Knowledge Check](../../knowledge-checks/create-website-with-mkdocs-knowledge-check.md)

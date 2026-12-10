@@ -127,6 +127,6 @@ The diagram below illustrates how different Git commands can be used depending o
 
 ## Supplementary Documentation
 
-- [Retrieving Deleted Files from Git History – Troubleshooting](../../guides/troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md)
-- [Retrieving Deleted Files from Git History – Command Reference](../../guides/command-reference/retrieving-deleted-files-from-git-history-commands.md)
-- [Retrieving Deleted Files from Git History – Knowledge Check](../../knowledge-checks/retrieving-deleted-files-from-git-history-knowledge-check.md)
+- [Retrieving Deleted Files from Git History – Troubleshooting](../../guides/troubleshooting/retrieving-deleted-file-troubleshooting.md)
+- [Retrieving Deleted Files from Git History – Command Reference](../../guides/command-reference/retrieving-deleted-file-commands.md)
+- [Retrieving Deleted Files from Git History – Knowledge Check](../../knowledge-checks/retrieving-deleted-file-knowledge-check.md)

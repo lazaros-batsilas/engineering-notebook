@@ -15,7 +15,7 @@ They focus on conceptual understanding, command knowledge, output interpretation
 
 Historical file retrieval, detached HEAD, stash operations and safe file restoration.
 
-[Knowledge Check](retrieving-deleted-files-from-git-history-knowledge-check.md)
+[Knowledge Check](retrieving-deleted-file-knowledge-check.md)
 
 ---
 
@@ -31,7 +31,7 @@ Documentation architecture, navigation hierarchy, Markdown semantics and Materia
 
 Authentication, authorization, repository access, permission management and troubleshooting.
 
-[Knowledge Check](github-plugin-knowledge-check.md)
+[Knowledge Check](connecting-github-to-chatgpt-knowledge-check.md)
 
 ---
 
@@ -39,7 +39,7 @@ Authentication, authorization, repository access, permission management and trou
 
 Repository migration, remote configuration, virtual environment portability and consistency verification.
 
-[Knowledge Check](renaming-of-the-project-knowledge-check.md)
+[Knowledge Check](renaming-the-project-knowledge-check.md)
 
 ---
 
@@ -47,7 +47,7 @@ Repository migration, remote configuration, virtual environment portability and 
 
 Text searching, pattern matching, automated text replacement and verification of changes.
 
-[Knowledge Check](grep-and-sed-knowledge-check.md)
+[Knowledge Check](basic-grep-and-sed-knowledge-check.md)
 
 ---
 
@@ -55,7 +55,7 @@ Text searching, pattern matching, automated text replacement and verification of
 
 Remote-tracking branches, upstream relationships, commit history and repository synchronization.
 
-[Knowledge Check](git-remotes-knowledge-check.md)
+[Knowledge Check](understanding-git-remotes-knowledge-check.md)
 
 ---
 
@@ -63,7 +63,7 @@ Remote-tracking branches, upstream relationships, commit history and repository 
 
 Static website generation, YAML configuration, navigation, Markdown extensions and build diagnostics.
 
-[Knowledge Check](mkdocs-basics-knowledge-check.md)
+[Knowledge Check](create-website-with-mkdocs-knowledge-check.md)
 
 ---
 
@@ -71,7 +71,7 @@ Static website generation, YAML configuration, navigation, Markdown extensions a
 
 Dependency isolation, interpreter selection, environment activation, package management and reproducibility.
 
-[Knowledge Check](python-virtual-environments-knowledge-check.md)
+[Knowledge Check](virtual-environments-beyond-the-activation-command-knowledge-check.md)
 
 ---
 
@@ -79,4 +79,4 @@ Dependency isolation, interpreter selection, environment activation, package man
 
 System inspection, development tools, Git configuration, SSH authentication and Markdown fundamentals.
 
-[Knowledge Check](development-environment-knowledge-check.md)
+[Knowledge Check](building-my-development-environment-knowledge-check.md)

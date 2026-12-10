@@ -64,53 +64,53 @@ nav:
       - Overview: guides/index.md
 
       - Retrieving Deleted Files from Git History:
-          - Troubleshooting: guides/troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md
-          - Command Reference: guides/command-reference/retrieving-deleted-files-from-git-history-commands.md
+          - Troubleshooting: guides/troubleshooting/retrieving-deleted-file-troubleshooting.md
+          - Command Reference: guides/command-reference/retrieving-deleted-file-commands.md
 
       - Refactoring Technical Documentation:
           - Troubleshooting: guides/troubleshooting/refactoring-the-technical-documentation-troubleshooting.md
           - Command Reference: guides/command-reference/refactoring-the-technical-documentation-commands.md
 
       - Connecting GitHub to ChatGPT:
-          - Troubleshooting: guides/troubleshooting/github-plugin-troubleshooting.md
-          - Command and Prompt Reference: guides/command-reference/github-plugin-commands.md
+          - Troubleshooting: guides/troubleshooting/connecting-github-to-chatgpt-troubleshooting.md
+          - Command and Prompt Reference: guides/command-reference/connecting-github-to-chatgpt-commands.md
 
       - Renaming the Project:
-          - Troubleshooting: guides/troubleshooting/renaming-of-the-project-troubleshooting.md
-          - Command Reference: guides/command-reference/renaming-of-the-project-commands.md
+          - Troubleshooting: guides/troubleshooting/renaming-the-project-troubleshooting.md
+          - Command Reference: guides/command-reference/renaming-the-project-commands.md
 
       - Working with grep and sed:
-          - Troubleshooting: guides/troubleshooting/grep-and-sed-troubleshooting.md
-          - Command Reference: guides/command-reference/grep-and-sed-commands.md
+          - Troubleshooting: guides/troubleshooting/basic-grep-and-sed-troubleshooting.md
+          - Command Reference: guides/command-reference/basic-grep-and-sed-commands.md
 
       - Creating a Static Website with MkDocs:
-          - Technical Guide: guides/mkdocs-basics.md
-          - Troubleshooting: guides/troubleshooting/mkdocs-basics-troubleshooting.md
-          - Command Reference: guides/command-reference/mkdocs-basics-commands.md
+          - Technical Guide: guides/create-website-with-mkdocs-guide.md
+          - Troubleshooting: guides/troubleshooting/create-website-with-mkdocs-troubleshooting.md
+          - Command Reference: guides/command-reference/create-website-with-mkdocs-commands.md
 
       - Understanding Git Remotes:
-          - Technical Guide: guides/git-remotes.md
-          - Troubleshooting: guides/troubleshooting/git-remotes-troubleshooting.md
-          - Command Reference: guides/command-reference/git-remotes-commands.md
+          - Technical Guide: guides/understanding-git-remotes-guide.md
+          - Troubleshooting: guides/troubleshooting/understanding-git-remotes-troubleshooting.md
+          - Command Reference: guides/command-reference/understanding-git-remotes-commands.md
 
       - Python Virtual Environments:
-          - Technical Guide: guides/python-virtual-environments.md
-          - Troubleshooting: guides/troubleshooting/python-virtual-environments-troubleshooting.md
-          - Command Reference: guides/command-reference/python-virtual-environments-commands.md
+          - Technical Guide: guides/virtual-environments-beyond-the-activation-command-guide.md
+          - Troubleshooting: guides/troubleshooting/virtual-environments-beyond-the-activation-command-troubleshooting.md
+          - Command Reference: guides/command-reference/virtual-environments-beyond-the-activation-command-commands.md
 
       - Development Environment:
-          - Technical Guide: guides/development-environment.md
-          - Troubleshooting: guides/troubleshooting/development-environment-troubleshooting.md
-          - Command Reference: guides/command-reference/development-environment-commands.md
+          - Technical Guide: guides/building-my-development-environment-guide.md
+          - Troubleshooting: guides/troubleshooting/building-my-development-environment-troubleshooting.md
+          - Command Reference: guides/command-reference/building-my-development-environment-commands.md
 
   - Knowledge Checks:
       - Overview: knowledge-checks/index.md
-      - Retrieving Deleted Files from Git History: knowledge-checks/retrieving-deleted-files-from-git-history-knowledge-check.md
+      - Retrieving Deleted Files from Git History: knowledge-checks/retrieving-deleted-file-knowledge-check.md
       - Refactoring Technical Documentation: knowledge-checks/refactoring-the-technical-documentation-knowledge-check.md
-      - Connecting GitHub to ChatGPT: knowledge-checks/github-plugin-knowledge-check.md
-      - Renaming the Project: knowledge-checks/renaming-of-the-project-knowledge-check.md
-      - Working with grep and sed: knowledge-checks/grep-and-sed-knowledge-check.md
-      - Understanding Git Remotes: knowledge-checks/git-remotes-knowledge-check.md
-      - Creating a Static Website with MkDocs: knowledge-checks/mkdocs-basics-knowledge-check.md
-      - Python Virtual Environments: knowledge-checks/python-virtual-environments-knowledge-check.md
-      - Development Environment: knowledge-checks/development-environment-knowledge-check.md
+      - Connecting GitHub to ChatGPT: knowledge-checks/connecting-github-to-chatgpt-knowledge-check.md
+      - Renaming the Project: knowledge-checks/renaming-the-project-knowledge-check.md
+      - Working with grep and sed: knowledge-checks/basic-grep-and-sed-knowledge-check.md
+      - Understanding Git Remotes: knowledge-checks/understanding-git-remotes-knowledge-check.md
+      - Creating a Static Website with MkDocs: knowledge-checks/create-website-with-mkdocs-knowledge-check.md
+      - Python Virtual Environments: knowledge-checks/virtual-environments-beyond-the-activation-command-knowledge-check.md
+      - Development Environment: knowledge-checks/building-my-development-environment-knowledge-check.md

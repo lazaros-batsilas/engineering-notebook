@@ -165,7 +165,7 @@ For example:
 nav:
   - Technical Guides:
       - Overview: guides/index.md
-      - MkDocs: guides/mkdocs-basics.md
+      - MkDocs: guides/create-website-with-mkdocs-guide.md
 ```
 
 A Markdown file can be generated without being explicitly registered in `nav`. However, it may not appear in the configured navigation hierarchy.

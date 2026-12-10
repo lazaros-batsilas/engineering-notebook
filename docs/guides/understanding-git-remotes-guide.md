@@ -252,9 +252,9 @@ This confirms that the local branch and its freshly updated remote-tracking refe
 
 This article accompanies the blog post [Understanding git Remotes.](../blog/posts/understanding-git-remotes.md)
 
-- [Troubleshooting and Diagnostics](troubleshooting/git-remotes-troubleshooting.md)
-- [Command Reference](command-reference/git-remotes-commands.md)
-- [Knowledge Check](../knowledge-checks/git-remotes-knowledge-check.md)
+- [Troubleshooting and Diagnostics](troubleshooting/understanding-git-remotes-troubleshooting.md)
+- [Command Reference](command-reference/understanding-git-remotes-commands.md)
+- [Knowledge Check](../knowledge-checks/understanding-git-remotes-knowledge-check.md)
 
 
 

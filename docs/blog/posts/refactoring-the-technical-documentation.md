@@ -67,7 +67,7 @@ Some links pointed not only to another Markdown file but also to a specific sect
 For example:
 
 ```markdown
-[Appendix A](../python-virtual-environments.md#appendix-a-python-interpreter-and-prefix-comparison-tables)
+[Appendix A](../../guides/virtual-environments-beyond-the-activation-command-guide.md#appendix-a-python-interpreter-and-prefix-comparison-tables)
 ```
 
 Bidirectional links were also established between blog posts and their corresponding technical documentation, allowing readers to navigate easily between related documents.

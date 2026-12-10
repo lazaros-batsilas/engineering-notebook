@@ -61,6 +61,6 @@ As a result, the images in the guide files were rendered correctly.
 
 ## Supplementary Documentation
 
-- [Basic grep and sed - Troubleshooting](../../guides/troubleshooting/grep-and-sed-troubleshooting.md)
-- [Basic grep and sed - Command Reference](../../guides/command-reference/grep-and-sed-commands.md)
-- [Basic grep and sed - Knowledge Check](../../knowledge-checks/grep-and-sed-knowledge-check.md)
+- [Basic grep and sed - Troubleshooting](../../guides/troubleshooting/basic-grep-and-sed-troubleshooting.md)
+- [Basic grep and sed - Command Reference](../../guides/command-reference/basic-grep-and-sed-commands.md)
+- [Basic grep and sed - Knowledge Check](../../knowledge-checks/basic-grep-and-sed-knowledge-check.md)

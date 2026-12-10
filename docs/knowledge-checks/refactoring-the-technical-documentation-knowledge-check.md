@@ -31,7 +31,7 @@ A guide contains only links to troubleshooting and command reference articles. E
 
 ### C.1. Moved references
 
-Compare `[Appendix A](python-virtual-environments.md#appendix-a)` with `[Appendix A](../python-virtual-environments.md#appendix-a)` after moving the linking file into a subdirectory. Explain what must be verified.
+Compare `[Appendix A](virtual-environments-beyond-the-activation-command-guide.md#appendix-a)` with `[Appendix A](../virtual-environments-beyond-the-activation-command-guide.md#appendix-a)` after moving the linking file into a subdirectory. Explain what must be verified.
 
 ??? success "Answer"
 

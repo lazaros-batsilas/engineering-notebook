@@ -11,7 +11,7 @@ Resources are organized by topic.
 
 ## Retrieving Deleted Files from Git History
 
-[Troubleshooting](troubleshooting/retrieving-deleted-files-from-git-history-troubleshooting.md) · [Command Reference](command-reference/retrieving-deleted-files-from-git-history-commands.md)
+[Troubleshooting](troubleshooting/retrieving-deleted-file-troubleshooting.md) · [Command Reference](command-reference/retrieving-deleted-file-commands.md)
 { .resource-links }
 
 ## Refactoring the Technical Documentation
@@ -21,35 +21,35 @@ Resources are organized by topic.
 
 ## Connecting GitHub to ChatGPT
 
-[Troubleshooting](troubleshooting/github-plugin-troubleshooting.md) · [Command Reference](command-reference/github-plugin-commands.md)
+[Troubleshooting](troubleshooting/connecting-github-to-chatgpt-troubleshooting.md) · [Command Reference](command-reference/connecting-github-to-chatgpt-commands.md)
 { .resource-links }
 
 ## Renaming the Project
 
-[Troubleshooting](troubleshooting/renaming-of-the-project-troubleshooting.md) · [Command Reference](command-reference/renaming-of-the-project-commands.md)
+[Troubleshooting](troubleshooting/renaming-the-project-troubleshooting.md) · [Command Reference](command-reference/renaming-the-project-commands.md)
 { .resource-links }
 
 ## Working with grep and sed
 
-[Troubleshooting](troubleshooting/grep-and-sed-troubleshooting.md) · [Command Reference](command-reference/grep-and-sed-commands.md)
+[Troubleshooting](troubleshooting/basic-grep-and-sed-troubleshooting.md) · [Command Reference](command-reference/basic-grep-and-sed-commands.md)
 { .resource-links }
 
 ## Creating a Static Website with MkDocs
 
-[Technical Guide](mkdocs-basics.md) · [Troubleshooting](troubleshooting/mkdocs-basics-troubleshooting.md) · [Command Reference](command-reference/mkdocs-basics-commands.md)
+[Technical Guide](create-website-with-mkdocs-guide.md) · [Troubleshooting](troubleshooting/create-website-with-mkdocs-troubleshooting.md) · [Command Reference](command-reference/create-website-with-mkdocs-commands.md)
 { .resource-links }
 
 ## Understanding Git Remotes
 
-[Technical Guide](git-remotes.md) · [Troubleshooting](troubleshooting/git-remotes-troubleshooting.md) · [Command Reference](command-reference/git-remotes-commands.md)
+[Technical Guide](understanding-git-remotes-guide.md) · [Troubleshooting](troubleshooting/understanding-git-remotes-troubleshooting.md) · [Command Reference](command-reference/understanding-git-remotes-commands.md)
 { .resource-links }
 
 ## Python Virtual Environments
 
-[Technical Guide](python-virtual-environments.md) · [Troubleshooting](troubleshooting/python-virtual-environments-troubleshooting.md) · [Command Reference](command-reference/python-virtual-environments-commands.md)
+[Technical Guide](virtual-environments-beyond-the-activation-command-guide.md) · [Troubleshooting](troubleshooting/virtual-environments-beyond-the-activation-command-troubleshooting.md) · [Command Reference](command-reference/virtual-environments-beyond-the-activation-command-commands.md)
 { .resource-links }
 
 ## Development Environment
 
-[Technical Guide](development-environment.md) · [Troubleshooting](troubleshooting/development-environment-troubleshooting.md) · [Command Reference](command-reference/development-environment-commands.md)
+[Technical Guide](building-my-development-environment-guide.md) · [Troubleshooting](troubleshooting/building-my-development-environment-troubleshooting.md) · [Command Reference](command-reference/building-my-development-environment-commands.md)
 { .resource-links }

@@ -197,9 +197,9 @@ nav:
   - Blog: blog/index.md
   - Technical Guides:
       - Overview: guides/index.md
-      - Development Environment: guides/development-environment.md
-      - Python Virtual Environments: guides/python-virtual-environments.md
-      - MkDocs: guides/mkdocs-basics.md
+      - Development Environment: guides/building-my-development-environment-guide.md
+      - Python Virtual Environments: guides/virtual-environments-beyond-the-activation-command-guide.md
+      - MkDocs: guides/create-website-with-mkdocs-guide.md
   - Technical Reference:
       - Overview: reference/index.md
       - Git Remotes: reference/git-remotes-reference.md
@@ -395,9 +395,9 @@ A successful build does not automatically deploy the website.
 
 This article accompanies the blog post [Create Website with MkDocs.](../blog/posts/create-website-with-mkdocs.md)
 
-- [Troubleshooting and Diagnostics](troubleshooting/mkdocs-basics-troubleshooting.md)
-- [Command Reference](command-reference/mkdocs-basics-commands.md)
-- [Knowledge Check](../knowledge-checks/mkdocs-basics-knowledge-check.md)
+- [Troubleshooting and Diagnostics](troubleshooting/create-website-with-mkdocs-troubleshooting.md)
+- [Command Reference](command-reference/create-website-with-mkdocs-commands.md)
+- [Knowledge Check](../knowledge-checks/create-website-with-mkdocs-knowledge-check.md)
 
 ## Further Reading
 For more information see the following:

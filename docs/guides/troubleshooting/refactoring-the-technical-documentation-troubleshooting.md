@@ -29,7 +29,7 @@ Update relative links according to the location of the Markdown file containing 
 A Markdown link can include a heading anchor:
 
 ```markdown
-[Appendix A](../python-virtual-environments.md#appendix-a-python-interpreter-and-prefix-comparison-tables)
+[Appendix A](../virtual-environments-beyond-the-activation-command-guide.md#appendix-a-python-interpreter-and-prefix-comparison-tables)
 ```
 
 Check whether the heading has been renamed or removed. Search for references to its original anchor:

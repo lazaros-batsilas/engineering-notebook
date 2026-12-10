@@ -163,9 +163,9 @@ The next stage of the programme will focus on:
 
 This article accompanies the blog post [Building my Development Environment.](../blog/posts/building-my-development-environment.md)
 
-- [Troubleshooting and Diagnostics](troubleshooting/development-environment-troubleshooting.md)
-- [Command Reference](command-reference/development-environment-commands.md)
-- [Knowledge Check](../knowledge-checks/development-environment-knowledge-check.md)
+- [Troubleshooting and Diagnostics](troubleshooting/building-my-development-environment-troubleshooting.md)
+- [Command Reference](command-reference/building-my-development-environment-commands.md)
+- [Knowledge Check](../knowledge-checks/building-my-development-environment-knowledge-check.md)
 
 ## Further Reading
 
