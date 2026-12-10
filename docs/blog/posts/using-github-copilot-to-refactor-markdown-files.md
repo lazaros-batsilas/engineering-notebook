@@ -13,14 +13,6 @@ This task involved not only renaming files but also updating their corresponding
 
 <!-- more -->
 
-## My experience
-
-Copilot performed the task successfully, both renaming the files and updating the associated links.
-
-However, I found the process somewhat difficult to follow. The output changed rapidly, making it challenging to keep track of the individual modifications as they were being performed.
-
-Although the end result was satisfactory, I would have preferred a more transparent and controlled execution process.
-
 ## The task
 
 The project contains five types of Markdown documents, organised into separate directories according to their purpose.
@@ -49,6 +41,14 @@ engineering-notebook/
         ├── index.md
         └── <name>-knowledge-checks.md
 ```
+
+## My experience
+
+Copilot performed the task successfully, both renaming the files and updating the associated links.
+
+However, I found the process somewhat difficult to follow. The output changed rapidly, making it challenging to keep track of the individual modifications as they were being performed.
+
+Although the end result was satisfactory, I would have preferred a more transparent and controlled execution process.
 
 ## Lessons learned
 
