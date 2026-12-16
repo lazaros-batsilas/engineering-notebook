@@ -1,0 +1,2993 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A practical guide to Python virtual environments, dependency management and project reproducibility.">
+      
+      
+      
+      
+        <link rel="prev" href="../command-reference/understanding-git-remotes-commands/">
+      
+      
+        <link rel="next" href="../troubleshooting/virtual-environments-beyond-the-activation-command-troubleshooting/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../images/notebook-favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Technical Guide - The Engineering Notebook</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#python-virtual-environments-from-setup-to-understanding" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="The Engineering Notebook" class="md-header__button md-logo" aria-label="The Engineering Notebook" data-md-component="logo">
+      
+  <img src="../../images/notebook-logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            The Engineering Notebook
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Technical Guide
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../blog/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Blog
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  Technical Documentation
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../knowledge-checks/" class="md-tabs__link">
+          
+  
+  
+  Knowledge Checks
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="The Engineering Notebook" class="md-nav__button md-logo" aria-label="The Engineering Notebook" data-md-component="logo">
+      
+  <img src="../../images/notebook-logo.png" alt="logo">
+
+    </a>
+    The Engineering Notebook
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical Documentation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Technical Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Retrieving Deleted Files from Git History
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Retrieving Deleted Files from Git History
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/retrieving-deleted-file-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/retrieving-deleted-file-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Refactoring Technical Documentation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Refactoring Technical Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/refactoring-the-technical-documentation-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/refactoring-the-technical-documentation-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connecting GitHub to ChatGPT
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Connecting GitHub to ChatGPT
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/connecting-github-to-chatgpt-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/connecting-github-to-chatgpt-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command and Prompt Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Renaming the Project
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Renaming the Project
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/renaming-the-project-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/renaming-the-project-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Working with grep and sed
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Working with grep and sed
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/basic-grep-and-sed-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/basic-grep-and-sed-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_7" id="__nav_3_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creating a Static Website with MkDocs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Creating a Static Website with MkDocs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../create-website-with-mkdocs-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/create-website-with-mkdocs-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/create-website-with-mkdocs-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_8" id="__nav_3_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Understanding Git Remotes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Understanding Git Remotes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../understanding-git-remotes-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/understanding-git-remotes-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/understanding-git-remotes-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python Virtual Environments
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python Virtual Environments
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical Guide
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Introduction
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Introduction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-the-need-for-virtual-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 The Need for Virtual Environments
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-under-the-hood" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Under the Hood
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Under the Hood">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-shell-activation-and-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Shell Activation and PATH
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-interpreter-selection-in-vs-code-vs-terminal-activation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Interpreter Selection in VS Code vs Terminal Activation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-python-prefixes-and-interpreter-initialization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Python Prefixes and Interpreter Initialization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-the-virtual-environment-configuration-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 The Virtual Environment Configuration File
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-practical-how-to-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Practical How-to Guides
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Practical How-to Guides">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-creating-activating-and-deactivating-virtual-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Creating, Activating and Deactivating Virtual Environments
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-installing-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Installing Packages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-virtual-environments-and-git" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Virtual Environments and Git
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-exporting-and-restoring-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Exporting and Restoring Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-dependency-version-constraints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Dependency Version Constraints
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-configuring-virtual-environments-in-vs-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Configuring Virtual Environments in VS Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appendix-a-python-interpreter-and-prefix-comparison-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix A: Python Interpreter and Prefix Comparison Tables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#case-i-no-virtual-environment-has-been-created" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case I. No virtual environment has been created
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#case-ii-virtual-environment-exists-and-is-activated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case II. Virtual environment exists and is activated
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#case-iii-virtual-environment-exists-but-is-deactivated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case III. Virtual environment exists but is deactivated
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#supplementary-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supplementary Documentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/virtual-environments-beyond-the-activation-command-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/virtual-environments-beyond-the-activation-command-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development Environment
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Development Environment
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../building-my-development-environment-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technical Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/building-my-development-environment-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../command-reference/building-my-development-environment-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Knowledge Checks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Knowledge Checks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/retrieving-deleted-file-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Retrieving Deleted Files from Git History
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/refactoring-the-technical-documentation-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Refactoring Technical Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/connecting-github-to-chatgpt-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connecting GitHub to ChatGPT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/renaming-the-project-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Renaming the Project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/basic-grep-and-sed-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Working with grep and sed
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/understanding-git-remotes-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Understanding Git Remotes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/create-website-with-mkdocs-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creating a Static Website with MkDocs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/virtual-environments-beyond-the-activation-command-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python Virtual Environments
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../knowledge-checks/building-my-development-environment-knowledge-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development Environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Introduction
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Introduction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-the-need-for-virtual-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 The Need for Virtual Environments
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-under-the-hood" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Under the Hood
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Under the Hood">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-shell-activation-and-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Shell Activation and PATH
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-interpreter-selection-in-vs-code-vs-terminal-activation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Interpreter Selection in VS Code vs Terminal Activation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-python-prefixes-and-interpreter-initialization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Python Prefixes and Interpreter Initialization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-the-virtual-environment-configuration-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 The Virtual Environment Configuration File
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-practical-how-to-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Practical How-to Guides
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Practical How-to Guides">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-creating-activating-and-deactivating-virtual-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Creating, Activating and Deactivating Virtual Environments
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-installing-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Installing Packages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-virtual-environments-and-git" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Virtual Environments and Git
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-exporting-and-restoring-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Exporting and Restoring Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-dependency-version-constraints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Dependency Version Constraints
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-configuring-virtual-environments-in-vs-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Configuring Virtual Environments in VS Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appendix-a-python-interpreter-and-prefix-comparison-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix A: Python Interpreter and Prefix Comparison Tables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#case-i-no-virtual-environment-has-been-created" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case I. No virtual environment has been created
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#case-ii-virtual-environment-exists-and-is-activated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case II. Virtual environment exists and is activated
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#case-iii-virtual-environment-exists-but-is-deactivated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Case III. Virtual environment exists but is deactivated
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#supplementary-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supplementary Documentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="python-virtual-environments-from-setup-to-understanding">Python Virtual Environments: From Setup to Understanding</h1>
+<p>One of the fundamental aspects of establishing a reliable Python development environment is dependency management. As part of my journey towards technical mastery, I explored how Python virtual environments work, how they integrate with Visual Studio Code and Git, and how they contribute to project reproducibility.</p>
+<h2 id="1-introduction">1. Introduction</h2>
+<h3 id="11-the-need-for-virtual-environments">1.1 The Need for Virtual Environments</h3>
+<p>Different Python projects may require different packages or different versions of the same package.</p>
+<p>For example, consider two projects with incompatible dependency requirements:</p>
+<ul>
+<li>Project A requires NumPy 1.26.</li>
+<li>Project B requires NumPy 2.2.</li>
+</ul>
+<p><img alt="dependency-conflict" src="../../images/python-environments.png" /></p>
+<p>Installing both versions into the same Python environment would create a conflict.</p>
+<p>Python virtual environments address this problem by providing isolated environments in which each project can maintain its own dependencies.</p>
+<p>The main advantages are:</p>
+<ul>
+<li>Isolation of project dependencies.</li>
+<li>Prevention of package version conflicts between projects.</li>
+<li>Protection of the system-wide Python environment.</li>
+<li>Improved project reproducibility.</li>
+<li>Easier dependency management and collaboration.</li>
+</ul>
+<p>Python provides the built-in <code>venv</code> module for creating lightweight virtual environments.</p>
+<h2 id="2-under-the-hood">2. Under the Hood</h2>
+<h3 id="21-shell-activation-and-path">2.1 Shell Activation and PATH</h3>
+<p>When a command is executed in a Linux terminal, the shell normally searches the directories specified in the <code>PATH</code> environment variable to locate the corresponding executable.</p>
+<p>Activating a virtual environment prepends its <code>bin</code> directory to <code>PATH</code>.</p>
+<p>Before activation, the shell may resolve Python to:</p>
+<div class="highlight"><pre><span></span><code>/usr/bin/python3
+</code></pre></div>
+<p>After activation, it resolves Python to:</p>
+<div class="highlight"><pre><span></span><code>/home/user/project/.venv/bin/python
+</code></pre></div>
+<p>The system-wide Python installation remains unchanged.</p>
+<p>Activation also sets the <code>VIRTUAL_ENV</code> environment variable and typically modifies the terminal prompt.</p>
+<p>Deactivation restores the previous shell configuration.</p>
+<p><img alt="Virtual environments and PATH" src="../../images/python-environments-PATH.png" /></p>
+<h3 id="22-interpreter-selection-in-vs-code-vs-terminal-activation">2.2 Interpreter Selection in VS Code vs Terminal Activation</h3>
+<p>It is important to distinguish between selecting an interpreter in Visual Studio Code and activating a virtual environment in the terminal.</p>
+<p>Interpreter selection determines which Python interpreter is used by the Python extension for operations such as running and debugging Python files.</p>
+<p>Terminal activation, on the other hand, modifies the environment of the current shell session.</p>
+<p>Visual Studio Code can automatically activate the selected virtual environment when a new integrated terminal is opened, depending on its configuration.</p>
+<h3 id="23-python-prefixes-and-interpreter-initialization">2.3 Python Prefixes and Interpreter Initialization</h3>
+<p>Python exposes several runtime attributes that help identify the interpreter and environment in use. The shell environment variable <code>VIRTUAL_ENV</code> provides additional information about activation.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sys.executable</code></td>
+<td>identifies the executable being used</td>
+</tr>
+<tr>
+<td><code>sys.prefix</code></td>
+<td>identifies the current Python environment's prefix</td>
+</tr>
+<tr>
+<td><code>sys.base_prefix</code></td>
+<td>identifies the underlying Python installation's prefix</td>
+</tr>
+<tr>
+<td><code>VIRTUAL_ENV</code></td>
+<td>indicates shell activation, not necessarily which interpreter is running</td>
+</tr>
+</tbody>
+</table>
+<p>To inspect these values we can save the following as <code>verify_environment.py</code> and run it in Python.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">site</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Python version:"</span><span class="p">,</span> <span class="n">sys</span><span class="o">.</span><span class="n">version</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Python executable:"</span><span class="p">,</span> <span class="n">sys</span><span class="o">.</span><span class="n">executable</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Current prefix:"</span><span class="p">,</span> <span class="n">sys</span><span class="o">.</span><span class="n">prefix</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Base prefix:"</span><span class="p">,</span> <span class="n">sys</span><span class="o">.</span><span class="n">base_prefix</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Running inside venv:"</span><span class="p">,</span> <span class="n">sys</span><span class="o">.</span><span class="n">prefix</span> <span class="o">!=</span> <span class="n">sys</span><span class="o">.</span><span class="n">base_prefix</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"VIRTUAL_ENV:"</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"VIRTUAL_ENV"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Package directories:"</span><span class="p">,</span> <span class="n">site</span><span class="o">.</span><span class="n">getsitepackages</span><span class="p">())</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>verify_environment.py
+.venv/bin/python<span class="w"> </span>verify_environment.py
+/usr/bin/python3<span class="w"> </span>verify_environment.py
+</code></pre></div>
+<p>This script outputs the following:</p>
+<ol>
+<li>Python version and executable</li>
+<li>Values for <code>prefix</code> and <code>base_prefix</code></li>
+<li>A check whether code is runnning inside a virtual environment</li>
+<li>The value of the environmental <code>VIRTUAL_ENV</code></li>
+<li>Candidate package locations </li>
+</ol>
+<p>For convenience the values for executable, prefix and base_prefix can alternatively be obtained directly from the command line.</p>
+<div class="highlight"><pre><span></span><code>which<span class="w"> </span>python3
+python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import sys; print(sys.executable, sys.prefix, sys.base_prefix)"</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"</span><span class="nv">$VIRTUAL_ENV</span><span class="s2">"</span>
+</code></pre></div>
+<p>Running these commands before and after activating the virtual environment helps clarify the meaning of these parameters and how activation affects them.</p>
+<p>It is important to note that activating a virtual environment is not strictly necessary to use it. Instead, its Python interpreter can be executed directly:</p>
+<div class="highlight"><pre><span></span><code>.venv/bin/python
+</code></pre></div>
+<p>Therefore, there are three ways to invoke Python: </p>
+<ul>
+<li>Execute <code>python3</code> and let the shell resolve the executable through <code>PATH</code>.</li>
+<li>Execute the virtual environment's interpreter directly: <code>.venv/bin/python</code>.</li>
+<li>Execute the system interpreter directly: <code>/usr/bin/python3</code>.</li>
+</ul>
+<p>The tables in <a href="#appendix-a-python-interpreter-and-prefix-comparison-tables">Appendix A</a> illustrate the values of the attributes for different activation scenarios and commands used to invoke Python.</p>
+<h3 id="24-the-virtual-environment-configuration-file">2.4 The Virtual Environment Configuration File</h3>
+<p>Every standard <code>venv</code> environment contains a configuration file named <code>pyvenv.cfg</code>.</p>
+<p>The configuration provides information about the underlying Python installation. Importantly it defines a flag which determines whether system-wide third-party packages should be accessible within the virtual environment.</p>
+<div class="highlight"><pre><span></span><code>include-system-site-packages = false
+</code></pre></div>
+<p>By default, the flag is false and system-wide packages are not available within the project.</p>
+<p>Python virtual environments do not, however, provide complete operating system isolation. Unlike containers or virtual machines, Python virtual environments primarily address Python interpreter and dependency management.</p>
+<h2 id="3-practical-how-to-guides">3. Practical How-to Guides</h2>
+<h3 id="31-creating-activating-and-deactivating-virtual-environments">3.1 Creating, Activating and Deactivating Virtual Environments</h3>
+<p>From the root directory of a Python project, a virtual environment can be created using the following command:</p>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
+</code></pre></div>
+<p>A common convention is to name the virtual environment <code>.venv</code>. The command creates this directory inside the project, containing Python executables or links to them, package installation directories, configuration files and activation scripts.</p>
+<p>A simplified directory structure is shown below:</p>
+<div class="highlight"><pre><span></span><code>project/
+├── .venv/
+│   ├── bin/
+│   ├── include/
+│   ├── lib/
+│   └── pyvenv.cfg
+└── ...
+</code></pre></div>
+<p>Deactivation does not delete the virtual environment or its installed dependencies. The environment can be activated again whenever required.</p>
+<p>The following commands are useful:</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>python3 -m venv .venv</code></td>
+<td>Create a virtual environment</td>
+</tr>
+<tr>
+<td><code>source .venv/bin/activate</code></td>
+<td>Activate the virtual environment</td>
+</tr>
+<tr>
+<td><code>deactivate</code></td>
+<td>Deactivate the virtual environment</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-installing-packages">3.2 Installing Packages</h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>python -m pip install package-name</code></td>
+<td>Install the specified package</td>
+</tr>
+<tr>
+<td><code>python -m pip check</code></td>
+<td>Check for missing or incompatible declared dependencies</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-virtual-environments-and-git">3.3 Virtual Environments and Git</h3>
+<p>Virtual environments should generally not be committed to a Git repository.</p>
+<p>They contain installed dependencies, executable files and potentially platform-specific components that can be recreated locally.</p>
+<p>Instead, the virtual environment directory should be excluded by adding the following rule to the project's <code>.gitignore</code> file.</p>
+<div class="highlight"><pre><span></span><code>.venv/
+</code></pre></div>
+<p>The following commands are useful:</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git check-ignore -v .venv/</code></td>
+<td>Identify the applicable exclusion rule</td>
+</tr>
+<tr>
+<td><code>git ls-files -- .venv/</code></td>
+<td>List tracked files inside the directory</td>
+</tr>
+<tr>
+<td><code>git status --short --ignored</code></td>
+<td>Display repository status, including ignored files</td>
+</tr>
+</tbody>
+</table>
+<p>Running <code>git check-ignore -v .venv/</code> identifies the exact rule in <code>.gitignore</code> responsible for excluding the <code>.venv/</code> directory. As an additional verification step, no output from <code>git ls-files -- .venv/</code> confirms that no files within the directory are tracked by Git. Finally, running <code>git status --short --ignored</code> and observing the output <code>!! .venv/</code> confirms that the directory is ignored.</p>
+<div class="admonition note">
+<p class="admonition-title">Ignoring tracked files</p>
+<p>An important distinction is that adding a directory to <code>.gitignore</code> does not automatically stop Git from tracking files that have already been committed. To stop tracking a previously tracked virtual environment while retaining its local files, remove it from the Git index:</p>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>rm<span class="w"> </span>-r<span class="w"> </span>--cached<span class="w"> </span>.venv/
+</code></pre></div>
+</div>
+<h3 id="34-exporting-and-restoring-dependencies">3.4 Exporting and Restoring Dependencies</h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>python -m pip freeze &gt; requirements.txt</code></td>
+<td>Export installed packages in requirements format</td>
+</tr>
+<tr>
+<td><code>python -m pip install -r requirements.txt</code></td>
+<td>Install dependencies listed in the file</td>
+</tr>
+<tr>
+<td><code>python -m pip check</code></td>
+<td>Check dependency consistency</td>
+</tr>
+</tbody>
+</table>
+<p>To restore dependencies on another system, first create and activate a new virtual environment, then run the installation command above. The <code>-r</code> option tells pip to read requirements from the specified file. Note that <code>&gt;</code> in the export command overwrites an existing file.</p>
+<p><img alt="Sharing dependencies" src="../../images/python-environments-requirements.png" /></p>
+<h3 id="35-dependency-version-constraints">3.5 Dependency Version Constraints</h3>
+<p>A requirements file may contain different types of version constraints:</p>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>package==2.5.0</code></td>
+<td>Exactly version 2.5.0</td>
+</tr>
+<tr>
+<td><code>package&gt;=2.5.0</code></td>
+<td>Version 2.5.0 or newer</td>
+</tr>
+<tr>
+<td><code>package&gt;2.5.0</code></td>
+<td>Strictly newer than version 2.5.0</td>
+</tr>
+<tr>
+<td><code>package~=2.5.0</code></td>
+<td>Compatible releases in the 2.5 series</td>
+</tr>
+</tbody>
+</table>
+<p>Exact version pinning reduces uncertainty when recreating a project's dependencies. However, identical package versions do not guarantee identical behaviour across different Python versions, operating systems, hardware architectures or system libraries.</p>
+<p>The <code>requirements.txt</code> file should normally be committed to Git.</p>
+<h3 id="36-configuring-virtual-environments-in-vs-code">3.6 Configuring Virtual Environments in VS Code</h3>
+<p>To use the Python-specific development features in VS Code, install the Microsoft Python extension:</p>
+<p><img alt="Microsoft Python extension for VS Code" src="../../images/python-extension-for-VSC.png" /></p>
+<p>Following installation, the interpreter can be selected as follows:</p>
+<ol>
+<li>Open the project directory in Visual Studio Code.</li>
+<li>Open the Command Palette using <code>Ctrl+Shift+P</code>.</li>
+<li>Select <code>Python: Select Interpreter</code>.</li>
+<li>Select the interpreter located at <code>.venv/bin/python</code>.</li>
+</ol>
+<p>The resulting path should correspond to the intended Python environment.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Python virtual environments are a fundamental component of reliable Python development.</p>
+<p>By combining virtual environments with interpreter selection in Visual Studio Code, Git exclusion rules and documented dependencies, developers can establish a more isolated, maintainable and reproducible development workflow.</p>
+<p>Understanding the underlying mechanisms, particularly the distinction between shell activation and interpreter initialization, is equally important for diagnosing problems and managing multiple Python projects effectively.</p>
+<h2 id="appendix-a-python-interpreter-and-prefix-comparison-tables">Appendix A: Python Interpreter and Prefix Comparison Tables</h2>
+<p>The tables cover eight valid execution scenarios for the commands considered. The exact paths may differ on other systems. The command <code>python3</code> is used because <code>python</code> is not necessarily available outside a virtual environment on Linux. Assume commands are executed from the project root, with normal shell configuration and no Python path overrides. <code>PROJECT</code> represents the absolute project directory.</p>
+<h2 id="case-i-no-virtual-environment-has-been-created">Case I. No virtual environment has been created</h2>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th><code>python3</code></th>
+<th><code>/usr/bin/python3</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sys.executable</code></td>
+<td><code>/usr/bin/python3</code></td>
+<td><code>/usr/bin/python3</code></td>
+</tr>
+<tr>
+<td><code>sys.prefix</code></td>
+<td><code>/usr</code></td>
+<td><code>/usr</code></td>
+</tr>
+<tr>
+<td><code>sys.base_prefix</code></td>
+<td><code>/usr</code></td>
+<td><code>/usr</code></td>
+</tr>
+<tr>
+<td><code>VIRTUAL_ENV</code></td>
+<td>Not set</td>
+<td>Not set</td>
+</tr>
+<tr>
+<td>Running inside a virtual environment?</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Executing <code>.venv/bin/python</code> is not possible because the virtual environment does not exist.</p>
+<h2 id="case-ii-virtual-environment-exists-and-is-activated">Case II. Virtual environment exists and is activated</h2>
+<p>Activation prepends <code>PROJECT/.venv/bin</code> to the shell's <code>PATH</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th><code>python3</code></th>
+<th><code>.venv/bin/python</code></th>
+<th><code>/usr/bin/python3</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sys.executable</code></td>
+<td><code>PROJECT/.venv/bin/python3</code></td>
+<td><code>PROJECT/.venv/bin/python</code></td>
+<td><code>/usr/bin/python3</code></td>
+</tr>
+<tr>
+<td><code>sys.prefix</code></td>
+<td><code>PROJECT/.venv</code></td>
+<td><code>PROJECT/.venv</code></td>
+<td><code>/usr</code></td>
+</tr>
+<tr>
+<td><code>sys.base_prefix</code></td>
+<td><code>/usr</code></td>
+<td><code>/usr</code></td>
+<td><code>/usr</code></td>
+</tr>
+<tr>
+<td><code>VIRTUAL_ENV</code></td>
+<td><code>PROJECT/.venv</code></td>
+<td><code>PROJECT/.venv</code></td>
+<td><code>PROJECT/.venv</code></td>
+</tr>
+<tr>
+<td>Running inside a virtual environment?</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important:</strong> Explicitly executing <code>/usr/bin/python3</code> bypasses the virtual environment's interpreter even when the shell is activated.</p>
+<h2 id="case-iii-virtual-environment-exists-but-is-deactivated">Case III. Virtual environment exists but is deactivated</h2>
+<p>Deactivation restores the previous <code>PATH</code> without deleting the virtual environment.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th><code>python3</code></th>
+<th><code>.venv/bin/python</code></th>
+<th><code>/usr/bin/python3</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sys.executable</code></td>
+<td><code>/usr/bin/python3</code></td>
+<td><code>PROJECT/.venv/bin/python</code></td>
+<td><code>/usr/bin/python3</code></td>
+</tr>
+<tr>
+<td><code>sys.prefix</code></td>
+<td><code>/usr</code></td>
+<td><code>PROJECT/.venv</code></td>
+<td><code>/usr</code></td>
+</tr>
+<tr>
+<td><code>sys.base_prefix</code></td>
+<td><code>/usr</code></td>
+<td><code>/usr</code></td>
+<td><code>/usr</code></td>
+</tr>
+<tr>
+<td><code>VIRTUAL_ENV</code></td>
+<td>Not set</td>
+<td>Not set</td>
+<td>Not set</td>
+</tr>
+<tr>
+<td>Running inside a virtual environment?</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The decisive factor is which Python interpreter is executed, not whether the virtual environment is activated.</strong></p>
+<h2 id="supplementary-documentation">Supplementary Documentation</h2>
+<p>This article accompanies the blog post <a href="../../blog/2026/11/27/python-virtual-environments-beyond-the-basics/">Virtual  Environments Beyond the Activation Command.</a></p>
+<ul>
+<li><a href="../troubleshooting/virtual-environments-beyond-the-activation-command-troubleshooting/">Troubleshooting and Diagnostics</a></li>
+<li><a href="../command-reference/virtual-environments-beyond-the-activation-command-commands/">Command Reference</a></li>
+<li><a href="../../knowledge-checks/virtual-environments-beyond-the-activation-command-knowledge-check/">Knowledge Check</a></li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "pagination"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
